@@ -1,4 +1,4 @@
-# Field dictionary (v0.3.1)
+# Field dictionary (v0.4.0)
 
 Every empty value is either `null` or `[]`, and every row has a `missing_reasons` object that
 says why a field is empty. Nothing is inferred to fill a gap.
@@ -63,5 +63,5 @@ structure. No row was added. No identifying citation was added.
 ## docket_index.jsonl
 
 Identifiable public docket catalog: id, court_code, court, court_level, docket, year,
-proceeding_type, credited_to. 681 rows. Rows BSL-D00001 to BSL-D00640 are byte-identical to
-v0.1.1; rows BSL-D00641 to BSL-D00677 were added in v0.3.0 and BSL-D00678 to BSL-D00681 in v0.3.1.
+proceeding_type, credited_to. 696 rows. Rows BSL-D00001 to BSL-D00640 are byte-identical to
+v0.1.1; rows BSL-D00641 to BSL-D00677 were added in v0.3.0 BSL-D00678 to BSL-D00681 in v0.3.1 and BSL-D00682 to BSL-D00696 in v0.4.0.

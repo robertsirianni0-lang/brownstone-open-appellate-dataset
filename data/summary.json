@@ -1,6 +1,6 @@
 {
   "dataset": "Brownstone Law Open Appellate Dataset",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "counts_are_minimums": true,
   "warning": "Tables use different units and overlap in subject matter. Do not add them together as unique cases or clients. Not nationally representative; not for win-rate prediction.",
   "public_opinion_collection": {
@@ -259,14 +259,14 @@
     }
   },
   "docket_index": {
-    "records": 681,
+    "records": 696,
     "by_court_level": {
       "court_of_appeals": 243,
       "state_high_criminal": 82,
-      "state_intermediate": 279,
+      "state_intermediate": 294,
       "state_supreme": 17,
       "supreme_court": 60
     },
-    "note": "rows 1-640 unchanged from v0.1.1; 37 rows added in v0.3.0, 4 in v0.3.1"
+    "note": "rows 1-640 unchanged from v0.1.1; 37 rows added in v0.3.0, 4 in v0.3.1, 15 in v0.4.0"
   }
 }

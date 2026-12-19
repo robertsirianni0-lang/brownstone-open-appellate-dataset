@@ -1,14 +1,14 @@
 {
   "dataset": "Brownstone Law Open Appellate Dataset",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "hash": "sha256",
   "anchored": false,
   "note": "Released 2026-12-19. Recording on the XRP Ledger is pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "README.md",
-      "bytes": 6146,
-      "sha256": "3e80e0c7bd2706dd6ec278839881da82215bea03771021599e407f3b6c1ee281"
+      "bytes": 6614,
+      "sha256": "4aea8a59af980073ffca43fd011821b2fe68ad79ca270e1183ed2498530fe0d7"
     },
     {
       "path": "LICENSE.txt",
@@ -24,10 +24,10 @@
     },
     {
       "path": "data/docket_index.jsonl",
-      "bytes": 163004,
-      "sha256": "24d040aa802c8ba82462394109bb3143095751946cbb4718dbd1f359776c8a55",
-      "rows": 681,
-      "row_merkle_root": "770b06d9431cc44c3ef9dda04b8ba95fbb2ac80b0d4753bbab2dfc9ea67d42e7"
+      "bytes": 166511,
+      "sha256": "229de93550c94559a4c3e11e243b00f47464f1fc176f015338315572534a83d4",
+      "rows": 696,
+      "row_merkle_root": "72beddb610bcb70322e812488c695ab6ebd3e65f2cc09cf3948f426f168e0999"
     },
     {
       "path": "data/public_opinion_collection.jsonl",
@@ -38,8 +38,8 @@
     },
     {
       "path": "data/summary.json",
-      "bytes": 7039,
-      "sha256": "9fb5e6c2a92d1960917c4b678b284086e1c57ad10f615feeec568fb720382681"
+      "bytes": 7053,
+      "sha256": "307ac86f1aad078876abd4f3ebda328d7b8a0c8433387eaa20bad5d0b38197a1"
     },
     {
       "path": "csv/deidentified_issue_collection.csv",
@@ -48,8 +48,8 @@
     },
     {
       "path": "csv/docket_index.csv",
-      "bytes": 82811,
-      "sha256": "e8cca97ad6638e5a93e7cc692323e1cee84ea419e6d4f316cad40f6d3d14f30e"
+      "bytes": 84548,
+      "sha256": "dc696eb59941ae4cb6951cb8f5c795ed812e69088bb5bdb2700d80e153202b61"
     },
     {
       "path": "csv/public_opinion_collection.csv",
@@ -59,12 +59,12 @@
     {
       "path": "docs/completeness.md",
       "bytes": 1565,
-      "sha256": "521deb886eb727c5e560b075610b76abb34282e2927846a9996ed86ada122be1"
+      "sha256": "9c1f8befa896d4df9fa2f8535e8ee557d0b80bef41e121fa36ffa5471ea4dcb7"
     },
     {
       "path": "docs/field_dictionary.md",
-      "bytes": 4263,
-      "sha256": "912fa27c80f335e6d1db702aa3d471aa8d96286f75eefdbf1a20ac470e903c84"
+      "bytes": 4298,
+      "sha256": "c3a255f7951307ade6fe59980fb32ae0c6a5973ff2253e7cb486934fe572ae52"
     },
     {
       "path": "docs/issue_taxonomy.json",
@@ -78,14 +78,14 @@
     },
     {
       "path": "docs/methodology.md",
-      "bytes": 3643,
-      "sha256": "4c3563e4587270706875ee14afb6dc7eb62ca14422141abafe1c1447415402df"
+      "bytes": 3763,
+      "sha256": "784837a086955f266b1ab797c281c91183548a0b87be976da7ff66631ce3e94c"
     },
     {
-      "path": "download/brownstone-open-appellate-dataset-v0.3.1.zip",
-      "bytes": 132073,
-      "sha256": "714379d43adaeb977a4f6a1cd2e0b75c444c7974e0864ebb2ed0724e0cade43c"
+      "path": "download/brownstone-open-appellate-dataset-v0.4.0.zip",
+      "bytes": 132647,
+      "sha256": "221fb0282c02077c864845b260a1ac6a518c7bcb71b2ad20510eed8ec9749030"
     }
   ],
-  "merkle_root": "0097ab031d218ea3b18595be603e1f4a9bdc7f063570e507eb90081da4d30fe1"
+  "merkle_root": "0050d4f27ffc34a608b50ace5ddfa0ba914bb89bc54a0c3704a37fe5c045a61e"
 }

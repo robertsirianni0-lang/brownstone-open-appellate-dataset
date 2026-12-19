@@ -1,4 +1,4 @@
-# Selection methodology (v0.3.1)
+# Selection methodology (v0.4.0)
 
 ## What was evaluated
 
@@ -35,7 +35,7 @@ sequence of events that could be matched to a published decision, are withheld i
 created. Privacy corrections from the 2026-12-19 outside review are carried forward.
 
 **Docket catalog.** The 640 rows approved 2026-12-01 for docket-fields-only publication are
-carried unchanged. v0.3.0 added 37 and v0.3.1 adds 4 more appellate docket numbers found by a names-only inventory of
+carried unchanged. v0.3.0 added 37, v0.3.1 added 4 and v0.4.0 adds 15 more appellate docket numbers (v0.4.0 also drew on the first page of court records in closed files and on the firm's 2019 case logs) found by a names-only inventory of
 the firm's files and confirmed on each court's public docket (Florida ACIS, Georgia Court of
 Appeals and Supreme Court portals, Texas TAMES, Michigan Court of Appeals). A number was added
 only when the public docket lists Brownstone Law counsel. Numbers that showed other counsel,
