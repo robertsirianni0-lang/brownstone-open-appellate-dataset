@@ -14,12 +14,16 @@ configs:
     data_files: data/docket_index.jsonl
 ---
 
-# Brownstone Law Open Appellate Dataset (v0.3.0)
+# Brownstone Law Open Appellate Dataset (v0.3.1)
 
-**Status:** v0.3.0, December 19, 2026. Supersedes v0.2.0. Earlier releases stay available
-unchanged in this repository's history (v0.2.0 at commit `632c680`, v0.1.1 at commit `e340735`, v0.1.0 at commit `1a6c212`). Publishing a new
+**Status:** v0.3.1, December 19, 2026. Supersedes v0.3.0. Earlier releases stay available
+unchanged in this repository's history (v0.3.0 at commit `9dff5d0`, v0.2.0 at commit `632c680`, v0.1.1 at commit `e340735`, v0.1.0 at commit `1a6c212`). Publishing a new
 version does not recall copies of earlier versions that were already downloaded. Each version's
 fingerprint and its XRP Ledger record are listed in `registry.json`.
+
+**What changed in v0.3.1:** 4 more appellate docket numbers were added to `docket_index` (rows
+BSL-D00678 to BSL-D00681), found by re-checking public dockets against the full list of the
+firm's attorneys. Nothing else changed.
 
 **What changed in v0.3.0:** 37 appellate docket numbers were added to `docket_index` (rows
 BSL-D00641 to BSL-D00677). Each was found in the firm's own files and then checked on the
@@ -38,7 +42,7 @@ firm totals and not national frequencies.
 |---|---|---|---|
 | `public_opinion_collection` | 43 | Named public record | case name, court, docket numbers, decision date, posture, Brownstone Law's role, issues, disposition, source link; for the 16 drawn from case studies also argument and procedure, subsequent history, original commentary and authorities |
 | `deidentified_issue_collection` | 612 | De-identified | court, court level, state, year, proceeding type, issue tags and codes, argument summaries (173 rows) |
-| `docket_index` | 677 | Identifiable public docket catalog | court, docket number, year, proceeding type |
+| `docket_index` | 681 | Identifiable public docket catalog | court, docket number, year, proceeding type |
 | `summary.json` | n/a | Aggregate | counts and completeness statistics |
 
 **The tables use different units and overlap in subject matter. Do not add them together and
@@ -87,7 +91,7 @@ the dataset files above. Preview 0.1 is recorded on the XRP Ledger in transactio
 
 ## Citation
 
-Brownstone Law, *Brownstone Law Open Appellate Dataset*, v0.3.0 (2026), https://www.brownstonelaw.com/open-appellate-dataset/
+Brownstone Law, *Brownstone Law Open Appellate Dataset*, v0.3.1 (2026), https://www.brownstonelaw.com/open-appellate-dataset/
 
 ## Corrections and takedown
 
