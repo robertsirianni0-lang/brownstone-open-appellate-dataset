@@ -1,0 +1,112 @@
+{
+ "registry": "Brownstone Law XRP Ledger fingerprint registry",
+ "notary_account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "hash": "sha256",
+ "merkle": "pairwise sha256 of raw 32-byte hashes, last node duplicated on odd levels, leaves in listed order",
+ "batches": [
+  {
+   "name": "Brownstone Law Open Appellate Dataset v0.1.0",
+   "date": "2026-12-19",
+   "tx": "D5BCE9FF64298556F996AD9AD99860018DD3175C52D68A4A5E16745920765BE0",
+   "merkle_root": "13bdaf0da841fd244612074964e40ad91fdd9452229e9b2496248fee977bf4ff",
+   "entries": [
+    {
+     "title": "Dataset file data/docket_index.jsonl",
+     "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
+    },
+    {
+     "title": "Dataset file data/issue_synopses.jsonl",
+     "sha256": "ebb85aacf99e4de553e4a9acacf2a093aaa7ea5802b837564bf1faad6576d0c6"
+    },
+    {
+     "title": "Dataset file data/summary.json",
+     "sha256": "a01c5aec64307f18e33571b4c73f8ff9a2bdf0d6b1e87f212a363c2ca9702e8d"
+    }
+   ]
+  },
+  {
+   "name": "The Brownstone Appellate Compendium, preview 0.1",
+   "date": "2026-12-19",
+   "tx": "5BC094DA8CDE52E5FEB0BB2B30FC64373A8B9824CDDB20B227818D1C4BE90FE1",
+   "merkle_root": "28e3d818f1fe5f8a9e8150db737476da48590748eaa4e227b2a28f292cc50a17",
+   "entries": [
+    {
+     "title": "Compendium file compendium/README.md",
+     "sha256": "736a94f3cbad0df2e8697ede876eec4b8306bc60dbe68126e04d10dc6e8257b0"
+    },
+    {
+     "title": "Compendium file compendium/chapter-04-ineffective-assistance.md",
+     "sha256": "c2734ea2feb89f311be2644ab7b4bfc3b9f67b324812b37d4247dced165512be"
+    },
+    {
+     "title": "Compendium file compendium/sample-cases.csv",
+     "sha256": "bbae6a354a6e2a292d0748aa939556ddd9cc8445ec7383a5e3c472aa2dd09c08"
+    },
+    {
+     "title": "Compendium file compendium/table-of-contents.md",
+     "sha256": "4df849abe29905de23d73af0315161f68abbb182a852a22f1cdc0e58908d852d"
+    }
+   ]
+  },
+  {
+   "name": "Authorship batch 2026-12-19-1 (manuscripts by Robert L. Sirianni, Jr.)",
+   "date": "2026-12-19",
+   "tx": "33614B9885A7C0523075261309479B7BFC09DF10B25B2C5B78B8CCC2AACD033A",
+   "merkle_root": "47bf394187b5cf0684a892e0c773e3816cb03999a9ca0b93255ab77e7b441abe",
+   "entries": [
+    {
+     "title": "Brownstone Appellate Compendium, Chapter 11 draft: State post-conviction",
+     "sha256": "8215eef69395c94793ada39b57c7d208e3fa2b6fa9ebc9921c69f18b5d30fea1"
+    },
+    {
+     "title": "Brownstone Appellate Compendium, Chapter 12 draft: Federal habeas and section 2255",
+     "sha256": "e4ef89ac8c71eb065947fc82e7365a1457006169819d3efc443ac7fb05c205c5"
+    },
+    {
+     "title": "Belated appeals in Florida (article manuscript)",
+     "sha256": "55a5419347fb3e1614f809240721b68a9bdafa23a7e09f8795259e7e86e8cd98"
+    },
+    {
+     "title": "Texas Fifteenth Court of Appeals (article manuscript)",
+     "sha256": "77af69ca5bec2565f10c240f6b5ca95c1ab44c987685c62c176e40f0f0bbc7ee"
+    },
+    {
+     "title": "The first 30 days after a Texas conviction (article manuscript)",
+     "sha256": "eb732c9570bc0e450112d0b1e2e0f90d28805e9aeb5028449d92408ec5279b27"
+    },
+    {
+     "title": "Illinois post-conviction deadlines (article manuscript)",
+     "sha256": "af733b780aad6fa805736316b7bf72278aafbf3d0de8dd3816585bf209cc09ac"
+    },
+    {
+     "title": "Michigan MCR 6.500 motions (article manuscript)",
+     "sha256": "80f825d609914769d74100674ab30ffb21695edb47217d4e239dd236ed1436df"
+    },
+    {
+     "title": "Michigan plea appeals (article manuscript)",
+     "sha256": "a33b947de1d3c8adab6dca4b60340ca563bb79a8acbae6fa56824115c357e71c"
+    },
+    {
+     "title": "Multistate post-conviction deadlines (article manuscript)",
+     "sha256": "43db7b84b190b4eb5c1a949733aef29fdda12b0ca9e62cf75786e0b1977d539b"
+    },
+    {
+     "title": "Out-of-time appeals in Georgia (article manuscript)",
+     "sha256": "a483378404bc304c38b1ddadef4251a01d64a1281e25e07b757ba44f831b2468"
+    },
+    {
+     "title": "Appealing after a Texas plea bargain (article manuscript)",
+     "sha256": "cff70ab42438f94fa99b6ab200c44e9dc0dd6cacacb96c2e3711ced5bc1a32f5"
+    },
+    {
+     "title": "The Florida Rule 3.850 clock (article manuscript)",
+     "sha256": "bec193fade85d63cb7950d5521e6fb896cd2a5a296814a64ae0a4010e622fd55"
+    },
+    {
+     "title": "Illinois Rule 604(d) (article manuscript)",
+     "sha256": "dd2e615f1bccf34061e2ef300632de076f8793683b900a6bf661d07e18c9c5fc"
+    }
+   ]
+  }
+ ]
+}

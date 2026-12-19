@@ -76,6 +76,10 @@ costing a fraction of a cent in fees (the wallet must hold the 1 XRP base reserv
 
 `compendium/` holds a preview of *The Brownstone Appellate Compendium: Cases, Strategy, and Practice*: the sample chapter on ineffective assistance of counsel, the full table of contents, and the 51-case sample list. Its fingerprint is on the XRP Ledger in transaction [`5BC094DA…90FE1`](https://livenet.xrpl.org/transactions/5BC094DA8CDE52E5FEB0BB2B30FC64373A8B9824CDDB20B227818D1C4BE90FE1).
 
+## Verify a document
+
+`registry.json` lists every fingerprint Brownstone Law has recorded on the XRP Ledger. Check any file at https://www.brownstonelaw.com/verify/.
+
 ## Rebuild
 
 ```
