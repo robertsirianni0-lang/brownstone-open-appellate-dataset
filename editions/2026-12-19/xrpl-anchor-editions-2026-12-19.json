@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "A7CF4F6720B196D99FDC1EA70F76E2170ECF4C9EB986B1AC2BFC54D893DC51CA",
+ "ledger_index": 109100862,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "Brownstone Law fixed editions 2026-12-19 (report PDFs, firm profile, 186 court guide editions) sha256 merkle root ba2c6a3808b8b99adf07e9ece87a9fd77bf9da0c18a7deac10e4cdbf2851c48e",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2026-12-19"
+}
