@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5434,
-      "sha256": "fbc38dbfb87c57aeabd707ce8801818aaff2fd3a36c6bc09689115e0427b857d"
+      "bytes": 5458,
+      "sha256": "5d0bc73b4b1ca3f3443a375a535acc6082cd45dd273c3141d31eda8c7088377d"
     },
     {
       "path": "LICENSE.txt",
@@ -83,9 +83,9 @@
     },
     {
       "path": "download/brownstone-open-appellate-dataset-v0.2.0.zip",
-      "bytes": 130398,
-      "sha256": "af9de789e7c8195768ffb62cfbc5950b5b2f80002bb0af7edc7f7a42c769fc25"
+      "bytes": 130414,
+      "sha256": "8e011c5278aaf66c99f98a575004bfe93b0a3658d3f5a05d5787888e58fca0ff"
     }
   ],
-  "merkle_root": "0d3d73efdc9bc6ccc2c043c4bce34f8201fe6c81123c8c245ecd1979811a445d"
+  "merkle_root": "deff4facfd3b94e373ec3e7f52fb7382df6fdc28affc332a86ae045d809d1575"
 }

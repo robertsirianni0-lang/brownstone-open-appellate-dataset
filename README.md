@@ -17,7 +17,7 @@ configs:
 # Brownstone Law Open Appellate Dataset (v0.2.0)
 
 **Status:** v0.2.0, December 19, 2026. Supersedes v0.1.1. Earlier releases stay available
-unchanged in this repository's history (git tags `v0.1.0` and `v0.1.1`). Publishing a new
+unchanged in this repository's history (v0.1.1 at commit `e340735`, v0.1.0 at commit `1a6c212`). Publishing a new
 version does not recall copies of earlier versions that were already downloaded. The v0.2.0
 fingerprint is listed in `registry.json`; recording it on the XRP Ledger is pending.
 
