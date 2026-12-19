@@ -136,7 +136,7 @@
   {
    "name": "Brownstone Law Open Appellate Dataset v0.2.0",
    "date": "2026-12-19",
-   "tx": null,
+   "tx": "274FC5B7F52F4792153257EB4118B339840DF62F637D50DC7A66BB85F14C42F3",
    "ledger_note": "Recording this release needs the owner's offline signature.",
    "merkle_root": "deff4facfd3b94e373ec3e7f52fb7382df6fdc28affc332a86ae045d809d1575",
    "review": "Owner-approved release. Collection A: public court decisions checked against the opinion or docket. Collection B: automated screen plus manual read; released with owner approval. Not a certification.",
