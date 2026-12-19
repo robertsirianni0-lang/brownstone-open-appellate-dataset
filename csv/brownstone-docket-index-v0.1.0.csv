@@ -1,0 +1,641 @@
+id,court_code,court,court_level,docket,year,proceeding_type,credited_to
+BSL-D00001,CA-D.C.,CA-D.C.,court_of_appeals,23-1332,2023,other,Brownstone Law attorneys
+BSL-D00002,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,12-3151,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00003,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,13-3215,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00004,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,14-2188,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00005,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,15-3779,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00006,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,16-1234,2016,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00007,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,16-3714,2016,criminal appeal,Brownstone Law attorneys
+BSL-D00008,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,19-1174,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00009,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,19-1187,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00010,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,19-2820,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00011,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,20-1711,2020,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00012,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,20-3197,2020,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00013,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,20-3395,2020,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00014,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,21-2848,2021,civil appeal,Brownstone Law attorneys
+BSL-D00015,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,21-2885,2021,civil appeal,Brownstone Law attorneys
+BSL-D00016,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,21-2993,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00017,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,21-2994,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00018,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,22-3437,2022,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00019,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,23-1877,2023,civil appeal,Brownstone Law attorneys
+BSL-D00020,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,24-1240,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00021,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,24-1832,2024,civil appeal,Brownstone Law attorneys
+BSL-D00022,CA-Eighth,U.S. Court of Appeals for the Eighth Circuit,court_of_appeals,25-1454,2025,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00023,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,10-10621,2010,civil appeal,Brownstone Law attorneys
+BSL-D00024,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,10-15838,2010,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00025,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,11-10819,2011,civil appeal,Brownstone Law attorneys
+BSL-D00026,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,11-11418,2011,criminal appeal,Brownstone Law attorneys
+BSL-D00027,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,11-11420,2011,criminal appeal,Brownstone Law attorneys
+BSL-D00028,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,11-12059,2011,civil appeal,Brownstone Law attorneys
+BSL-D00029,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,11-12682,2011,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00030,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,11-15877,2011,criminal appeal,Brownstone Law attorneys
+BSL-D00031,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,12-10046,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00032,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,12-12172,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00033,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,12-15498,2012,civil appeal,Brownstone Law attorneys
+BSL-D00034,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,13-11804,2013,civil appeal,Brownstone Law attorneys
+BSL-D00035,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,14-11309,2014,civil appeal,Brownstone Law attorneys
+BSL-D00036,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,14-12316,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00037,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,14-12591,2014,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00038,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,14-15826,2014,civil appeal,Brownstone Law attorneys
+BSL-D00039,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,15-10116,2015,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00040,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,15-10508,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00041,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,15-10937,2015,civil appeal,Brownstone Law attorneys
+BSL-D00042,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,15-12100,2015,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00043,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,15-15525,2015,original proceeding,Brownstone Law attorneys
+BSL-D00044,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,16-10233,2016,original proceeding,Brownstone Law attorneys
+BSL-D00045,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-10742,2018,civil appeal,Brownstone Law attorneys
+BSL-D00046,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-11009,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00047,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-11236,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00048,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-12574,2018,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00049,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-13531,2018,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00050,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-13868,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00051,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-14923,2018,civil appeal,Brownstone Law attorneys
+BSL-D00052,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,18-15277,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00053,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,19-10238,2019,civil appeal,Brownstone Law attorneys
+BSL-D00054,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,19-10873,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00055,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,19-11342,2019,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00056,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,19-12637,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00057,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,19-13507,2019,civil appeal,Brownstone Law attorneys
+BSL-D00058,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,19-13765,2019,civil appeal,Brownstone Law attorneys
+BSL-D00059,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,20-11445,2020,original proceeding,Brownstone Law attorneys
+BSL-D00060,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,20-11610,2020,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00061,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,20-12336,2020,original proceeding,Brownstone Law attorneys
+BSL-D00062,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,20-13958,2020,civil appeal,Brownstone Law attorneys
+BSL-D00063,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,20-14702,2020,original proceeding,Brownstone Law attorneys
+BSL-D00064,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,20-14850,2020,civil appeal,Brownstone Law attorneys
+BSL-D00065,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,21-11128,2021,original proceeding,Brownstone Law attorneys
+BSL-D00066,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,22-12962,2022,civil appeal,Brownstone Law attorneys
+BSL-D00067,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,23-11479,2023,criminal appeal,Brownstone Law attorneys
+BSL-D00068,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,23-11574,2023,original proceeding,Brownstone Law attorneys
+BSL-D00069,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,23-12064,2023,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00070,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,23-13098,2023,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00071,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,24-11557,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00072,CA-Eleventh,U.S. Court of Appeals for the Eleventh Circuit,court_of_appeals,24-12421,2024,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00073,CA-Federal,U.S. Court of Appeals for the Federal Circuit,court_of_appeals,17-2368,2017,civil appeal,Brownstone Law attorneys
+BSL-D00074,CA-Federal,U.S. Court of Appeals for the Federal Circuit,court_of_appeals,22-2193,2022,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00075,CA-Federal,U.S. Court of Appeals for the Federal Circuit,court_of_appeals,24-2332,2024,other,Brownstone Law attorneys
+BSL-D00076,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,12-30196,2012,civil appeal,Brownstone Law attorneys
+BSL-D00077,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,12-51192,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00078,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-10096,2013,civil appeal,Brownstone Law attorneys
+BSL-D00079,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-10294,2013,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00080,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-10691,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00081,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-30837,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00082,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-40312,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00083,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-40563,2013,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00084,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-50226,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00085,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-50282,2013,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00086,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,13-50917,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00087,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,14-10568,2014,civil appeal,Brownstone Law attorneys
+BSL-D00088,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,14-10882,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00089,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,14-51148,2014,civil appeal,Brownstone Law attorneys
+BSL-D00090,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,16-10738,2016,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00091,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,16-30660,2016,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00092,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,16-40120,2016,original proceeding,Brownstone Law attorneys
+BSL-D00093,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,16-40121,2016,original proceeding,Brownstone Law attorneys
+BSL-D00094,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,16-40207,2016,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00095,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,16-40395,2016,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00096,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,18-30576,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00097,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,19-30001,2019,civil appeal,Brownstone Law attorneys
+BSL-D00098,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,19-50743,2019,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00099,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,19-60397,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00100,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,19-60398,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00101,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,20-60316,2020,civil appeal,Brownstone Law attorneys
+BSL-D00102,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,21-20419,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00103,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,21-30021,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00104,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,21-30486,2021,civil appeal,Brownstone Law attorneys
+BSL-D00105,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,21-40511,2021,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00106,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,21-50683,2021,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00107,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,21-51045,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00108,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,22-20415,2022,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00109,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,22-30239,2022,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00110,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,22-40017,2022,original proceeding,Brownstone Law attorneys
+BSL-D00111,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,22-40154,2022,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00112,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,22-50542,2022,civil appeal,Brownstone Law attorneys
+BSL-D00113,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,23-10620,2023,criminal appeal,Brownstone Law attorneys
+BSL-D00114,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,24-10305,2024,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00115,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,24-20121,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00116,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,24-20188,2024,original proceeding,Brownstone Law attorneys
+BSL-D00117,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,24-20254,2024,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00118,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,24-50945,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00119,CA-Fifth,U.S. Court of Appeals for the Fifth Circuit,court_of_appeals,25-50748,2025,original proceeding,Brownstone Law attorneys
+BSL-D00120,CA-First,U.S. Court of Appeals for the First Circuit,court_of_appeals,12-2336,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00121,CA-First,U.S. Court of Appeals for the First Circuit,court_of_appeals,12-2349,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00122,CA-First,U.S. Court of Appeals for the First Circuit,court_of_appeals,24-1007,2024,civil appeal,Brownstone Law attorneys
+BSL-D00123,CA-First,U.S. Court of Appeals for the First Circuit,court_of_appeals,24-1045,2024,civil appeal,Brownstone Law attorneys
+BSL-D00124,CA-First,U.S. Court of Appeals for the First Circuit,court_of_appeals,25-1420,2025,civil appeal,Brownstone Law attorneys
+BSL-D00125,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,11-2407,2011,civil appeal,Brownstone Law attorneys
+BSL-D00126,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,12-1323,2012,civil appeal,Brownstone Law attorneys
+BSL-D00127,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,12-4668,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00128,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,13-1366,2013,civil appeal,Brownstone Law attorneys
+BSL-D00129,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,13-7396,2013,civil appeal,Brownstone Law attorneys
+BSL-D00130,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,14-2033,2014,civil appeal,Brownstone Law attorneys
+BSL-D00131,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,16-6859,2016,civil appeal,Brownstone Law attorneys
+BSL-D00132,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,17-7586,2017,criminal appeal,Brownstone Law attorneys
+BSL-D00133,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,18-4862,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00134,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,18-6629,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00135,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,18-7244,2018,civil appeal,Brownstone Law attorneys
+BSL-D00136,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,19-1174,2019,civil appeal,Brownstone Law attorneys
+BSL-D00137,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,19-7418,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00138,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,20-1633,2020,civil appeal,Brownstone Law attorneys
+BSL-D00139,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,20-4281,2020,criminal appeal,Brownstone Law attorneys
+BSL-D00140,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,22-105,2022,original proceeding,Brownstone Law attorneys
+BSL-D00141,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,23-4034,2023,criminal appeal,Brownstone Law attorneys
+BSL-D00142,CA-Fourth,U.S. Court of Appeals for the Fourth Circuit,court_of_appeals,23-6470,2023,civil appeal,Brownstone Law attorneys
+BSL-D00143,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,12-30167,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00144,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,12-30391,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00145,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,12-55437,2012,civil appeal,Brownstone Law attorneys
+BSL-D00146,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,13-10256,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00147,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,13-16748,2013,civil appeal,Brownstone Law attorneys
+BSL-D00148,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,13-17223,2013,civil appeal,Brownstone Law attorneys
+BSL-D00149,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,13-36189,2013,civil appeal,Brownstone Law attorneys
+BSL-D00150,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,13-56805,2013,civil appeal,Brownstone Law attorneys
+BSL-D00151,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,14-10555,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00152,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,14-30194,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00153,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,17-56007,2017,civil appeal,Brownstone Law attorneys
+BSL-D00154,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,17-56888,2017,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00155,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,17-72049,2017,other,Brownstone Law attorneys
+BSL-D00156,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,18-30234,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00157,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,18-56354,2018,civil appeal,Brownstone Law attorneys
+BSL-D00158,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,20-17245,2020,civil appeal,Brownstone Law attorneys
+BSL-D00159,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,21-15488,2021,civil appeal,Brownstone Law attorneys
+BSL-D00160,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,21-15717,2021,civil appeal,Brownstone Law attorneys
+BSL-D00161,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,21-70834,2021,original proceeding,Brownstone Law attorneys
+BSL-D00162,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,21-71076,2021,original proceeding,Brownstone Law attorneys
+BSL-D00163,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,22-15778,2022,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00164,CA-Ninth,U.S. Court of Appeals for the Ninth Circuit,court_of_appeals,23-15296,2023,civil appeal,Brownstone Law attorneys
+BSL-D00165,CA-Second,U.S. Court of Appeals for the Second Circuit,court_of_appeals,12-206,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00166,CA-Second,U.S. Court of Appeals for the Second Circuit,court_of_appeals,12-208,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00167,CA-Second,U.S. Court of Appeals for the Second Circuit,court_of_appeals,12-4593,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00168,CA-Second,U.S. Court of Appeals for the Second Circuit,court_of_appeals,21-1780,2021,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00169,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,12-1923,2012,civil appeal,Brownstone Law attorneys
+BSL-D00170,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,13-2050,2013,civil appeal,Brownstone Law attorneys
+BSL-D00171,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,13-3895,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00172,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,15-3549,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00173,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,18-2350,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00174,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,19-2600,2019,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00175,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,20-1199,2020,civil appeal,Brownstone Law attorneys
+BSL-D00176,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,20-1673,2020,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00177,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,20-2270,2020,criminal appeal,Brownstone Law attorneys
+BSL-D00178,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,20-3250,2020,civil appeal,Brownstone Law attorneys
+BSL-D00179,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,21-1369,2021,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00180,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,21-1380,2021,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00181,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,21-2463,2021,civil appeal,Brownstone Law attorneys
+BSL-D00182,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,21-2935,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00183,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,23-2472,2023,criminal appeal,Brownstone Law attorneys
+BSL-D00184,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,23-2574,2023,civil appeal,Brownstone Law attorneys
+BSL-D00185,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,23-2963,2023,civil appeal,Brownstone Law attorneys
+BSL-D00186,CA-Seventh,U.S. Court of Appeals for the Seventh Circuit,court_of_appeals,24-1970,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00187,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,11-5357,2011,criminal appeal,Brownstone Law attorneys
+BSL-D00188,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,12-2138,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00189,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,12-2338,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00190,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,12-2339,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00191,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,12-2441,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00192,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,12-2443,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00193,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,12-2559,2012,criminal appeal,Brownstone Law attorneys
+BSL-D00194,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,13-1164,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00195,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,13-1265,2013,civil appeal,Brownstone Law attorneys
+BSL-D00196,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,13-1594,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00197,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,13-1656,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00198,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,13-1803,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00199,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,14-1119,2014,civil appeal,Brownstone Law attorneys
+BSL-D00200,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,15-5517,2015,civil appeal,Brownstone Law attorneys
+BSL-D00201,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,16-3588,2016,original proceeding,Brownstone Law attorneys
+BSL-D00202,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,17-6281,2017,criminal appeal,Brownstone Law attorneys
+BSL-D00203,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,17-6449,2017,civil appeal,Brownstone Law attorneys
+BSL-D00204,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,19-3335,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00205,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,19-3521,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00206,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,19-3573,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00207,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,19-5405,2019,civil appeal,Brownstone Law attorneys
+BSL-D00208,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,19-5830,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00209,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,19-5929,2019,original proceeding,Brownstone Law attorneys
+BSL-D00210,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,20-1317,2020,original proceeding,Brownstone Law attorneys
+BSL-D00211,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,20-3160,2020,criminal appeal,Brownstone Law attorneys
+BSL-D00212,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,20-3539,2020,civil appeal,Brownstone Law attorneys
+BSL-D00213,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,20-5566,2020,civil appeal,Brownstone Law attorneys
+BSL-D00214,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,20-6153,2020,criminal appeal,Brownstone Law attorneys
+BSL-D00215,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,21-3122,2021,original proceeding,Brownstone Law attorneys
+BSL-D00216,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,21-5345,2021,civil appeal,Brownstone Law attorneys
+BSL-D00217,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,22-3185,2022,criminal appeal,Brownstone Law attorneys
+BSL-D00218,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,22-3947,2022,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00219,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,22-5696,2022,civil appeal,Brownstone Law attorneys
+BSL-D00220,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,23-1436,2023,civil appeal,Brownstone Law attorneys
+BSL-D00221,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,23-5776,2023,original proceeding,Brownstone Law attorneys
+BSL-D00222,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,24-1493,2024,original proceeding,Brownstone Law attorneys
+BSL-D00223,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,24-5768,2024,civil appeal,Brownstone Law attorneys
+BSL-D00224,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,24-6118,2024,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00225,CA-Sixth,U.S. Court of Appeals for the Sixth Circuit,court_of_appeals,25-5251,2025,civil appeal,Brownstone Law attorneys
+BSL-D00226,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,13-4099,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00227,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,13-5099,2013,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00228,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,13-5138,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00229,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,16-1354,2016,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00230,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,16-2042,2016,original proceeding,Brownstone Law attorneys
+BSL-D00231,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,18-6129,2018,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00232,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,19-1459,2019,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00233,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,21-6021,2021,original proceeding,Brownstone Law attorneys
+BSL-D00234,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,21-6060,2021,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00235,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,22-8057,2022,criminal appeal,Brownstone Law attorneys
+BSL-D00236,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,24-1174,2024,original proceeding,Brownstone Law attorneys
+BSL-D00237,CA-Tenth,U.S. Court of Appeals for the Tenth Circuit,court_of_appeals,24-1234,2024,original proceeding,Brownstone Law attorneys
+BSL-D00238,CA-Third,U.S. Court of Appeals for the Third Circuit,court_of_appeals,13-2388,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00239,CA-Third,U.S. Court of Appeals for the Third Circuit,court_of_appeals,13-2532,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00240,CA-Third,U.S. Court of Appeals for the Third Circuit,court_of_appeals,18-2081,2018,original proceeding,Brownstone Law attorneys
+BSL-D00241,CA-Third,U.S. Court of Appeals for the Third Circuit,court_of_appeals,18-3116,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00242,CA-Third,U.S. Court of Appeals for the Third Circuit,court_of_appeals,20-1665,2020,civil appeal,Brownstone Law attorneys
+BSL-D00243,CA-Third,U.S. Court of Appeals for the Third Circuit,court_of_appeals,21-3326,2021,original proceeding,Brownstone Law attorneys
+BSL-D00244,TX-CCA,TX-CCA,state_high_criminal,"WR-80,669-01",2013,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00245,TX-CCA,TX-CCA,state_high_criminal,"WR-80,697-01",2013,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00246,TX-CCA,TX-CCA,state_high_criminal,PD-0367-14,2014,petition for discretionary review,Brownstone Law attorneys
+BSL-D00247,TX-CCA,TX-CCA,state_high_criminal,PD-0502-14,2014,petition for discretionary review,Brownstone Law attorneys
+BSL-D00248,TX-CCA,TX-CCA,state_high_criminal,PD-1047-14,2014,petition for discretionary review,Brownstone Law attorneys
+BSL-D00249,TX-CCA,TX-CCA,state_high_criminal,PD-1498-14,2014,petition for discretionary review,Brownstone Law attorneys
+BSL-D00250,TX-CCA,TX-CCA,state_high_criminal,"WR-80,918-01",2014,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00251,TX-CCA,TX-CCA,state_high_criminal,PD-0475-15,2015,petition for discretionary review,Brownstone Law attorneys
+BSL-D00252,TX-CCA,TX-CCA,state_high_criminal,PD-0792-15,2015,petition for discretionary review,Brownstone Law attorneys
+BSL-D00253,TX-CCA,TX-CCA,state_high_criminal,PD-1287-15,2015,petition for discretionary review,Brownstone Law attorneys
+BSL-D00254,TX-CCA,TX-CCA,state_high_criminal,"WR-64,453-02",2015,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00255,TX-CCA,TX-CCA,state_high_criminal,"WR-84,474-01",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00256,TX-CCA,TX-CCA,state_high_criminal,"WR-84,474-02",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00257,TX-CCA,TX-CCA,state_high_criminal,"WR-84,474-03",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00258,TX-CCA,TX-CCA,state_high_criminal,"WR-84,514-01",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00259,TX-CCA,TX-CCA,state_high_criminal,"WR-84,578-01",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00260,TX-CCA,TX-CCA,state_high_criminal,"WR-85,072-02",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00261,TX-CCA,TX-CCA,state_high_criminal,"WR-85,654-02",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00262,TX-CCA,TX-CCA,state_high_criminal,"WR-85,713-01",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00263,TX-CCA,TX-CCA,state_high_criminal,"WR-85,763-01",2016,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00264,TX-CCA,TX-CCA,state_high_criminal,"WR-64,453-03",2017,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00265,TX-CCA,TX-CCA,state_high_criminal,"WR-65,458-02",2017,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00266,TX-CCA,TX-CCA,state_high_criminal,"WR-65,458-03",2017,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00267,TX-CCA,TX-CCA,state_high_criminal,"WR-83,684-02",2017,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00268,TX-CCA,TX-CCA,state_high_criminal,"WR-84,514-02",2017,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00269,TX-CCA,TX-CCA,state_high_criminal,"WR-88,195-01",2018,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00270,TX-CCA,TX-CCA,state_high_criminal,"WR-88,566-01",2018,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00271,TX-CCA,TX-CCA,state_high_criminal,"WR-89,209-01",2018,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00272,TX-CCA,TX-CCA,state_high_criminal,PD-0989-19,2019,petition for discretionary review,Brownstone Law attorneys
+BSL-D00273,TX-CCA,TX-CCA,state_high_criminal,"WR-89,494-01",2019,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00274,TX-CCA,TX-CCA,state_high_criminal,"WR-89,494-02",2019,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00275,TX-CCA,TX-CCA,state_high_criminal,"WR-90,217-01",2019,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00276,TX-CCA,TX-CCA,state_high_criminal,"WR-90,217-02",2019,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00277,TX-CCA,TX-CCA,state_high_criminal,PD-0461-20,2020,petition for discretionary review,Brownstone Law attorneys
+BSL-D00278,TX-CCA,TX-CCA,state_high_criminal,"WR-50,219-04",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00279,TX-CCA,TX-CCA,state_high_criminal,"WR-50,219-05",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00280,TX-CCA,TX-CCA,state_high_criminal,"WR-80,368-03",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00281,TX-CCA,TX-CCA,state_high_criminal,"WR-88,279-03",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00282,TX-CCA,TX-CCA,state_high_criminal,"WR-90,801-01",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00283,TX-CCA,TX-CCA,state_high_criminal,"WR-90,801-02",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00284,TX-CCA,TX-CCA,state_high_criminal,"WR-90,840-01",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00285,TX-CCA,TX-CCA,state_high_criminal,"WR-90,841-01",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00286,TX-CCA,TX-CCA,state_high_criminal,"WR-91,174-01",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00287,TX-CCA,TX-CCA,state_high_criminal,"WR-91,612-01",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00288,TX-CCA,TX-CCA,state_high_criminal,"WR-92,160-01",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00289,TX-CCA,TX-CCA,state_high_criminal,"WR-92,180-01",2020,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00290,TX-CCA,TX-CCA,state_high_criminal,PD-0073-21,2021,petition for discretionary review,Brownstone Law attorneys
+BSL-D00291,TX-CCA,TX-CCA,state_high_criminal,PD-0468-21,2021,petition for discretionary review,Brownstone Law attorneys
+BSL-D00292,TX-CCA,TX-CCA,state_high_criminal,"WR-92,160-02",2021,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00293,TX-CCA,TX-CCA,state_high_criminal,"WR-92,314-01",2021,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00294,TX-CCA,TX-CCA,state_high_criminal,"WR-92,358-01",2021,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00295,TX-CCA,TX-CCA,state_high_criminal,"WR-92,383-01",2021,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00296,TX-CCA,TX-CCA,state_high_criminal,"WR-92,649-01",2021,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00297,TX-CCA,TX-CCA,state_high_criminal,"WR-92,649-02",2021,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00298,TX-CCA,TX-CCA,state_high_criminal,PD-0485-22,2022,petition for discretionary review,Brownstone Law attorneys
+BSL-D00299,TX-CCA,TX-CCA,state_high_criminal,"WR-94,211-01",2022,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00300,TX-CCA,TX-CCA,state_high_criminal,PD-0483-23,2023,petition for discretionary review,Brownstone Law attorneys
+BSL-D00301,TX-CCA,TX-CCA,state_high_criminal,"WR-94,524-01",2023,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00302,TX-CCA,TX-CCA,state_high_criminal,"WR-94,524-02",2023,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00303,TX-CCA,TX-CCA,state_high_criminal,"WR-94,623-01",2023,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00304,TX-CCA,TX-CCA,state_high_criminal,"WR-94,758-01",2023,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00305,TX-CCA,TX-CCA,state_high_criminal,"WR-95,060-01",2023,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00306,TX-CCA,TX-CCA,state_high_criminal,PD-0466-24,2024,petition for discretionary review,Brownstone Law attorneys
+BSL-D00307,TX-CCA,TX-CCA,state_high_criminal,"WR-83,684-03",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00308,TX-CCA,TX-CCA,state_high_criminal,"WR-95,060-02",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00309,TX-CCA,TX-CCA,state_high_criminal,"WR-95,678-01",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00310,TX-CCA,TX-CCA,state_high_criminal,"WR-95,678-02",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00311,TX-CCA,TX-CCA,state_high_criminal,"WR-95,678-03",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00312,TX-CCA,TX-CCA,state_high_criminal,"WR-95,678-04",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00313,TX-CCA,TX-CCA,state_high_criminal,"WR-96,018-01",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00314,TX-CCA,TX-CCA,state_high_criminal,"WR-96,153-01",2024,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00315,TX-CCA,TX-CCA,state_high_criminal,PD-0283-25,2025,petition for discretionary review,Brownstone Law attorneys
+BSL-D00316,TX-CCA,TX-CCA,state_high_criminal,PD-1014-25,2025,petition for discretionary review,Brownstone Law attorneys
+BSL-D00317,TX-CCA,TX-CCA,state_high_criminal,"WR-94,758-02",2025,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00318,TX-CCA,TX-CCA,state_high_criminal,"WR-96,641-01",2025,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00319,TX-CCA,TX-CCA,state_high_criminal,"WR-96,641-02",2025,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00320,TX-CCA,TX-CCA,state_high_criminal,"WR-96,974-01",2025,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00321,TX-CCA,TX-CCA,state_high_criminal,"WR-97,115-01",2025,Texas Art. 11.07 habeas application,Brownstone Law attorneys
+BSL-D00322,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2006-2394,2006,appeal,Brownstone Law attorneys
+BSL-D00323,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-0127,2007,appeal,Brownstone Law attorneys
+BSL-D00324,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-0238,2007,appeal,Brownstone Law attorneys
+BSL-D00325,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-0252,2007,appeal,Brownstone Law attorneys
+BSL-D00326,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-1125,2007,appeal,Brownstone Law attorneys
+BSL-D00327,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-1152,2007,original proceeding,Brownstone Law attorneys
+BSL-D00328,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-1307,2007,appeal,Brownstone Law attorneys
+BSL-D00329,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-1773,2007,original proceeding,Brownstone Law attorneys
+BSL-D00330,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-2796,2007,appeal,Brownstone Law attorneys
+BSL-D00331,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-2866,2007,appeal,Brownstone Law attorneys
+BSL-D00332,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-2985,2007,appeal,Brownstone Law attorneys
+BSL-D00333,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-3885,2007,original proceeding,Brownstone Law attorneys
+BSL-D00334,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2007-4342,2007,appeal,Brownstone Law attorneys
+BSL-D00335,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2008-0158,2008,appeal,Brownstone Law attorneys
+BSL-D00336,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2008-0294,2008,appeal,Brownstone Law attorneys
+BSL-D00337,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2008-0956,2008,original proceeding,Brownstone Law attorneys
+BSL-D00338,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2008-1924,2008,appeal,Brownstone Law attorneys
+BSL-D00339,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2008-2544,2008,appeal,Brownstone Law attorneys
+BSL-D00340,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2008-2763,2008,appeal,Brownstone Law attorneys
+BSL-D00341,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2008-4550,2008,appeal,Brownstone Law attorneys
+BSL-D00342,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-0585,2009,appeal,Brownstone Law attorneys
+BSL-D00343,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-1038,2009,appeal,Brownstone Law attorneys
+BSL-D00344,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-1145,2009,appeal,Brownstone Law attorneys
+BSL-D00345,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-1371,2009,appeal,Brownstone Law attorneys
+BSL-D00346,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-2370,2009,appeal,Brownstone Law attorneys
+BSL-D00347,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-2945,2009,appeal,Brownstone Law attorneys
+BSL-D00348,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-3092,2009,appeal,Brownstone Law attorneys
+BSL-D00349,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-4510,2009,appeal,Brownstone Law attorneys
+BSL-D00350,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2009-4609,2009,original proceeding,Brownstone Law attorneys
+BSL-D00351,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-0232,2010,appeal,Brownstone Law attorneys
+BSL-D00352,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-0966,2010,appeal,Brownstone Law attorneys
+BSL-D00353,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-1042,2010,appeal,Brownstone Law attorneys
+BSL-D00354,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-1190,2010,appeal,Brownstone Law attorneys
+BSL-D00355,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-1306,2010,appeal,Brownstone Law attorneys
+BSL-D00356,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-1899,2010,appeal,Brownstone Law attorneys
+BSL-D00357,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-2989,2010,appeal,Brownstone Law attorneys
+BSL-D00358,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-3026,2010,appeal,Brownstone Law attorneys
+BSL-D00359,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-4027,2010,appeal,Brownstone Law attorneys
+BSL-D00360,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-4036,2010,appeal,Brownstone Law attorneys
+BSL-D00361,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2010-4271,2010,appeal,Brownstone Law attorneys
+BSL-D00362,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-0108,2011,appeal,Brownstone Law attorneys
+BSL-D00363,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-0318,2011,appeal,Brownstone Law attorneys
+BSL-D00364,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-0323,2011,appeal,Brownstone Law attorneys
+BSL-D00365,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-0454,2011,appeal,Brownstone Law attorneys
+BSL-D00366,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-1151,2011,appeal,Brownstone Law attorneys
+BSL-D00367,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-1316,2011,appeal,Brownstone Law attorneys
+BSL-D00368,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-1586,2011,appeal,Brownstone Law attorneys
+BSL-D00369,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-1721,2011,appeal,Brownstone Law attorneys
+BSL-D00370,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-2039,2011,appeal,Brownstone Law attorneys
+BSL-D00371,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-2124,2011,appeal,Brownstone Law attorneys
+BSL-D00372,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-2506,2011,appeal,Brownstone Law attorneys
+BSL-D00373,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-2781,2011,original proceeding,Brownstone Law attorneys
+BSL-D00374,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-2970,2011,appeal,Brownstone Law attorneys
+BSL-D00375,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-2982,2011,original proceeding,Brownstone Law attorneys
+BSL-D00376,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-3630,2011,appeal,Brownstone Law attorneys
+BSL-D00377,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2011-4395,2011,appeal,Brownstone Law attorneys
+BSL-D00378,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2012-1786,2012,appeal,Brownstone Law attorneys
+BSL-D00379,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2012-3618,2012,appeal,Brownstone Law attorneys
+BSL-D00380,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2014-1287,2014,appeal,Brownstone Law attorneys
+BSL-D00381,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2014-1433,2014,appeal,Brownstone Law attorneys
+BSL-D00382,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2014-3080,2014,appeal,Brownstone Law attorneys
+BSL-D00383,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2014-4525,2014,appeal,Brownstone Law attorneys
+BSL-D00384,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2015-0305,2015,original proceeding,Brownstone Law attorneys
+BSL-D00385,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2015-1037,2015,appeal,Brownstone Law attorneys
+BSL-D00386,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2015-1150,2015,original proceeding,Brownstone Law attorneys
+BSL-D00387,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2015-1673,2015,appeal,Brownstone Law attorneys
+BSL-D00388,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2015-3978,2015,appeal,Brownstone Law attorneys
+BSL-D00389,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2015-4151,2015,appeal,Brownstone Law attorneys
+BSL-D00390,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2016-0763,2016,appeal,Brownstone Law attorneys
+BSL-D00391,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2017-3750,2017,appeal,Brownstone Law attorneys
+BSL-D00392,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2017-3778,2017,original proceeding,Brownstone Law attorneys
+BSL-D00393,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2017-4080,2017,appeal,Brownstone Law attorneys
+BSL-D00394,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2018-0188,2018,appeal,Brownstone Law attorneys
+BSL-D00395,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2018-0593,2018,appeal,Brownstone Law attorneys
+BSL-D00396,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2018-0865,2018,appeal,Brownstone Law attorneys
+BSL-D00397,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2018-1093,2018,appeal,Brownstone Law attorneys
+BSL-D00398,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2018-2892,2018,appeal,Brownstone Law attorneys
+BSL-D00399,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2019-1339,2019,appeal,Brownstone Law attorneys
+BSL-D00400,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2019-2277,2019,appeal,Brownstone Law attorneys
+BSL-D00401,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2020-0134,2020,original proceeding,Brownstone Law attorneys
+BSL-D00402,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2021-1548,2021,appeal,Brownstone Law attorneys
+BSL-D00403,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2021-2752,2021,appeal,Brownstone Law attorneys
+BSL-D00404,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2022-2089,2022,appeal,Brownstone Law attorneys
+BSL-D00405,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2022-3009,2022,appeal,Brownstone Law attorneys
+BSL-D00406,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2023-0155,2022,appeal,Brownstone Law attorneys
+BSL-D00407,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2023-0967,2023,appeal,Brownstone Law attorneys
+BSL-D00408,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2023-1084,2023,appeal,Brownstone Law attorneys
+BSL-D00409,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2023-1264,2023,appeal,Brownstone Law attorneys
+BSL-D00410,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2023-1266,2023,appeal,Brownstone Law attorneys
+BSL-D00411,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2023-1859,2023,appeal,Brownstone Law attorneys
+BSL-D00412,FL-DCA-Fifth,FL-DCA-Fifth,state_intermediate,5D2023-3605,2023,appeal,Brownstone Law attorneys
+BSL-D00413,FL-DCA-First,FL-DCA-First,state_intermediate,1D2022-1884,2022,appeal,Brownstone Law attorneys
+BSL-D00414,FL-DCA-First,FL-DCA-First,state_intermediate,1D2022-2787,2022,appeal,Brownstone Law attorneys
+BSL-D00415,FL-DCA-First,FL-DCA-First,state_intermediate,1D2022-3570,2022,appeal,Brownstone Law attorneys
+BSL-D00416,FL-DCA-First,FL-DCA-First,state_intermediate,1D2022-4212,2022,appeal,Brownstone Law attorneys
+BSL-D00417,FL-DCA-First,FL-DCA-First,state_intermediate,1D2023-1326,2023,appeal,Brownstone Law attorneys
+BSL-D00418,FL-DCA-First,FL-DCA-First,state_intermediate,1D2023-2886,2023,appeal,Brownstone Law attorneys
+BSL-D00419,FL-DCA-First,FL-DCA-First,state_intermediate,1D2024-1616,2024,appeal,Brownstone Law attorneys
+BSL-D00420,FL-DCA-First,FL-DCA-First,state_intermediate,1D2025-3412,2025,appeal,Brownstone Law attorneys
+BSL-D00421,FL-DCA-First,FL-DCA-First,state_intermediate,1D2026-2678,2026,original proceeding,Brownstone Law attorneys
+BSL-D00422,FL-DCA-Fourth,FL-DCA-Fourth,state_intermediate,4D2010-1318,2010,appeal,Brownstone Law attorneys
+BSL-D00423,FL-DCA-Fourth,FL-DCA-Fourth,state_intermediate,4D2011-2628,2011,appeal,Brownstone Law attorneys
+BSL-D00424,FL-DCA-Fourth,FL-DCA-Fourth,state_intermediate,4D2011-3210,2011,appeal,Brownstone Law attorneys
+BSL-D00425,FL-DCA-Fourth,FL-DCA-Fourth,state_intermediate,4D2018-3083,2018,appeal,Brownstone Law attorneys
+BSL-D00426,FL-DCA-Fourth,FL-DCA-Fourth,state_intermediate,4D2023-3144,2023,appeal,Brownstone Law attorneys
+BSL-D00427,FL-DCA-Fourth,FL-DCA-Fourth,state_intermediate,4D2024-2744,2024,appeal,Brownstone Law attorneys
+BSL-D00428,FL-DCA-Fourth,FL-DCA-Fourth,state_intermediate,4D2025-0015,2025,appeal,Brownstone Law attorneys
+BSL-D00429,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2008-1190,2008,original proceeding,Brownstone Law attorneys
+BSL-D00430,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2008-5408,2008,appeal,Brownstone Law attorneys
+BSL-D00431,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2009-3107,2009,appeal,Brownstone Law attorneys
+BSL-D00432,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2009-5480,2009,appeal,Brownstone Law attorneys
+BSL-D00433,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2011-0597,2011,appeal,Brownstone Law attorneys
+BSL-D00434,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2011-0785,2011,appeal,Brownstone Law attorneys
+BSL-D00435,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2011-1651,2011,appeal,Brownstone Law attorneys
+BSL-D00436,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2011-2829,2011,appeal,Brownstone Law attorneys
+BSL-D00437,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2011-3040,2011,appeal,Brownstone Law attorneys
+BSL-D00438,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2011-5124,2011,appeal,Brownstone Law attorneys
+BSL-D00439,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2012-0157,2012,appeal,Brownstone Law attorneys
+BSL-D00440,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2012-0568,2012,appeal,Brownstone Law attorneys
+BSL-D00441,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2014-4456,2014,appeal,Brownstone Law attorneys
+BSL-D00442,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2014-5610,2014,original proceeding,Brownstone Law attorneys
+BSL-D00443,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2015-4431,2015,appeal,Brownstone Law attorneys
+BSL-D00444,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2018-0692,2018,appeal,Brownstone Law attorneys
+BSL-D00445,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2018-2307,2018,appeal,Brownstone Law attorneys
+BSL-D00446,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2018-5104,2018,appeal,Brownstone Law attorneys
+BSL-D00447,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2019-0183,2019,appeal,Brownstone Law attorneys
+BSL-D00448,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2019-2435,2019,appeal,Brownstone Law attorneys
+BSL-D00449,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2019-3147,2019,appeal,Brownstone Law attorneys
+BSL-D00450,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2019-4110,2019,appeal,Brownstone Law attorneys
+BSL-D00451,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0143,2020,appeal,Brownstone Law attorneys
+BSL-D00452,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0146,2020,appeal,Brownstone Law attorneys
+BSL-D00453,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0147,2020,appeal,Brownstone Law attorneys
+BSL-D00454,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0148,2020,appeal,Brownstone Law attorneys
+BSL-D00455,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0149,2020,appeal,Brownstone Law attorneys
+BSL-D00456,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0150,2020,appeal,Brownstone Law attorneys
+BSL-D00457,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0151,2020,appeal,Brownstone Law attorneys
+BSL-D00458,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0155,2020,appeal,Brownstone Law attorneys
+BSL-D00459,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0156,2020,appeal,Brownstone Law attorneys
+BSL-D00460,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0158,2020,appeal,Brownstone Law attorneys
+BSL-D00461,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2020-0560,2020,appeal,Brownstone Law attorneys
+BSL-D00462,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2021-0439,2021,appeal,Brownstone Law attorneys
+BSL-D00463,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2022-0863,2022,appeal,Brownstone Law attorneys
+BSL-D00464,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2022-0907,2022,appeal,Brownstone Law attorneys
+BSL-D00465,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2022-3236,2022,appeal,Brownstone Law attorneys
+BSL-D00466,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2022-3747,2022,appeal,Brownstone Law attorneys
+BSL-D00467,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2022-4005,2022,appeal,Brownstone Law attorneys
+BSL-D00468,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2023-1777,2023,appeal,Brownstone Law attorneys
+BSL-D00469,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2024-0977,2024,appeal,Brownstone Law attorneys
+BSL-D00470,FL-DCA-Second,FL-DCA-Second,state_intermediate,2D2025-3043,2025,appeal,Brownstone Law attorneys
+BSL-D00471,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2023-0728,2022,appeal,Brownstone Law attorneys
+BSL-D00472,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2023-2543,2023,appeal,Brownstone Law attorneys
+BSL-D00473,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2023-3678,2023,appeal,Brownstone Law attorneys
+BSL-D00474,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2024-1359,2024,appeal,Brownstone Law attorneys
+BSL-D00475,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2024-2442,2024,appeal,Brownstone Law attorneys
+BSL-D00476,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2024-2557,2024,appeal,Brownstone Law attorneys
+BSL-D00477,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2025-0458,2025,appeal,Brownstone Law attorneys
+BSL-D00478,FL-DCA-Sixth,FL-DCA-Sixth,state_intermediate,6D2025-0769,2025,appeal,Brownstone Law attorneys
+BSL-D00479,FL-DCA-Third,FL-DCA-Third,state_intermediate,3D2015-1892,2015,appeal,Brownstone Law attorneys
+BSL-D00480,FL-DCA-Third,FL-DCA-Third,state_intermediate,3D2019-1580,2019,appeal,Brownstone Law attorneys
+BSL-D00481,FL-DCA-Third,FL-DCA-Third,state_intermediate,3D2021-1829,2021,appeal,Brownstone Law attorneys
+BSL-D00482,FL-DCA-Third,FL-DCA-Third,state_intermediate,3D2022-1666,2022,appeal,Brownstone Law attorneys
+BSL-D00483,FL-DCA-Third,FL-DCA-Third,state_intermediate,3D2024-1515,2024,appeal,Brownstone Law attorneys
+BSL-D00484,GA-COA,Georgia Court of Appeals,state_intermediate,A15A2376,2015,appeal,Brownstone Law attorneys
+BSL-D00485,GA-COA,Georgia Court of Appeals,state_intermediate,A17A1305,2017,appeal,Brownstone Law attorneys
+BSL-D00486,GA-COA,Georgia Court of Appeals,state_intermediate,A18A0842,2018,appeal,Brownstone Law attorneys
+BSL-D00487,GA-COA,Georgia Court of Appeals,state_intermediate,A18A1346,2018,appeal,Brownstone Law attorneys
+BSL-D00488,GA-COA,Georgia Court of Appeals,state_intermediate,A18A1347,2018,appeal,Brownstone Law attorneys
+BSL-D00489,GA-COA,Georgia Court of Appeals,state_intermediate,A18D0230,2018,petition for discretionary review,Brownstone Law attorneys
+BSL-D00490,GA-COA,Georgia Court of Appeals,state_intermediate,A18D0240,2018,petition for discretionary review,Brownstone Law attorneys
+BSL-D00491,GA-COA,Georgia Court of Appeals,state_intermediate,A19A1679,2019,appeal,Brownstone Law attorneys
+BSL-D00492,GA-COA,Georgia Court of Appeals,state_intermediate,A20A0760,2020,appeal,Brownstone Law attorneys
+BSL-D00493,GA-COA,Georgia Court of Appeals,state_intermediate,A20A1645,2020,appeal,Brownstone Law attorneys
+BSL-D00494,GA-COA,Georgia Court of Appeals,state_intermediate,A21A0592,2021,appeal,Brownstone Law attorneys
+BSL-D00495,GA-COA,Georgia Court of Appeals,state_intermediate,A21A1180,2021,appeal,Brownstone Law attorneys
+BSL-D00496,GA-COA,Georgia Court of Appeals,state_intermediate,A21A1379,2021,appeal,Brownstone Law attorneys
+BSL-D00497,GA-COA,Georgia Court of Appeals,state_intermediate,A21A1577,2021,appeal,Brownstone Law attorneys
+BSL-D00498,GA-COA,Georgia Court of Appeals,state_intermediate,A23A0887,2023,appeal,Brownstone Law attorneys
+BSL-D00499,GA-COA,Georgia Court of Appeals,state_intermediate,A23A1038,2023,appeal,Brownstone Law attorneys
+BSL-D00500,GA-COA,Georgia Court of Appeals,state_intermediate,A24A0231,2024,appeal,Brownstone Law attorneys
+BSL-D00501,GA-COA,Georgia Court of Appeals,state_intermediate,A24A0273,2024,appeal,Brownstone Law attorneys
+BSL-D00502,GA-COA,Georgia Court of Appeals,state_intermediate,A24A1279,2024,appeal,Brownstone Law attorneys
+BSL-D00503,GA-COA,Georgia Court of Appeals,state_intermediate,A24A1542,2024,appeal,Brownstone Law attorneys
+BSL-D00504,GA-COA,Georgia Court of Appeals,state_intermediate,A24D0232,2024,petition for discretionary review,Brownstone Law attorneys
+BSL-D00505,GA-COA,Georgia Court of Appeals,state_intermediate,A24E0037,2024,other,Brownstone Law attorneys
+BSL-D00506,GA-COA,Georgia Court of Appeals,state_intermediate,A25A1077,2025,appeal,Brownstone Law attorneys
+BSL-D00507,GA-COA,Georgia Court of Appeals,state_intermediate,A25A1680,2025,appeal,Brownstone Law attorneys
+BSL-D00508,MI-COA,MI-COA,state_intermediate,354566,2020,appeal,Brownstone Law attorneys
+BSL-D00509,MI-COA,MI-COA,state_intermediate,359403,2021,appeal,Brownstone Law attorneys
+BSL-D00510,MI-COA,MI-COA,state_intermediate,366340,2023,appeal,Brownstone Law attorneys
+BSL-D00511,MI-COA,MI-COA,state_intermediate,368644,2023,appeal,Brownstone Law attorneys
+BSL-D00512,MI-COA,MI-COA,state_intermediate,374006,2025,appeal,Brownstone Law attorneys
+BSL-D00513,MI-COA,MI-COA,state_intermediate,376691,2025,appeal,Brownstone Law attorneys
+BSL-D00514,TN-CCA,Tennessee Court of Criminal Appeals,state_intermediate,E2023-01107-CCA-R3-PC,2023,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00515,TN-CCA,Tennessee Court of Criminal Appeals,state_intermediate,M2023-01276-CCA-R3-PC,2023,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00516,TN-CCA,Tennessee Court of Criminal Appeals,state_intermediate,M2023-01659-CCA-R3-PC,2023,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00517,TN-CCA,Tennessee Court of Criminal Appeals,state_intermediate,W2023-00668-CCA-R3-PC,2023,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00518,TN-CCA,Tennessee Court of Criminal Appeals,state_intermediate,E2024-01856-CCA-R3-PC,2024,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00519,TN-CCA,Tennessee Court of Criminal Appeals,state_intermediate,M2024-01275-CCA-R3-CD,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00520,TN-COA,Tennessee Court of Appeals,state_intermediate,M2023-01116-COA-R3-CV,2023,civil appeal,Brownstone Law attorneys
+BSL-D00521,TX-COA-Eighth,TX-COA-Eighth,state_intermediate,08-13-00115-CR,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00522,TX-COA-Eleventh,TX-COA-Eleventh,state_intermediate,11-24-00096-CR,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00523,TX-COA-Fifth,TX-COA-Fifth,state_intermediate,05-19-00077-CR,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00524,TX-COA-Fifth,TX-COA-Fifth,state_intermediate,05-23-00389-CR,2023,criminal appeal,Brownstone Law attorneys
+BSL-D00525,TX-COA-First,TX-COA-First,state_intermediate,01-14-00026-CR,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00526,TX-COA-First,TX-COA-First,state_intermediate,01-15-00139-CR,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00527,TX-COA-First,TX-COA-First,state_intermediate,01-15-00330-CR,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00528,TX-COA-First,TX-COA-First,state_intermediate,01-15-00499-CR,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00529,TX-COA-First,TX-COA-First,state_intermediate,01-18-00687-CV,2018,civil appeal,Brownstone Law attorneys
+BSL-D00530,TX-COA-First,TX-COA-First,state_intermediate,01-18-00978-CR,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00531,TX-COA-First,TX-COA-First,state_intermediate,01-19-00156-CR,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00532,TX-COA-First,TX-COA-First,state_intermediate,01-20-00137-CR,2020,criminal appeal,Brownstone Law attorneys
+BSL-D00533,TX-COA-First,TX-COA-First,state_intermediate,01-23-00341-CR,2023,original proceeding,Brownstone Law attorneys
+BSL-D00534,TX-COA-Fourteenth,TX-COA-Fourteenth,state_intermediate,14-18-00945-CV,2018,civil appeal,Brownstone Law attorneys
+BSL-D00535,TX-COA-Fourteenth,TX-COA-Fourteenth,state_intermediate,14-23-00561-CR,2023,original proceeding,Brownstone Law attorneys
+BSL-D00536,TX-COA-Fourteenth,TX-COA-Fourteenth,state_intermediate,14-23-00739-CR,2023,criminal appeal,Brownstone Law attorneys
+BSL-D00537,TX-COA-Fourth,TX-COA-Fourth,state_intermediate,04-13-00458-CR,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00538,TX-COA-Fourth,TX-COA-Fourth,state_intermediate,04-13-00637-CR,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00539,TX-COA-Fourth,TX-COA-Fourth,state_intermediate,04-13-00649-CV,2013,civil appeal,Brownstone Law attorneys
+BSL-D00540,TX-COA-Fourth,TX-COA-Fourth,state_intermediate,04-18-00483-CR,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00541,TX-COA-Fourth,TX-COA-Fourth,state_intermediate,04-23-01009-CR,2023,criminal appeal,Brownstone Law attorneys
+BSL-D00542,TX-COA-Ninth,TX-COA-Ninth,state_intermediate,09-17-00420-CR,2017,criminal appeal,Brownstone Law attorneys
+BSL-D00543,TX-COA-Second,TX-COA-Second,state_intermediate,02-13-00317-CR,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00544,TX-COA-Second,TX-COA-Second,state_intermediate,02-13-00606-CR,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00545,TX-COA-Second,TX-COA-Second,state_intermediate,02-14-00237-CR,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00546,TX-COA-Second,TX-COA-Second,state_intermediate,02-14-00303-CR,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00547,TX-COA-Second,TX-COA-Second,state_intermediate,02-24-00166-CR,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00548,TX-COA-Second,TX-COA-Second,state_intermediate,02-24-00252-CR,2024,criminal appeal,Brownstone Law attorneys
+BSL-D00549,TX-COA-Seventh,TX-COA-Seventh,state_intermediate,07-14-00025-CR,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00550,TX-COA-Seventh,TX-COA-Seventh,state_intermediate,07-15-00359-CR,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00551,TX-COA-Seventh,TX-COA-Seventh,state_intermediate,07-20-00075-CR,2020,criminal appeal,Brownstone Law attorneys
+BSL-D00552,TX-COA-Sixth,TX-COA-Sixth,state_intermediate,06-17-00103-CV,2017,civil appeal,Brownstone Law attorneys
+BSL-D00553,TX-COA-Sixth,TX-COA-Sixth,state_intermediate,06-18-00110-CR,2018,criminal appeal,Brownstone Law attorneys
+BSL-D00554,TX-COA-Sixth,TX-COA-Sixth,state_intermediate,06-25-00159-CR,2025,criminal appeal,Brownstone Law attorneys
+BSL-D00555,TX-COA-Tenth,TX-COA-Tenth,state_intermediate,10-21-00201-CV,2021,civil appeal,Brownstone Law attorneys
+BSL-D00556,TX-COA-Tenth,TX-COA-Tenth,state_intermediate,10-21-00282-CR,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00557,TX-COA-Tenth,TX-COA-Tenth,state_intermediate,10-21-00283-CR,2021,criminal appeal,Brownstone Law attorneys
+BSL-D00558,TX-COA-Third,TX-COA-Third,state_intermediate,03-14-00707-CR,2014,criminal appeal,Brownstone Law attorneys
+BSL-D00559,TX-COA-Third,TX-COA-Third,state_intermediate,03-19-00459-CR,2019,criminal appeal,Brownstone Law attorneys
+BSL-D00560,TX-COA-Third,TX-COA-Third,state_intermediate,03-23-00220-CV,2023,civil appeal,Brownstone Law attorneys
+BSL-D00561,TX-COA-Third,TX-COA-Third,state_intermediate,03-24-00450-CV,2024,civil appeal,Brownstone Law attorneys
+BSL-D00562,TX-COA-Thirteenth,TX-COA-Thirteenth,state_intermediate,13-13-00390-CR,2013,criminal appeal,Brownstone Law attorneys
+BSL-D00563,TX-COA-Thirteenth,TX-COA-Thirteenth,state_intermediate,13-15-00249-CR,2015,criminal appeal,Brownstone Law attorneys
+BSL-D00564,TX-COA-Twelfth,TX-COA-Twelfth,state_intermediate,12-20-00052-CR,2020,criminal appeal,Brownstone Law attorneys
+BSL-D00565,FL-SC,FL-SC,state_supreme,SC2011-1831,2011,petition for discretionary review,Brownstone Law attorneys
+BSL-D00566,FL-SC,FL-SC,state_supreme,SC2012-1683,2012,petition for discretionary review,Brownstone Law attorneys
+BSL-D00567,FL-SC,FL-SC,state_supreme,SC2012-2313,2012,petition for discretionary review,Brownstone Law attorneys
+BSL-D00568,GA-SC,GA-SC,state_supreme,S22A0620,,appeal,Brownstone Law attorneys
+BSL-D00569,GA-SC,GA-SC,state_supreme,S22C0877,,certiorari petition,Brownstone Law attorneys
+BSL-D00570,GA-SC,GA-SC,state_supreme,S23A0379,,appeal,Brownstone Law attorneys
+BSL-D00571,GA-SC,GA-SC,state_supreme,S24A0010,,appeal,Brownstone Law attorneys
+BSL-D00572,GA-SC,GA-SC,state_supreme,S25A0363,,appeal,Brownstone Law attorneys
+BSL-D00573,GA-SC,GA-SC,state_supreme,S25H0808,,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00574,GA-SC,GA-SC,state_supreme,S25H1052,,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00575,GA-SC,GA-SC,state_supreme,S26A0272,,appeal,Brownstone Law attorneys
+BSL-D00576,GA-SC,GA-SC,state_supreme,S26A0859,,appeal,Brownstone Law attorneys
+BSL-D00577,TN-SC,Tennessee Supreme Court,state_supreme,M2023-01659-SC-R11-PC,2023,post-conviction / habeas,Brownstone Law attorneys
+BSL-D00578,TX-SC,TX-SC,state_supreme,20-0414,2020,other,Brownstone Law attorneys
+BSL-D00579,TX-SC,TX-SC,state_supreme,22-0645,2022,other,Brownstone Law attorneys
+BSL-D00580,TX-SC,TX-SC,state_supreme,23-0557,2023,other,Brownstone Law attorneys
+BSL-D00581,SCOTUS,SCOTUS,supreme_court,14-1038,2014,certiorari petition,Brownstone Law attorneys
+BSL-D00582,SCOTUS,SCOTUS,supreme_court,14-1255,2014,certiorari petition,Brownstone Law attorneys
+BSL-D00583,SCOTUS,SCOTUS,supreme_court,14-529,2014,certiorari petition,Brownstone Law attorneys
+BSL-D00584,SCOTUS,SCOTUS,supreme_court,15-596,2015,certiorari petition,Brownstone Law attorneys
+BSL-D00585,SCOTUS,SCOTUS,supreme_court,15-63,2015,certiorari petition,Brownstone Law attorneys
+BSL-D00586,SCOTUS,SCOTUS,supreme_court,15-909,2015,certiorari petition,Brownstone Law attorneys
+BSL-D00587,SCOTUS,SCOTUS,supreme_court,15-953,2015,certiorari petition,Brownstone Law attorneys
+BSL-D00588,SCOTUS,SCOTUS,supreme_court,15A819,2015,other,Brownstone Law attorneys
+BSL-D00589,SCOTUS,SCOTUS,supreme_court,16-1298,2016,certiorari petition,Brownstone Law attorneys
+BSL-D00590,SCOTUS,SCOTUS,supreme_court,16-173,2016,certiorari petition,Brownstone Law attorneys
+BSL-D00591,SCOTUS,SCOTUS,supreme_court,16A190,2016,other,Brownstone Law attorneys
+BSL-D00592,SCOTUS,SCOTUS,supreme_court,17-1528,2017,certiorari petition,Brownstone Law attorneys
+BSL-D00593,SCOTUS,SCOTUS,supreme_court,18-130,2018,certiorari petition,Brownstone Law attorneys
+BSL-D00594,SCOTUS,SCOTUS,supreme_court,18-1403,2018,certiorari petition,Brownstone Law attorneys
+BSL-D00595,SCOTUS,SCOTUS,supreme_court,18-1560,2018,certiorari petition,Brownstone Law attorneys
+BSL-D00596,SCOTUS,SCOTUS,supreme_court,18-361,2018,certiorari petition,Brownstone Law attorneys
+BSL-D00597,SCOTUS,SCOTUS,supreme_court,18-712,2018,certiorari petition,Brownstone Law attorneys
+BSL-D00598,SCOTUS,SCOTUS,supreme_court,19-1075,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00599,SCOTUS,SCOTUS,supreme_court,19-1410,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00600,SCOTUS,SCOTUS,supreme_court,19-405,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00601,SCOTUS,SCOTUS,supreme_court,19-550,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00602,SCOTUS,SCOTUS,supreme_court,19-581,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00603,SCOTUS,SCOTUS,supreme_court,19-770,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00604,SCOTUS,SCOTUS,supreme_court,19-888,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00605,SCOTUS,SCOTUS,supreme_court,19-920,2019,certiorari petition,Brownstone Law attorneys
+BSL-D00606,SCOTUS,SCOTUS,supreme_court,20-1549,2020,certiorari petition,Brownstone Law attorneys
+BSL-D00607,SCOTUS,SCOTUS,supreme_court,20-1677,2020,certiorari petition,Brownstone Law attorneys
+BSL-D00608,SCOTUS,SCOTUS,supreme_court,20-1820,2020,certiorari petition,Brownstone Law attorneys
+BSL-D00609,SCOTUS,SCOTUS,supreme_court,20-367,2020,certiorari petition,Brownstone Law attorneys
+BSL-D00610,SCOTUS,SCOTUS,supreme_court,20-917,2020,certiorari petition,Brownstone Law attorneys
+BSL-D00611,SCOTUS,SCOTUS,supreme_court,21-1186,2021,certiorari petition,Brownstone Law attorneys
+BSL-D00612,SCOTUS,SCOTUS,supreme_court,21-1187,2021,certiorari petition,Brownstone Law attorneys
+BSL-D00613,SCOTUS,SCOTUS,supreme_court,21-1482,2021,certiorari petition,Brownstone Law attorneys
+BSL-D00614,SCOTUS,SCOTUS,supreme_court,21-1558,2021,certiorari petition,Brownstone Law attorneys
+BSL-D00615,SCOTUS,SCOTUS,supreme_court,21-1573,2021,certiorari petition,Brownstone Law attorneys
+BSL-D00616,SCOTUS,SCOTUS,supreme_court,21-282,2021,certiorari petition,Brownstone Law attorneys
+BSL-D00617,SCOTUS,SCOTUS,supreme_court,21-754,2021,certiorari petition,Brownstone Law attorneys
+BSL-D00618,SCOTUS,SCOTUS,supreme_court,22-1011,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00619,SCOTUS,SCOTUS,supreme_court,22-1068,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00620,SCOTUS,SCOTUS,supreme_court,22-1156,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00621,SCOTUS,SCOTUS,supreme_court,22-1243,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00622,SCOTUS,SCOTUS,supreme_court,22-139,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00623,SCOTUS,SCOTUS,supreme_court,22-280,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00624,SCOTUS,SCOTUS,supreme_court,22-315,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00625,SCOTUS,SCOTUS,supreme_court,22-4,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00626,SCOTUS,SCOTUS,supreme_court,22-528,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00627,SCOTUS,SCOTUS,supreme_court,22-799,2022,certiorari petition,Brownstone Law attorneys
+BSL-D00628,SCOTUS,SCOTUS,supreme_court,23-1048,2023,certiorari petition,Brownstone Law attorneys
+BSL-D00629,SCOTUS,SCOTUS,supreme_court,23-1170,2023,certiorari petition,Brownstone Law attorneys
+BSL-D00630,SCOTUS,SCOTUS,supreme_court,23-155,2023,certiorari petition,Brownstone Law attorneys
+BSL-D00631,SCOTUS,SCOTUS,supreme_court,23-318,2023,certiorari petition,Brownstone Law attorneys
+BSL-D00632,SCOTUS,SCOTUS,supreme_court,23-321,2023,certiorari petition,Brownstone Law attorneys
+BSL-D00633,SCOTUS,SCOTUS,supreme_court,23-508,2023,certiorari petition,Brownstone Law attorneys
+BSL-D00634,SCOTUS,SCOTUS,supreme_court,23-945,2023,certiorari petition,Brownstone Law attorneys
+BSL-D00635,SCOTUS,SCOTUS,supreme_court,24-1109,2024,certiorari petition,Brownstone Law attorneys
+BSL-D00636,SCOTUS,SCOTUS,supreme_court,24-116,2024,certiorari petition,Brownstone Law attorneys
+BSL-D00637,SCOTUS,SCOTUS,supreme_court,24-425,2024,certiorari petition,Brownstone Law attorneys
+BSL-D00638,SCOTUS,SCOTUS,supreme_court,24-842,2024,certiorari petition,Brownstone Law attorneys
+BSL-D00639,SCOTUS,SCOTUS,supreme_court,24-928,2024,certiorari petition,Brownstone Law attorneys
+BSL-D00640,SCOTUS,SCOTUS,supreme_court,24A646,2024,other,Brownstone Law attorneys

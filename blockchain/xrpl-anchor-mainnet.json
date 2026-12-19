@@ -1,0 +1,13 @@
+{
+  "network": "XRP Ledger mainnet",
+  "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+  "transaction_type": "AccountSet",
+  "tx_hash": "D5BCE9FF64298556F996AD9AD99860018DD3175C52D68A4A5E16745920765BE0",
+  "ledger_index": 109085086,
+  "result": "tesSUCCESS",
+  "validated": true,
+  "memo_type": "brownstone/dataset-merkle-root",
+  "memo_text": "Brownstone Law Open Appellate Dataset v0.1.0 sha256 merkle root 13bdaf0da841fd244612074964e40ad91fdd9452229e9b2496248fee977bf4ff",
+  "explorer": "https://livenet.xrpl.org/transactions/D5BCE9FF64298556F996AD9AD99860018DD3175C52D68A4A5E16745920765BE0",
+  "recorded": "2026-12-19"
+}
