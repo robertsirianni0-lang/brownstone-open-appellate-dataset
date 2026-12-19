@@ -1,7 +1,263 @@
 {
   "dataset": "Brownstone Law Open Appellate Dataset",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "counts_are_minimums": true,
+  "warning": "Tables use different units and overlap in subject matter. Do not add them together as unique cases or clients. Not nationally representative; not for win-rate prediction.",
+  "public_opinion_collection": {
+    "records": 43,
+    "by_court": {
+      "District Court of Appeal of Florida, Second District": 1,
+      "Tenn. Crim. App.": 14,
+      "District Court of Appeal of the State of Florida, Fourth District": 1,
+      "Fourth Court of Appeals": 1,
+      "Second Court of Appeals": 2,
+      "U.S. District Court for the Eastern District of Michigan, Southern Division": 1,
+      "First Court of Appeals": 2,
+      "Ga. Ct. App.": 4,
+      "District Court of Appeal of the State of Florida, Fifth District": 1,
+      "Ga.": 6,
+      "U.S. District Court for the Central District of Illinois, Springfield Division": 1,
+      "Tex. App.": 2,
+      "Texas Court of Criminal Appeals": 1,
+      "Third Court of Appeals": 1,
+      "Circuit Court of Cook County": 1,
+      "Fifth Court of Appeals": 1,
+      "Tenn. Ct. App.": 1,
+      "United States Court of Appeals for the Second Circuit": 1,
+      "Tennessee Court of Criminal Appeals at Knoxville": 1
+    },
+    "completeness": {
+      "case_name": {
+        "known": 43,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "court": {
+        "known": 43,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "lower_court": {
+        "known": 13,
+        "unknown": 30,
+        "pct_known": 30.2
+      },
+      "docket_numbers": {
+        "known": 43,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "decision_date": {
+        "known": 43,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "decision_date_text": {
+        "known": 43,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "proceeding_posture": {
+        "known": 32,
+        "unknown": 11,
+        "pct_known": 74.4
+      },
+      "brownstone_role": {
+        "known": 43,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "issues_presented": {
+        "known": 41,
+        "unknown": 2,
+        "pct_known": 95.3
+      },
+      "arguments_and_procedure": {
+        "known": 6,
+        "unknown": 37,
+        "pct_known": 14.0
+      },
+      "disposition": {
+        "known": 42,
+        "unknown": 1,
+        "pct_known": 97.7
+      },
+      "holding": {
+        "known": 0,
+        "unknown": 43,
+        "pct_known": 0.0
+      },
+      "standard_of_review": {
+        "known": 0,
+        "unknown": 43,
+        "pct_known": 0.0
+      },
+      "evidence_page_references": {
+        "known": 0,
+        "unknown": 43,
+        "pct_known": 0.0
+      },
+      "subsequent_history": {
+        "known": 3,
+        "unknown": 40,
+        "pct_known": 7.0
+      },
+      "practice_commentary": {
+        "known": 16,
+        "unknown": 27,
+        "pct_known": 37.2
+      },
+      "authorities": {
+        "known": 16,
+        "unknown": 27,
+        "pct_known": 37.2
+      },
+      "attorney_review": {
+        "known": 16,
+        "unknown": 27,
+        "pct_known": 37.2
+      },
+      "last_verified": {
+        "known": 43,
+        "unknown": 0,
+        "pct_known": 100.0
+      }
+    }
+  },
+  "deidentified_issue_collection": {
+    "records": 612,
+    "by_court_level": {
+      "federal_court_of_appeals": 135,
+      "state_intermediate_appellate": 197,
+      "federal_trial_court": 100,
+      "state_trial_court": 141,
+      "us_supreme_court": 13,
+      "state_high_court": 26
+    },
+    "by_proceeding_family": {
+      "civil": 112,
+      "criminal_direct_review": 253,
+      "post_conviction_collateral": 155,
+      "None": 67,
+      "discretionary_review": 25
+    },
+    "by_issue_code": {
+      "ineffective_assistance_of_trial_counsel": 211,
+      "sentencing_error": 145,
+      "due_process": 98,
+      "sufficiency_of_the_evidence": 89,
+      "evidentiary_ruling": 83,
+      "timeliness_aedpa_limitations": 76,
+      "involuntary_or_unknowing_plea": 75,
+      "suppression_fourth_amendment": 63,
+      "brady_giglio": 53,
+      "summary_judgment_civil": 47,
+      "contract_damages_civil": 44,
+      "restitution_forfeiture": 44,
+      "motion_for_new_trial": 43,
+      "jury_instructions": 43,
+      "newly_discovered_evidence": 35,
+      "prosecutorial_misconduct": 32,
+      "jury_selection_batson": 29,
+      "procedural_default_exhaustion": 26,
+      "successive_petition": 25,
+      "probation_vop": 25,
+      "illegal_sentence_scoresheet": 22,
+      "confrontation_clause": 17,
+      "jurisdiction": 16,
+      "certificate_of_appealability": 16,
+      "custody_family_civil": 16,
+      "confession_miranda": 13,
+      "double_jeopardy": 13,
+      "statutory_construction": 12,
+      "immigration_consequences_padilla": 10,
+      "competency": 9,
+      "speedy_trial": 8,
+      "ineffective_assistance_of_appellate_counsel": 7,
+      "appeal_waiver": 6,
+      "juror_misconduct": 4,
+      "conflict_of_interest": 4
+    },
+    "rows_with_argument_summaries": 173,
+    "argument_sentences_withheld": 18,
+    "completeness": {
+      "court": {
+        "known": 612,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "court_level": {
+        "known": 612,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "state": {
+        "known": 571,
+        "unknown": 41,
+        "pct_known": 93.3
+      },
+      "year": {
+        "known": 612,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "case_type": {
+        "known": 545,
+        "unknown": 67,
+        "pct_known": 89.1
+      },
+      "proceeding_family": {
+        "known": 545,
+        "unknown": 67,
+        "pct_known": 89.1
+      },
+      "issues": {
+        "known": 605,
+        "unknown": 7,
+        "pct_known": 98.9
+      },
+      "issue_codes": {
+        "known": 605,
+        "unknown": 7,
+        "pct_known": 98.9
+      },
+      "arguments_summary": {
+        "known": 173,
+        "unknown": 439,
+        "pct_known": 28.3
+      },
+      "arguments_withheld_for_review": {
+        "known": 612,
+        "unknown": 0,
+        "pct_known": 100.0
+      },
+      "disposition": {
+        "known": 0,
+        "unknown": 612,
+        "pct_known": 0.0
+      },
+      "holding": {
+        "known": 0,
+        "unknown": 612,
+        "pct_known": 0.0
+      },
+      "standard_of_review": {
+        "known": 0,
+        "unknown": 612,
+        "pct_known": 0.0
+      },
+      "evidence_page_references": {
+        "known": 0,
+        "unknown": 612,
+        "pct_known": 0.0
+      },
+      "subsequent_history": {
+        "known": 0,
+        "unknown": 612,
+        "pct_known": 0.0
+      }
+    }
+  },
   "docket_index": {
     "records": 640,
     "by_court_level": {
@@ -11,112 +267,6 @@
       "state_supreme": 16,
       "supreme_court": 60
     },
-    "by_proceeding_type": {
-      "other": 10,
-      "criminal appeal": 128,
-      "post-conviction / habeas": 56,
-      "civil appeal": 81,
-      "original proceeding": 43,
-      "Texas Art. 11.07 habeas application": 62,
-      "petition for discretionary review": 22,
-      "appeal": 180,
-      "certiorari petition": 58
-    }
-  },
-  "issue_synopses": {
-    "records": 612,
-    "by_case_type": {
-      "Civil appeal": 112,
-      "Direct criminal appeal": 237,
-      "Rule 3.800 motion": 8,
-      "\u00a7 2254 habeas": 27,
-      "unspecified": 67,
-      "Sentence/VOP appeal": 16,
-      "Certiorari petition": 25,
-      "State habeas": 30,
-      "\u00a7 2255 motion": 27,
-      "Art. 11.07 habeas": 8,
-      "Rule 3.850 motion": 37,
-      "Post-conviction petition": 18
-    },
-    "by_state": {
-      "Florida": 271,
-      "Texas": 65,
-      "unspecified": 41,
-      "Georgia": 37,
-      "Tennessee": 22,
-      "New York": 19,
-      "Michigan": 13,
-      "Illinois": 12,
-      "Virginia": 11,
-      "California": 10,
-      "Washington": 10,
-      "Pennsylvania": 9,
-      "Indiana": 8,
-      "Colorado": 8,
-      "Alabama": 7,
-      "North Carolina": 7,
-      "Ohio": 6,
-      "Louisiana": 6,
-      "Wisconsin": 5,
-      "South Carolina": 4,
-      "Kentucky": 4,
-      "Missouri": 4,
-      "Oklahoma": 4,
-      "District of Columbia": 3,
-      "Minnesota": 3,
-      "New Jersey": 3,
-      "Iowa": 3,
-      "Mississippi": 3,
-      "Arkansas": 3,
-      "Wyoming": 2,
-      "Nevada": 2,
-      "Kansas": 2,
-      "Maryland": 1,
-      "Arizona": 1,
-      "Connecticut": 1,
-      "Massachusetts": 1,
-      "Delaware": 1
-    },
-    "issue_frequency": {
-      "Ineffective assistance of trial counsel": 211,
-      "Sentencing error": 145,
-      "Due process": 98,
-      "Sufficiency of the evidence": 89,
-      "Evidentiary ruling": 83,
-      "Timeliness / AEDPA / limitations": 76,
-      "Involuntary or unknowing plea": 75,
-      "Suppression / Fourth Amendment": 63,
-      "Brady / Giglio": 53,
-      "Summary judgment (civil)": 47,
-      "Contract / damages (civil)": 44,
-      "Restitution / forfeiture": 44,
-      "Motion for new trial": 43,
-      "Jury instructions": 43,
-      "Newly discovered evidence": 35,
-      "Prosecutorial misconduct": 32,
-      "Jury selection / Batson": 29,
-      "Procedural default / exhaustion": 26,
-      "Successive petition": 25,
-      "Probation / VOP": 25,
-      "Illegal sentence / scoresheet": 22,
-      "Confrontation Clause": 17,
-      "Jurisdiction": 16,
-      "Certificate of appealability": 16,
-      "Custody / family (civil)": 16,
-      "Confession / Miranda": 13,
-      "Double jeopardy": 13,
-      "Statutory construction": 12,
-      "Immigration consequences (Padilla)": 10,
-      "Competency": 9,
-      "Speedy trial": 8,
-      "Ineffective assistance of appellate counsel": 7,
-      "Appeal waiver": 6,
-      "Juror misconduct": 4,
-      "Conflict of interest": 4
-    },
-    "argument_summaries_published": 250,
-    "argument_summaries_withheld_for_review": 11,
-    "records_with_argument_summaries": 175
+    "note": "unchanged from v0.1.1"
   }
 }

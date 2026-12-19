@@ -1,0 +1,157 @@
+{
+ "version": "0.2.0",
+ "note": "Issue tags are applied by Brownstone Law staff to internal synopses. A tag means the issue was raised, not that it succeeded. Tags are not exclusive.",
+ "groups": [
+  "civil",
+  "collateral_procedure",
+  "counsel",
+  "evidence_and_proof",
+  "jurisdiction_and_interpretation",
+  "pleas",
+  "police_conduct",
+  "sentencing",
+  "trial_process"
+ ],
+ "issues": {
+  "ineffective_assistance_of_trial_counsel": {
+   "label": "Ineffective assistance of trial counsel",
+   "group": "counsel"
+  },
+  "sentencing_error": {
+   "label": "Sentencing error",
+   "group": "sentencing"
+  },
+  "due_process": {
+   "label": "Due process",
+   "group": "trial_process"
+  },
+  "sufficiency_of_the_evidence": {
+   "label": "Sufficiency of the evidence",
+   "group": "evidence_and_proof"
+  },
+  "evidentiary_ruling": {
+   "label": "Evidentiary ruling",
+   "group": "trial_process"
+  },
+  "timeliness_aedpa_limitations": {
+   "label": "Timeliness / AEDPA / limitations",
+   "group": "collateral_procedure"
+  },
+  "involuntary_or_unknowing_plea": {
+   "label": "Involuntary or unknowing plea",
+   "group": "pleas"
+  },
+  "suppression_fourth_amendment": {
+   "label": "Suppression / Fourth Amendment",
+   "group": "police_conduct"
+  },
+  "brady_giglio": {
+   "label": "Brady / Giglio",
+   "group": "evidence_and_proof"
+  },
+  "summary_judgment_civil": {
+   "label": "Summary judgment (civil)",
+   "group": "civil"
+  },
+  "contract_damages_civil": {
+   "label": "Contract / damages (civil)",
+   "group": "civil"
+  },
+  "restitution_forfeiture": {
+   "label": "Restitution / forfeiture",
+   "group": "sentencing"
+  },
+  "motion_for_new_trial": {
+   "label": "Motion for new trial",
+   "group": "trial_process"
+  },
+  "jury_instructions": {
+   "label": "Jury instructions",
+   "group": "trial_process"
+  },
+  "newly_discovered_evidence": {
+   "label": "Newly discovered evidence",
+   "group": "evidence_and_proof"
+  },
+  "prosecutorial_misconduct": {
+   "label": "Prosecutorial misconduct",
+   "group": "trial_process"
+  },
+  "jury_selection_batson": {
+   "label": "Jury selection / Batson",
+   "group": "trial_process"
+  },
+  "procedural_default_exhaustion": {
+   "label": "Procedural default / exhaustion",
+   "group": "collateral_procedure"
+  },
+  "successive_petition": {
+   "label": "Successive petition",
+   "group": "collateral_procedure"
+  },
+  "probation_vop": {
+   "label": "Probation / VOP",
+   "group": "sentencing"
+  },
+  "illegal_sentence_scoresheet": {
+   "label": "Illegal sentence / scoresheet",
+   "group": "sentencing"
+  },
+  "confrontation_clause": {
+   "label": "Confrontation Clause",
+   "group": "trial_process"
+  },
+  "jurisdiction": {
+   "label": "Jurisdiction",
+   "group": "jurisdiction_and_interpretation"
+  },
+  "certificate_of_appealability": {
+   "label": "Certificate of appealability",
+   "group": "collateral_procedure"
+  },
+  "custody_family_civil": {
+   "label": "Custody / family (civil)",
+   "group": "civil"
+  },
+  "confession_miranda": {
+   "label": "Confession / Miranda",
+   "group": "police_conduct"
+  },
+  "double_jeopardy": {
+   "label": "Double jeopardy",
+   "group": "trial_process"
+  },
+  "statutory_construction": {
+   "label": "Statutory construction",
+   "group": "jurisdiction_and_interpretation"
+  },
+  "immigration_consequences_padilla": {
+   "label": "Immigration consequences (Padilla)",
+   "group": "pleas"
+  },
+  "competency": {
+   "label": "Competency",
+   "group": "trial_process"
+  },
+  "speedy_trial": {
+   "label": "Speedy trial",
+   "group": "trial_process"
+  },
+  "ineffective_assistance_of_appellate_counsel": {
+   "label": "Ineffective assistance of appellate counsel",
+   "group": "counsel"
+  },
+  "appeal_waiver": {
+   "label": "Appeal waiver",
+   "group": "pleas"
+  },
+  "juror_misconduct": {
+   "label": "Juror misconduct",
+   "group": "trial_process"
+  },
+  "conflict_of_interest": {
+   "label": "Conflict of interest",
+   "group": "counsel"
+  }
+ }
+}

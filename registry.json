@@ -22,7 +22,8 @@
      "title": "Dataset file data/summary.json",
      "sha256": "a01c5aec64307f18e33571b4c73f8ff9a2bdf0d6b1e87f212a363c2ca9702e8d"
     }
-   ]
+   ],
+   "review": "Superseded by v0.1.1, which corrected privacy findings. Automated screen only. Not a certification."
   },
   {
    "name": "The Brownstone Appellate Compendium, preview 0.1",
@@ -46,7 +47,8 @@
      "title": "Compendium file compendium/table-of-contents.md",
      "sha256": "4df849abe29905de23d73af0315161f68abbb182a852a22f1cdc0e58908d852d"
     }
-   ]
+   ],
+   "review": "Published after owner approval. Not a certification of legal accuracy."
   },
   {
    "name": "Authorship batch 2026-12-19-1 (manuscripts by Robert L. Sirianni, Jr.)",
@@ -105,6 +107,99 @@
     {
      "title": "Illinois Rule 604(d) (article manuscript)",
      "sha256": "dd2e615f1bccf34061e2ef300632de076f8793683b900a6bf661d07e18c9c5fc"
+    }
+   ],
+   "review": "Authorship fingerprint of a draft or manuscript. Not reviewed for publication by this registry."
+  },
+  {
+   "name": "Brownstone Law Open Appellate Dataset v0.1.1",
+   "date": "2026-12-19",
+   "tx": null,
+   "ledger_note": "Recording this release needs the owner's offline signature.",
+   "merkle_root": "20234a0540ce09dfafa1da36c388faaa6372fb9b8fe8a6607cd7f5660ac0ab81",
+   "review": "Automated screen plus corrections from a 2026-12-19 outside review. Not a certification.",
+   "entries": [
+    {
+     "title": "Dataset v0.1.1 file data/docket_index.jsonl",
+     "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
+    },
+    {
+     "title": "Dataset v0.1.1 file data/issue_synopses.jsonl",
+     "sha256": "74f8b3b3c49eab48daef318448e75b219fadea24b1bab225bbbf9a531f1a9054"
+    },
+    {
+     "title": "Dataset v0.1.1 file data/summary.json",
+     "sha256": "1131729055cea2be087499bcf5fce248dda9fe875f7866b77b782e964eb11a3a"
+    }
+   ]
+  },
+  {
+   "name": "Brownstone Law Open Appellate Dataset v0.2.0",
+   "date": "2026-12-19",
+   "tx": null,
+   "ledger_note": "Recording this release needs the owner's offline signature.",
+   "merkle_root": "0d3d73efdc9bc6ccc2c043c4bce34f8201fe6c81123c8c245ecd1979811a445d",
+   "review": "Owner-approved release. Collection A: attorney-reviewed public case studies. Collection B: automated screen plus manual read; released with owner approval. Not a certification.",
+   "entries": [
+    {
+     "title": "Dataset v0.2.0 file README.md",
+     "sha256": "fbc38dbfb87c57aeabd707ce8801818aaff2fd3a36c6bc09689115e0427b857d"
+    },
+    {
+     "title": "Dataset v0.2.0 file LICENSE.txt",
+     "sha256": "f232415c0d5baa8c87ed53f65891a49f85a55c5df401052ceb7f43eb189c422f"
+    },
+    {
+     "title": "Dataset v0.2.0 file data/deidentified_issue_collection.jsonl",
+     "sha256": "105e6b0d1885826e9ba5ae7aa600caefb8d7490b4f23cdf86c84f9988bc7073d"
+    },
+    {
+     "title": "Dataset v0.2.0 file data/docket_index.jsonl",
+     "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
+    },
+    {
+     "title": "Dataset v0.2.0 file data/public_opinion_collection.jsonl",
+     "sha256": "558e4a5c0f24dd42a76a553fa992b47944d7ba09f7c2f6fd374663b3e493185a"
+    },
+    {
+     "title": "Dataset v0.2.0 file data/summary.json",
+     "sha256": "671d4473b08416105faf6ff497c3f202bc6915feee4f09aad9d0fbc96e01a38d"
+    },
+    {
+     "title": "Dataset v0.2.0 file csv/deidentified_issue_collection.csv",
+     "sha256": "60c0ea984530689cab2a72f1cbfaa57aff84834ba3e590f47fe769582a067a66"
+    },
+    {
+     "title": "Dataset v0.2.0 file csv/docket_index.csv",
+     "sha256": "479150d9a04c2f476fe9f9455c38aac451c0b81f4c2f19319b7c1c9e91052b17"
+    },
+    {
+     "title": "Dataset v0.2.0 file csv/public_opinion_collection.csv",
+     "sha256": "f4fd9ae4ef1434d02e22b9c8ba6a4d5d13393f070e70df8985381151fa894a80"
+    },
+    {
+     "title": "Dataset v0.2.0 file docs/completeness.md",
+     "sha256": "3dd004c2329d6e61938f9a877a44b9227f57776c0678088bf052a9199d3d066b"
+    },
+    {
+     "title": "Dataset v0.2.0 file docs/field_dictionary.md",
+     "sha256": "c171235fb16ce89e890faa5c08ea85f324948b9e8a57b63f8b79dc8157477ca5"
+    },
+    {
+     "title": "Dataset v0.2.0 file docs/issue_taxonomy.json",
+     "sha256": "d2c53cca565474a00e05b9e87df01192d3c981667276f1fc253003047089a13d"
+    },
+    {
+     "title": "Dataset v0.2.0 file docs/loading_examples.md",
+     "sha256": "cff94df8884bccb370abecda0cc0297e7bb3116e1f8348736117654459be303c"
+    },
+    {
+     "title": "Dataset v0.2.0 file docs/methodology.md",
+     "sha256": "c69b4821b6e6c3b27ed75f6e7e7356c5e29067161b4b57b08789a54b6df1c72d"
+    },
+    {
+     "title": "Dataset v0.2.0 file download/brownstone-open-appellate-dataset-v0.2.0.zip",
+     "sha256": "af9de789e7c8195768ffb62cfbc5950b5b2f80002bb0af7edc7f7a42c769fc25"
     }
    ]
   }
