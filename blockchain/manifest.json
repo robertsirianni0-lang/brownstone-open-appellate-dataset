@@ -2,8 +2,8 @@
   "dataset": "Brownstone Law Open Appellate Dataset",
   "version": "0.4.1",
   "hash": "sha256",
-  "anchored": false,
-  "note": "Released 2026-12-19. Recording on the XRP Ledger is pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
+  "anchored": true,
+  "note": "Released 2026-12-19. Recorded on the XRP Ledger mainnet: tx 88AC2DAD6C735E325F7BE3DC6BBE69703804D5C1672FA880564F7966749889C5 (ledger 109104585); see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "README.md",
@@ -87,5 +87,7 @@
       "sha256": "d572623d329e7bc18da7beb508af06f465477ecbcf0da6555e1457a981088e61"
     }
   ],
-  "merkle_root": "96530079d1c52d4d19672fe74d6005686ee2e432714e4a7b4570e274d76bd247"
+  "merkle_root": "96530079d1c52d4d19672fe74d6005686ee2e432714e4a7b4570e274d76bd247",
+  "xrpl_tx": "88AC2DAD6C735E325F7BE3DC6BBE69703804D5C1672FA880564F7966749889C5",
+  "xrpl_ledger": 109104585
 }
