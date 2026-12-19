@@ -371,6 +371,75 @@
           "sha256": "714379d43adaeb977a4f6a1cd2e0b75c444c7974e0864ebb2ed0724e0cade43c"
         }
       ]
+    },
+    {
+      "name": "Brownstone Law Open Appellate Dataset v0.4.0",
+      "date": "2026-12-19",
+      "tx": "0C353BB57E25D3586A375FD7E94ECAAD5F25206D484A7B99FBBA4F193C862EDC",
+      "merkle_root": "0050d4f27ffc34a608b50ace5ddfa0ba914bb89bc54a0c3704a37fe5c045a61e",
+      "review": "Owner-approved release. docket_index adds 15 appellate docket numbers from closed files and 2019 case logs, each confirmed on the court's public docket listing firm counsel. Other tables unchanged. Not a certification.",
+      "entries": [
+        {
+          "title": "Dataset v0.4.0 file README.md",
+          "sha256": "4aea8a59af980073ffca43fd011821b2fe68ad79ca270e1183ed2498530fe0d7"
+        },
+        {
+          "title": "Dataset v0.4.0 file LICENSE.txt",
+          "sha256": "f232415c0d5baa8c87ed53f65891a49f85a55c5df401052ceb7f43eb189c422f"
+        },
+        {
+          "title": "Dataset v0.4.0 file data/deidentified_issue_collection.jsonl",
+          "sha256": "105e6b0d1885826e9ba5ae7aa600caefb8d7490b4f23cdf86c84f9988bc7073d"
+        },
+        {
+          "title": "Dataset v0.4.0 file data/docket_index.jsonl",
+          "sha256": "229de93550c94559a4c3e11e243b00f47464f1fc176f015338315572534a83d4"
+        },
+        {
+          "title": "Dataset v0.4.0 file data/public_opinion_collection.jsonl",
+          "sha256": "558e4a5c0f24dd42a76a553fa992b47944d7ba09f7c2f6fd374663b3e493185a"
+        },
+        {
+          "title": "Dataset v0.4.0 file data/summary.json",
+          "sha256": "307ac86f1aad078876abd4f3ebda328d7b8a0c8433387eaa20bad5d0b38197a1"
+        },
+        {
+          "title": "Dataset v0.4.0 file csv/deidentified_issue_collection.csv",
+          "sha256": "60c0ea984530689cab2a72f1cbfaa57aff84834ba3e590f47fe769582a067a66"
+        },
+        {
+          "title": "Dataset v0.4.0 file csv/docket_index.csv",
+          "sha256": "dc696eb59941ae4cb6951cb8f5c795ed812e69088bb5bdb2700d80e153202b61"
+        },
+        {
+          "title": "Dataset v0.4.0 file csv/public_opinion_collection.csv",
+          "sha256": "f4fd9ae4ef1434d02e22b9c8ba6a4d5d13393f070e70df8985381151fa894a80"
+        },
+        {
+          "title": "Dataset v0.4.0 file docs/completeness.md",
+          "sha256": "9c1f8befa896d4df9fa2f8535e8ee557d0b80bef41e121fa36ffa5471ea4dcb7"
+        },
+        {
+          "title": "Dataset v0.4.0 file docs/field_dictionary.md",
+          "sha256": "c3a255f7951307ade6fe59980fb32ae0c6a5973ff2253e7cb486934fe572ae52"
+        },
+        {
+          "title": "Dataset v0.4.0 file docs/issue_taxonomy.json",
+          "sha256": "d2c53cca565474a00e05b9e87df01192d3c981667276f1fc253003047089a13d"
+        },
+        {
+          "title": "Dataset v0.4.0 file docs/loading_examples.md",
+          "sha256": "cff94df8884bccb370abecda0cc0297e7bb3116e1f8348736117654459be303c"
+        },
+        {
+          "title": "Dataset v0.4.0 file docs/methodology.md",
+          "sha256": "784837a086955f266b1ab797c281c91183548a0b87be976da7ff66631ce3e94c"
+        },
+        {
+          "title": "Dataset v0.4.0 file download/brownstone-open-appellate-dataset-v0.4.0.zip",
+          "sha256": "221fb0282c02077c864845b260a1ac6a518c7bcb71b2ad20510eed8ec9749030"
+        }
+      ]
     }
   ]
 }

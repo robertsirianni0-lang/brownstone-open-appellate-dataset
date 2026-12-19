@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "0C353BB57E25D3586A375FD7E94ECAAD5F25206D484A7B99FBBA4F193C862EDC",
+ "ledger_index": 109100507,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "Brownstone Law Open Appellate Dataset v0.4.0 sha256 merkle root 0050d4f27ffc34a608b50ace5ddfa0ba914bb89bc54a0c3704a37fe5c045a61e",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2026-12-19"
+}
