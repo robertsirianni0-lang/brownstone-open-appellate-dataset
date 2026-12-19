@@ -1,0 +1,12 @@
+{
+  "network": "XRP Ledger mainnet",
+  "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+  "tx_hash": "5BC094DA8CDE52E5FEB0BB2B30FC64373A8B9824CDDB20B227818D1C4BE90FE1",
+  "ledger_index": 109085624,
+  "result": "tesSUCCESS",
+  "validated": true,
+  "memo_text": "The Brownstone Appellate Compendium preview-0.1 sha256 merkle root 28e3d818f1fe5f8a9e8150db737476da48590748eaa4e227b2a28f292cc50a17",
+  "explorer": "https://livenet.xrpl.org/transactions/5BC094DA8CDE52E5FEB0BB2B30FC64373A8B9824CDDB20B227818D1C4BE90FE1",
+  "covers": "compendium/*.md and compendium/*.csv as listed in compendium-manifest.json",
+  "recorded": "2026-12-19"
+}

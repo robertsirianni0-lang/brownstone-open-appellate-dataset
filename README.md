@@ -72,6 +72,10 @@ costing a fraction of a cent in fees (the wallet must hold the 1 XRP base reserv
 - XRP Ledger transaction: [`D5BCE9FF…765BE0`](https://livenet.xrpl.org/transactions/D5BCE9FF64298556F996AD9AD99860018DD3175C52D68A4A5E16745920765BE0) (ledger 109085086), from Brownstone Law's notary account `rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J`.
 - To verify: run `python3 tools/make_manifest.py .` on your copy and compare the root with the transaction memo.
 
+## Compendium preview
+
+`compendium/` holds a preview of *The Brownstone Appellate Compendium: Cases, Strategy, and Practice*: the sample chapter on ineffective assistance of counsel, the full table of contents, and the 51-case sample list. Its fingerprint is on the XRP Ledger in transaction [`5BC094DA…90FE1`](https://livenet.xrpl.org/transactions/5BC094DA8CDE52E5FEB0BB2B30FC64373A8B9824CDDB20B227818D1C4BE90FE1).
+
 ## Rebuild
 
 ```

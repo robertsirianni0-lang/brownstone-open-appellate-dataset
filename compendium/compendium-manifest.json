@@ -1,0 +1,28 @@
+{
+  "work": "The Brownstone Appellate Compendium",
+  "version": "preview-0.1",
+  "hash": "sha256",
+  "files": [
+    {
+      "path": "compendium/README.md",
+      "bytes": 755,
+      "sha256": "736a94f3cbad0df2e8697ede876eec4b8306bc60dbe68126e04d10dc6e8257b0"
+    },
+    {
+      "path": "compendium/chapter-04-ineffective-assistance.md",
+      "bytes": 10673,
+      "sha256": "c2734ea2feb89f311be2644ab7b4bfc3b9f67b324812b37d4247dced165512be"
+    },
+    {
+      "path": "compendium/sample-cases.csv",
+      "bytes": 13016,
+      "sha256": "bbae6a354a6e2a292d0748aa939556ddd9cc8445ec7383a5e3c472aa2dd09c08"
+    },
+    {
+      "path": "compendium/table-of-contents.md",
+      "bytes": 1575,
+      "sha256": "4df849abe29905de23d73af0315161f68abbb182a852a22f1cdc0e58908d852d"
+    }
+  ],
+  "merkle_root": "28e3d818f1fe5f8a9e8150db737476da48590748eaa4e227b2a28f292cc50a17"
+}
