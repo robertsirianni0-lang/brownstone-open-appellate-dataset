@@ -1,239 +1,307 @@
 {
- "registry": "Brownstone Law XRP Ledger fingerprint registry",
- "notary_account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
- "hash": "sha256",
- "merkle": "pairwise sha256 of raw 32-byte hashes, last node duplicated on odd levels, leaves in listed order",
- "batches": [
-  {
-   "name": "Brownstone Law Open Appellate Dataset v0.1.0",
-   "date": "2026-12-19",
-   "tx": "D5BCE9FF64298556F996AD9AD99860018DD3175C52D68A4A5E16745920765BE0",
-   "merkle_root": "13bdaf0da841fd244612074964e40ad91fdd9452229e9b2496248fee977bf4ff",
-   "entries": [
+  "registry": "Brownstone Law XRP Ledger fingerprint registry",
+  "notary_account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+  "hash": "sha256",
+  "merkle": "pairwise sha256 of raw 32-byte hashes, last node duplicated on odd levels, leaves in listed order",
+  "batches": [
     {
-     "title": "Dataset file data/docket_index.jsonl",
-     "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
+      "name": "Brownstone Law Open Appellate Dataset v0.1.0",
+      "date": "2026-12-19",
+      "tx": "D5BCE9FF64298556F996AD9AD99860018DD3175C52D68A4A5E16745920765BE0",
+      "merkle_root": "13bdaf0da841fd244612074964e40ad91fdd9452229e9b2496248fee977bf4ff",
+      "entries": [
+        {
+          "title": "Dataset file data/docket_index.jsonl",
+          "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
+        },
+        {
+          "title": "Dataset file data/issue_synopses.jsonl",
+          "sha256": "ebb85aacf99e4de553e4a9acacf2a093aaa7ea5802b837564bf1faad6576d0c6"
+        },
+        {
+          "title": "Dataset file data/summary.json",
+          "sha256": "a01c5aec64307f18e33571b4c73f8ff9a2bdf0d6b1e87f212a363c2ca9702e8d"
+        }
+      ],
+      "review": "Superseded by v0.1.1, which corrected privacy findings. Automated screen only. Not a certification."
     },
     {
-     "title": "Dataset file data/issue_synopses.jsonl",
-     "sha256": "ebb85aacf99e4de553e4a9acacf2a093aaa7ea5802b837564bf1faad6576d0c6"
+      "name": "The Brownstone Appellate Compendium, preview 0.1",
+      "date": "2026-12-19",
+      "tx": "5BC094DA8CDE52E5FEB0BB2B30FC64373A8B9824CDDB20B227818D1C4BE90FE1",
+      "merkle_root": "28e3d818f1fe5f8a9e8150db737476da48590748eaa4e227b2a28f292cc50a17",
+      "entries": [
+        {
+          "title": "Compendium file compendium/README.md",
+          "sha256": "736a94f3cbad0df2e8697ede876eec4b8306bc60dbe68126e04d10dc6e8257b0"
+        },
+        {
+          "title": "Compendium file compendium/chapter-04-ineffective-assistance.md",
+          "sha256": "c2734ea2feb89f311be2644ab7b4bfc3b9f67b324812b37d4247dced165512be"
+        },
+        {
+          "title": "Compendium file compendium/sample-cases.csv",
+          "sha256": "bbae6a354a6e2a292d0748aa939556ddd9cc8445ec7383a5e3c472aa2dd09c08"
+        },
+        {
+          "title": "Compendium file compendium/table-of-contents.md",
+          "sha256": "4df849abe29905de23d73af0315161f68abbb182a852a22f1cdc0e58908d852d"
+        }
+      ],
+      "review": "Published after owner approval. Not a certification of legal accuracy."
     },
     {
-     "title": "Dataset file data/summary.json",
-     "sha256": "a01c5aec64307f18e33571b4c73f8ff9a2bdf0d6b1e87f212a363c2ca9702e8d"
+      "name": "Authorship batch 2026-12-19-1 (manuscripts by Robert L. Sirianni, Jr.)",
+      "date": "2026-12-19",
+      "tx": "33614B9885A7C0523075261309479B7BFC09DF10B25B2C5B78B8CCC2AACD033A",
+      "merkle_root": "47bf394187b5cf0684a892e0c773e3816cb03999a9ca0b93255ab77e7b441abe",
+      "entries": [
+        {
+          "title": "Brownstone Appellate Compendium, Chapter 11 draft: State post-conviction",
+          "sha256": "8215eef69395c94793ada39b57c7d208e3fa2b6fa9ebc9921c69f18b5d30fea1"
+        },
+        {
+          "title": "Brownstone Appellate Compendium, Chapter 12 draft: Federal habeas and section 2255",
+          "sha256": "e4ef89ac8c71eb065947fc82e7365a1457006169819d3efc443ac7fb05c205c5"
+        },
+        {
+          "title": "Belated appeals in Florida (article manuscript)",
+          "sha256": "55a5419347fb3e1614f809240721b68a9bdafa23a7e09f8795259e7e86e8cd98"
+        },
+        {
+          "title": "Texas Fifteenth Court of Appeals (article manuscript)",
+          "sha256": "77af69ca5bec2565f10c240f6b5ca95c1ab44c987685c62c176e40f0f0bbc7ee"
+        },
+        {
+          "title": "The first 30 days after a Texas conviction (article manuscript)",
+          "sha256": "eb732c9570bc0e450112d0b1e2e0f90d28805e9aeb5028449d92408ec5279b27"
+        },
+        {
+          "title": "Illinois post-conviction deadlines (article manuscript)",
+          "sha256": "af733b780aad6fa805736316b7bf72278aafbf3d0de8dd3816585bf209cc09ac"
+        },
+        {
+          "title": "Michigan MCR 6.500 motions (article manuscript)",
+          "sha256": "80f825d609914769d74100674ab30ffb21695edb47217d4e239dd236ed1436df"
+        },
+        {
+          "title": "Michigan plea appeals (article manuscript)",
+          "sha256": "a33b947de1d3c8adab6dca4b60340ca563bb79a8acbae6fa56824115c357e71c"
+        },
+        {
+          "title": "Multistate post-conviction deadlines (article manuscript)",
+          "sha256": "43db7b84b190b4eb5c1a949733aef29fdda12b0ca9e62cf75786e0b1977d539b"
+        },
+        {
+          "title": "Out-of-time appeals in Georgia (article manuscript)",
+          "sha256": "a483378404bc304c38b1ddadef4251a01d64a1281e25e07b757ba44f831b2468"
+        },
+        {
+          "title": "Appealing after a Texas plea bargain (article manuscript)",
+          "sha256": "cff70ab42438f94fa99b6ab200c44e9dc0dd6cacacb96c2e3711ced5bc1a32f5"
+        },
+        {
+          "title": "The Florida Rule 3.850 clock (article manuscript)",
+          "sha256": "bec193fade85d63cb7950d5521e6fb896cd2a5a296814a64ae0a4010e622fd55"
+        },
+        {
+          "title": "Illinois Rule 604(d) (article manuscript)",
+          "sha256": "dd2e615f1bccf34061e2ef300632de076f8793683b900a6bf661d07e18c9c5fc"
+        }
+      ],
+      "review": "Authorship fingerprint of a draft or manuscript. Not reviewed for publication by this registry."
+    },
+    {
+      "name": "Brownstone Law Open Appellate Dataset v0.1.1",
+      "date": "2026-12-19",
+      "tx": "3FE70BD4639D66159AC3BFE374F28EB876C3404D8A83375917E0CC54E501F8F9",
+      "merkle_root": "20234a0540ce09dfafa1da36c388faaa6372fb9b8fe8a6607cd7f5660ac0ab81",
+      "review": "Automated screen plus corrections from a 2026-12-19 outside review. Not a certification.",
+      "entries": [
+        {
+          "title": "Dataset v0.1.1 file data/docket_index.jsonl",
+          "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
+        },
+        {
+          "title": "Dataset v0.1.1 file data/issue_synopses.jsonl",
+          "sha256": "74f8b3b3c49eab48daef318448e75b219fadea24b1bab225bbbf9a531f1a9054"
+        },
+        {
+          "title": "Dataset v0.1.1 file data/summary.json",
+          "sha256": "1131729055cea2be087499bcf5fce248dda9fe875f7866b77b782e964eb11a3a"
+        }
+      ]
+    },
+    {
+      "name": "Brownstone Law Open Appellate Dataset v0.2.0",
+      "date": "2026-12-19",
+      "tx": "274FC5B7F52F4792153257EB4118B339840DF62F637D50DC7A66BB85F14C42F3",
+      "merkle_root": "deff4facfd3b94e373ec3e7f52fb7382df6fdc28affc332a86ae045d809d1575",
+      "review": "Owner-approved release. Collection A: public court decisions checked against the opinion or docket. Collection B: automated screen plus manual read; released with owner approval. Not a certification.",
+      "entries": [
+        {
+          "title": "Dataset v0.2.0 file README.md",
+          "sha256": "5d0bc73b4b1ca3f3443a375a535acc6082cd45dd273c3141d31eda8c7088377d"
+        },
+        {
+          "title": "Dataset v0.2.0 file LICENSE.txt",
+          "sha256": "f232415c0d5baa8c87ed53f65891a49f85a55c5df401052ceb7f43eb189c422f"
+        },
+        {
+          "title": "Dataset v0.2.0 file data/deidentified_issue_collection.jsonl",
+          "sha256": "105e6b0d1885826e9ba5ae7aa600caefb8d7490b4f23cdf86c84f9988bc7073d"
+        },
+        {
+          "title": "Dataset v0.2.0 file data/docket_index.jsonl",
+          "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
+        },
+        {
+          "title": "Dataset v0.2.0 file data/public_opinion_collection.jsonl",
+          "sha256": "558e4a5c0f24dd42a76a553fa992b47944d7ba09f7c2f6fd374663b3e493185a"
+        },
+        {
+          "title": "Dataset v0.2.0 file data/summary.json",
+          "sha256": "671d4473b08416105faf6ff497c3f202bc6915feee4f09aad9d0fbc96e01a38d"
+        },
+        {
+          "title": "Dataset v0.2.0 file csv/deidentified_issue_collection.csv",
+          "sha256": "60c0ea984530689cab2a72f1cbfaa57aff84834ba3e590f47fe769582a067a66"
+        },
+        {
+          "title": "Dataset v0.2.0 file csv/docket_index.csv",
+          "sha256": "479150d9a04c2f476fe9f9455c38aac451c0b81f4c2f19319b7c1c9e91052b17"
+        },
+        {
+          "title": "Dataset v0.2.0 file csv/public_opinion_collection.csv",
+          "sha256": "f4fd9ae4ef1434d02e22b9c8ba6a4d5d13393f070e70df8985381151fa894a80"
+        },
+        {
+          "title": "Dataset v0.2.0 file docs/completeness.md",
+          "sha256": "3dd004c2329d6e61938f9a877a44b9227f57776c0678088bf052a9199d3d066b"
+        },
+        {
+          "title": "Dataset v0.2.0 file docs/field_dictionary.md",
+          "sha256": "c171235fb16ce89e890faa5c08ea85f324948b9e8a57b63f8b79dc8157477ca5"
+        },
+        {
+          "title": "Dataset v0.2.0 file docs/issue_taxonomy.json",
+          "sha256": "d2c53cca565474a00e05b9e87df01192d3c981667276f1fc253003047089a13d"
+        },
+        {
+          "title": "Dataset v0.2.0 file docs/loading_examples.md",
+          "sha256": "cff94df8884bccb370abecda0cc0297e7bb3116e1f8348736117654459be303c"
+        },
+        {
+          "title": "Dataset v0.2.0 file docs/methodology.md",
+          "sha256": "c69b4821b6e6c3b27ed75f6e7e7356c5e29067161b4b57b08789a54b6df1c72d"
+        },
+        {
+          "title": "Dataset v0.2.0 file download/brownstone-open-appellate-dataset-v0.2.0.zip",
+          "sha256": "8e011c5278aaf66c99f98a575004bfe93b0a3658d3f5a05d5787888e58fca0ff"
+        }
+      ]
+    },
+    {
+      "name": "The Brownstone Appellate Compendium, preview 0.4 chapters",
+      "date": "2026-12-19",
+      "tx": "71BAC4FD1D27FEF426E61F51C6F18162A0EDA13D5DECF6BFB792A2A3386CAE4F",
+      "merkle_root": "5dbd15678ce981948f0240f223d19744ce578eef09063ff682118040383c1d1d",
+      "entries": [
+        {
+          "title": "Compendium file compendium/chapter-01-jurisdiction-and-deadlines.md",
+          "sha256": "f5911223b564af6025d60214c9386be028f5efe46978b20e79ac3413ca14eabd"
+        },
+        {
+          "title": "Compendium file compendium/chapter-06-sentencing-appeals.md",
+          "sha256": "1317522d64cc73fc1d9bcc6d8a02798f3bf08fd98447c7063a658eb4bc926766"
+        },
+        {
+          "title": "Compendium file compendium/chapter-08-trial-errors.md",
+          "sha256": "fccb82f941decf41c83cf67783b0ecf4fc4e7c22e112c610f9a47a5714ffa672"
+        },
+        {
+          "title": "Compendium file compendium/chapter-11-state-post-conviction.md",
+          "sha256": "209254bff5f48783fe7fbf1dc9403a6d533bcdffe6ecdae6a1602321802b9755"
+        },
+        {
+          "title": "Compendium file compendium/chapter-12-federal-habeas-2255.md",
+          "sha256": "349f32d0cc18992eafde38ef4065adf11aad30b059a6bd72b4e5b39a4366c1d4"
+        },
+        {
+          "title": "Compendium file compendium/chapter-14-supreme-court-discretionary-review.md",
+          "sha256": "1ae493bdaaf5468d5bc692d0602ee92afe178706b4008a9edf9b134a1c12a1ee"
+        }
+      ],
+      "review": "Published after owner approval. Not a certification of legal accuracy."
+    },
+    {
+      "name": "Brownstone Law Open Appellate Dataset v0.3.0",
+      "date": "2026-12-19",
+      "tx": "FBD13392741281140372682FF11B36B368DC0469F9EA0B8B250566D445080B40",
+      "merkle_root": "1268f593719c6b587f4f5341249e2d991635dba159bb5fd99959a8aa702c65f3",
+      "review": "Owner-approved release. docket_index adds 37 appellate docket numbers, each confirmed on the court's public docket listing firm counsel. Other tables unchanged from v0.2.0. Not a certification.",
+      "entries": [
+        {
+          "title": "Dataset v0.3.0 file README.md",
+          "sha256": "3cb9ecc37bd862ea2d0a10943262769da3d8f0654e0d7b65c1072c290a8f5b83"
+        },
+        {
+          "title": "Dataset v0.3.0 file LICENSE.txt",
+          "sha256": "f232415c0d5baa8c87ed53f65891a49f85a55c5df401052ceb7f43eb189c422f"
+        },
+        {
+          "title": "Dataset v0.3.0 file data/deidentified_issue_collection.jsonl",
+          "sha256": "105e6b0d1885826e9ba5ae7aa600caefb8d7490b4f23cdf86c84f9988bc7073d"
+        },
+        {
+          "title": "Dataset v0.3.0 file data/docket_index.jsonl",
+          "sha256": "e33171c56f9845c96a7f866cb2ca4bb8fbd89069d9595e229b725613b250d567"
+        },
+        {
+          "title": "Dataset v0.3.0 file data/public_opinion_collection.jsonl",
+          "sha256": "558e4a5c0f24dd42a76a553fa992b47944d7ba09f7c2f6fd374663b3e493185a"
+        },
+        {
+          "title": "Dataset v0.3.0 file data/summary.json",
+          "sha256": "0f1fcf6a50c07032f2440cbbf216d7f5f1b0f6f89c244dd046fc7b6f5fc0fffb"
+        },
+        {
+          "title": "Dataset v0.3.0 file csv/deidentified_issue_collection.csv",
+          "sha256": "60c0ea984530689cab2a72f1cbfaa57aff84834ba3e590f47fe769582a067a66"
+        },
+        {
+          "title": "Dataset v0.3.0 file csv/docket_index.csv",
+          "sha256": "7fb8938ab1552a8ac6089fcc39b46999c192d8681eb6ca37a8e18ebf59b0ef7b"
+        },
+        {
+          "title": "Dataset v0.3.0 file csv/public_opinion_collection.csv",
+          "sha256": "f4fd9ae4ef1434d02e22b9c8ba6a4d5d13393f070e70df8985381151fa894a80"
+        },
+        {
+          "title": "Dataset v0.3.0 file docs/completeness.md",
+          "sha256": "ad1566461fe160510e9cbe30f0d227e7118a36d84113efedf0c9ff54c35c439e"
+        },
+        {
+          "title": "Dataset v0.3.0 file docs/field_dictionary.md",
+          "sha256": "e9fbebfba6b8cbacd604a487b7d6e285230f382e5a549d0e4af9ae7fdab0159a"
+        },
+        {
+          "title": "Dataset v0.3.0 file docs/issue_taxonomy.json",
+          "sha256": "d2c53cca565474a00e05b9e87df01192d3c981667276f1fc253003047089a13d"
+        },
+        {
+          "title": "Dataset v0.3.0 file docs/loading_examples.md",
+          "sha256": "cff94df8884bccb370abecda0cc0297e7bb3116e1f8348736117654459be303c"
+        },
+        {
+          "title": "Dataset v0.3.0 file docs/methodology.md",
+          "sha256": "e25ce675906959bbd3886000405acecb9d281a11d60b45da471bd9401cce3164"
+        },
+        {
+          "title": "Dataset v0.3.0 file download/brownstone-open-appellate-dataset-v0.3.0.zip",
+          "sha256": "e8ec8c7ffeff36073a054428346448eb3695c554cb77e3938fc883710e9b91f6"
+        }
+      ]
     }
-   ],
-   "review": "Superseded by v0.1.1, which corrected privacy findings. Automated screen only. Not a certification."
-  },
-  {
-   "name": "The Brownstone Appellate Compendium, preview 0.1",
-   "date": "2026-12-19",
-   "tx": "5BC094DA8CDE52E5FEB0BB2B30FC64373A8B9824CDDB20B227818D1C4BE90FE1",
-   "merkle_root": "28e3d818f1fe5f8a9e8150db737476da48590748eaa4e227b2a28f292cc50a17",
-   "entries": [
-    {
-     "title": "Compendium file compendium/README.md",
-     "sha256": "736a94f3cbad0df2e8697ede876eec4b8306bc60dbe68126e04d10dc6e8257b0"
-    },
-    {
-     "title": "Compendium file compendium/chapter-04-ineffective-assistance.md",
-     "sha256": "c2734ea2feb89f311be2644ab7b4bfc3b9f67b324812b37d4247dced165512be"
-    },
-    {
-     "title": "Compendium file compendium/sample-cases.csv",
-     "sha256": "bbae6a354a6e2a292d0748aa939556ddd9cc8445ec7383a5e3c472aa2dd09c08"
-    },
-    {
-     "title": "Compendium file compendium/table-of-contents.md",
-     "sha256": "4df849abe29905de23d73af0315161f68abbb182a852a22f1cdc0e58908d852d"
-    }
-   ],
-   "review": "Published after owner approval. Not a certification of legal accuracy."
-  },
-  {
-   "name": "Authorship batch 2026-12-19-1 (manuscripts by Robert L. Sirianni, Jr.)",
-   "date": "2026-12-19",
-   "tx": "33614B9885A7C0523075261309479B7BFC09DF10B25B2C5B78B8CCC2AACD033A",
-   "merkle_root": "47bf394187b5cf0684a892e0c773e3816cb03999a9ca0b93255ab77e7b441abe",
-   "entries": [
-    {
-     "title": "Brownstone Appellate Compendium, Chapter 11 draft: State post-conviction",
-     "sha256": "8215eef69395c94793ada39b57c7d208e3fa2b6fa9ebc9921c69f18b5d30fea1"
-    },
-    {
-     "title": "Brownstone Appellate Compendium, Chapter 12 draft: Federal habeas and section 2255",
-     "sha256": "e4ef89ac8c71eb065947fc82e7365a1457006169819d3efc443ac7fb05c205c5"
-    },
-    {
-     "title": "Belated appeals in Florida (article manuscript)",
-     "sha256": "55a5419347fb3e1614f809240721b68a9bdafa23a7e09f8795259e7e86e8cd98"
-    },
-    {
-     "title": "Texas Fifteenth Court of Appeals (article manuscript)",
-     "sha256": "77af69ca5bec2565f10c240f6b5ca95c1ab44c987685c62c176e40f0f0bbc7ee"
-    },
-    {
-     "title": "The first 30 days after a Texas conviction (article manuscript)",
-     "sha256": "eb732c9570bc0e450112d0b1e2e0f90d28805e9aeb5028449d92408ec5279b27"
-    },
-    {
-     "title": "Illinois post-conviction deadlines (article manuscript)",
-     "sha256": "af733b780aad6fa805736316b7bf72278aafbf3d0de8dd3816585bf209cc09ac"
-    },
-    {
-     "title": "Michigan MCR 6.500 motions (article manuscript)",
-     "sha256": "80f825d609914769d74100674ab30ffb21695edb47217d4e239dd236ed1436df"
-    },
-    {
-     "title": "Michigan plea appeals (article manuscript)",
-     "sha256": "a33b947de1d3c8adab6dca4b60340ca563bb79a8acbae6fa56824115c357e71c"
-    },
-    {
-     "title": "Multistate post-conviction deadlines (article manuscript)",
-     "sha256": "43db7b84b190b4eb5c1a949733aef29fdda12b0ca9e62cf75786e0b1977d539b"
-    },
-    {
-     "title": "Out-of-time appeals in Georgia (article manuscript)",
-     "sha256": "a483378404bc304c38b1ddadef4251a01d64a1281e25e07b757ba44f831b2468"
-    },
-    {
-     "title": "Appealing after a Texas plea bargain (article manuscript)",
-     "sha256": "cff70ab42438f94fa99b6ab200c44e9dc0dd6cacacb96c2e3711ced5bc1a32f5"
-    },
-    {
-     "title": "The Florida Rule 3.850 clock (article manuscript)",
-     "sha256": "bec193fade85d63cb7950d5521e6fb896cd2a5a296814a64ae0a4010e622fd55"
-    },
-    {
-     "title": "Illinois Rule 604(d) (article manuscript)",
-     "sha256": "dd2e615f1bccf34061e2ef300632de076f8793683b900a6bf661d07e18c9c5fc"
-    }
-   ],
-   "review": "Authorship fingerprint of a draft or manuscript. Not reviewed for publication by this registry."
-  },
-  {
-   "name": "Brownstone Law Open Appellate Dataset v0.1.1",
-   "date": "2026-12-19",
-   "tx": "3FE70BD4639D66159AC3BFE374F28EB876C3404D8A83375917E0CC54E501F8F9",
-   "merkle_root": "20234a0540ce09dfafa1da36c388faaa6372fb9b8fe8a6607cd7f5660ac0ab81",
-   "review": "Automated screen plus corrections from a 2026-12-19 outside review. Not a certification.",
-   "entries": [
-    {
-     "title": "Dataset v0.1.1 file data/docket_index.jsonl",
-     "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
-    },
-    {
-     "title": "Dataset v0.1.1 file data/issue_synopses.jsonl",
-     "sha256": "74f8b3b3c49eab48daef318448e75b219fadea24b1bab225bbbf9a531f1a9054"
-    },
-    {
-     "title": "Dataset v0.1.1 file data/summary.json",
-     "sha256": "1131729055cea2be087499bcf5fce248dda9fe875f7866b77b782e964eb11a3a"
-    }
-   ]
-  },
-  {
-   "name": "Brownstone Law Open Appellate Dataset v0.2.0",
-   "date": "2026-12-19",
-   "tx": "274FC5B7F52F4792153257EB4118B339840DF62F637D50DC7A66BB85F14C42F3",
-   "ledger_note": "Recording this release needs the owner's offline signature.",
-   "merkle_root": "deff4facfd3b94e373ec3e7f52fb7382df6fdc28affc332a86ae045d809d1575",
-   "review": "Owner-approved release. Collection A: public court decisions checked against the opinion or docket. Collection B: automated screen plus manual read; released with owner approval. Not a certification.",
-   "entries": [
-    {
-     "title": "Dataset v0.2.0 file README.md",
-     "sha256": "5d0bc73b4b1ca3f3443a375a535acc6082cd45dd273c3141d31eda8c7088377d"
-    },
-    {
-     "title": "Dataset v0.2.0 file LICENSE.txt",
-     "sha256": "f232415c0d5baa8c87ed53f65891a49f85a55c5df401052ceb7f43eb189c422f"
-    },
-    {
-     "title": "Dataset v0.2.0 file data/deidentified_issue_collection.jsonl",
-     "sha256": "105e6b0d1885826e9ba5ae7aa600caefb8d7490b4f23cdf86c84f9988bc7073d"
-    },
-    {
-     "title": "Dataset v0.2.0 file data/docket_index.jsonl",
-     "sha256": "7f6568a752f41abdd05d647db25a6013fb8590053a0da619e4c4dbc1fa209ade"
-    },
-    {
-     "title": "Dataset v0.2.0 file data/public_opinion_collection.jsonl",
-     "sha256": "558e4a5c0f24dd42a76a553fa992b47944d7ba09f7c2f6fd374663b3e493185a"
-    },
-    {
-     "title": "Dataset v0.2.0 file data/summary.json",
-     "sha256": "671d4473b08416105faf6ff497c3f202bc6915feee4f09aad9d0fbc96e01a38d"
-    },
-    {
-     "title": "Dataset v0.2.0 file csv/deidentified_issue_collection.csv",
-     "sha256": "60c0ea984530689cab2a72f1cbfaa57aff84834ba3e590f47fe769582a067a66"
-    },
-    {
-     "title": "Dataset v0.2.0 file csv/docket_index.csv",
-     "sha256": "479150d9a04c2f476fe9f9455c38aac451c0b81f4c2f19319b7c1c9e91052b17"
-    },
-    {
-     "title": "Dataset v0.2.0 file csv/public_opinion_collection.csv",
-     "sha256": "f4fd9ae4ef1434d02e22b9c8ba6a4d5d13393f070e70df8985381151fa894a80"
-    },
-    {
-     "title": "Dataset v0.2.0 file docs/completeness.md",
-     "sha256": "3dd004c2329d6e61938f9a877a44b9227f57776c0678088bf052a9199d3d066b"
-    },
-    {
-     "title": "Dataset v0.2.0 file docs/field_dictionary.md",
-     "sha256": "c171235fb16ce89e890faa5c08ea85f324948b9e8a57b63f8b79dc8157477ca5"
-    },
-    {
-     "title": "Dataset v0.2.0 file docs/issue_taxonomy.json",
-     "sha256": "d2c53cca565474a00e05b9e87df01192d3c981667276f1fc253003047089a13d"
-    },
-    {
-     "title": "Dataset v0.2.0 file docs/loading_examples.md",
-     "sha256": "cff94df8884bccb370abecda0cc0297e7bb3116e1f8348736117654459be303c"
-    },
-    {
-     "title": "Dataset v0.2.0 file docs/methodology.md",
-     "sha256": "c69b4821b6e6c3b27ed75f6e7e7356c5e29067161b4b57b08789a54b6df1c72d"
-    },
-    {
-     "title": "Dataset v0.2.0 file download/brownstone-open-appellate-dataset-v0.2.0.zip",
-     "sha256": "8e011c5278aaf66c99f98a575004bfe93b0a3658d3f5a05d5787888e58fca0ff"
-    }
-   ]
-  },
-  {
-   "name": "The Brownstone Appellate Compendium, preview 0.4 chapters",
-   "date": "2026-12-19",
-   "tx": "71BAC4FD1D27FEF426E61F51C6F18162A0EDA13D5DECF6BFB792A2A3386CAE4F",
-   "merkle_root": "5dbd15678ce981948f0240f223d19744ce578eef09063ff682118040383c1d1d",
-   "entries": [
-    {
-     "title": "Compendium file compendium/chapter-01-jurisdiction-and-deadlines.md",
-     "sha256": "f5911223b564af6025d60214c9386be028f5efe46978b20e79ac3413ca14eabd"
-    },
-    {
-     "title": "Compendium file compendium/chapter-06-sentencing-appeals.md",
-     "sha256": "1317522d64cc73fc1d9bcc6d8a02798f3bf08fd98447c7063a658eb4bc926766"
-    },
-    {
-     "title": "Compendium file compendium/chapter-08-trial-errors.md",
-     "sha256": "fccb82f941decf41c83cf67783b0ecf4fc4e7c22e112c610f9a47a5714ffa672"
-    },
-    {
-     "title": "Compendium file compendium/chapter-11-state-post-conviction.md",
-     "sha256": "209254bff5f48783fe7fbf1dc9403a6d533bcdffe6ecdae6a1602321802b9755"
-    },
-    {
-     "title": "Compendium file compendium/chapter-12-federal-habeas-2255.md",
-     "sha256": "349f32d0cc18992eafde38ef4065adf11aad30b059a6bd72b4e5b39a4366c1d4"
-    },
-    {
-     "title": "Compendium file compendium/chapter-14-supreme-court-discretionary-review.md",
-     "sha256": "1ae493bdaaf5468d5bc692d0602ee92afe178706b4008a9edf9b134a1c12a1ee"
-    }
-   ],
-   "review": "Published after owner approval. Not a certification of legal accuracy."
-  }
- ]
+  ]
 }
