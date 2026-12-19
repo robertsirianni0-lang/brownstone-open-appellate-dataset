@@ -1,6 +1,6 @@
 {
   "dataset": "Brownstone Law Open Appellate Dataset",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "hash": "sha256",
   "files": [
     {
@@ -12,16 +12,16 @@
     },
     {
       "path": "data/issue_synopses.jsonl",
-      "bytes": 198560,
-      "sha256": "ebb85aacf99e4de553e4a9acacf2a093aaa7ea5802b837564bf1faad6576d0c6",
+      "bytes": 198209,
+      "sha256": "74f8b3b3c49eab48daef318448e75b219fadea24b1bab225bbbf9a531f1a9054",
       "rows": 612,
-      "row_merkle_root": "acc6dd9c1e4c1c60e56c75c471a080034562ac1a2b48d0e0d6e9c6be20a2a7d9"
+      "row_merkle_root": "b82acbefd7c0dda751b621f0ede60dd9a1cb455c0e42c46148ace5ee2cb7f231"
     },
     {
       "path": "data/summary.json",
-      "bytes": 3346,
-      "sha256": "a01c5aec64307f18e33571b4c73f8ff9a2bdf0d6b1e87f212a363c2ca9702e8d"
+      "bytes": 3390,
+      "sha256": "1131729055cea2be087499bcf5fce248dda9fe875f7866b77b782e964eb11a3a"
     }
   ],
-  "merkle_root": "13bdaf0da841fd244612074964e40ad91fdd9452229e9b2496248fee977bf4ff"
+  "merkle_root": "20234a0540ce09dfafa1da36c388faaa6372fb9b8fe8a6607cd7f5660ac0ab81"
 }

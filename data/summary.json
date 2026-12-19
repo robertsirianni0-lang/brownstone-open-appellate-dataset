@@ -1,6 +1,6 @@
 {
   "dataset": "Brownstone Law Open Appellate Dataset",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "counts_are_minimums": true,
   "docket_index": {
     "records": 640,
@@ -115,7 +115,8 @@
       "Juror misconduct": 4,
       "Conflict of interest": 4
     },
-    "argument_summaries_published": 251,
-    "argument_summaries_withheld_for_review": 10
+    "argument_summaries_published": 250,
+    "argument_summaries_withheld_for_review": 11,
+    "records_with_argument_summaries": 175
   }
 }
