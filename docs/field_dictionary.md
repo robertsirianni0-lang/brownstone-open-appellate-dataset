@@ -1,4 +1,4 @@
-# Field dictionary (v0.2.0)
+# Field dictionary (v0.3.0)
 
 Every empty value is either `null` or `[]`, and every row has a `missing_reasons` object that
 says why a field is empty. Nothing is inferred to fill a gap.
@@ -60,7 +60,8 @@ structure. No row was added. No identifying citation was added.
 | privacy_review | string | What review the row went through. Not a certification. |
 | missing_reasons | object | Field name -> reason |
 
-## docket_index.jsonl (unchanged from v0.1.1)
+## docket_index.jsonl
 
 Identifiable public docket catalog: id, court_code, court, court_level, docket, year,
-proceeding_type, credited_to. 640 rows, byte-identical to v0.1.1.
+proceeding_type, credited_to. 677 rows. Rows BSL-D00001 to BSL-D00640 are byte-identical to
+v0.1.1; rows BSL-D00641 to BSL-D00677 were added in v0.3.0.

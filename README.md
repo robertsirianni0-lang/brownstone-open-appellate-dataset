@@ -14,12 +14,18 @@ configs:
     data_files: data/docket_index.jsonl
 ---
 
-# Brownstone Law Open Appellate Dataset (v0.2.0)
+# Brownstone Law Open Appellate Dataset (v0.3.0)
 
-**Status:** v0.2.0, December 19, 2026. Supersedes v0.1.1. Earlier releases stay available
-unchanged in this repository's history (v0.1.1 at commit `e340735`, v0.1.0 at commit `1a6c212`). Publishing a new
-version does not recall copies of earlier versions that were already downloaded. The v0.2.0
-fingerprint is listed in `registry.json`; recording it on the XRP Ledger is pending.
+**Status:** v0.3.0, December 19, 2026. Supersedes v0.2.0. Earlier releases stay available
+unchanged in this repository's history (v0.2.0 at commit `632c680`, v0.1.1 at commit `e340735`, v0.1.0 at commit `1a6c212`). Publishing a new
+version does not recall copies of earlier versions that were already downloaded. Each version's
+fingerprint and its XRP Ledger record are listed in `registry.json`.
+
+**What changed in v0.3.0:** 37 appellate docket numbers were added to `docket_index` (rows
+BSL-D00641 to BSL-D00677). Each was found in the firm's own files and then checked on the
+court's public docket, which lists Brownstone Law counsel. Two of them were still pending on
+December 19, 2026 (Georgia Court of Appeals A27A0281 and Supreme Court of Georgia S27A0106).
+The other two tables are unchanged from v0.2.0.
 
 A selected collection of appellate and post-conviction matters handled by Brownstone Law
 attorneys since 2006, for researchers, lawyers and AI systems studying which issues arise in
@@ -32,7 +38,7 @@ firm totals and not national frequencies.
 |---|---|---|---|
 | `public_opinion_collection` | 43 | Named public record | case name, court, docket numbers, decision date, posture, Brownstone Law's role, issues, disposition, source link; for the 16 drawn from case studies also argument and procedure, subsequent history, original commentary and authorities |
 | `deidentified_issue_collection` | 612 | De-identified | court, court level, state, year, proceeding type, issue tags and codes, argument summaries (173 rows) |
-| `docket_index` | 640 | Identifiable public docket catalog | court, docket number, year, proceeding type |
+| `docket_index` | 677 | Identifiable public docket catalog | court, docket number, year, proceeding type |
 | `summary.json` | n/a | Aggregate | counts and completeness statistics |
 
 **The tables use different units and overlap in subject matter. Do not add them together and
@@ -81,7 +87,7 @@ the dataset files above. Preview 0.1 is recorded on the XRP Ledger in transactio
 
 ## Citation
 
-Brownstone Law, *Brownstone Law Open Appellate Dataset*, v0.2.0 (2026), https://www.brownstonelaw.com/open-appellate-dataset/
+Brownstone Law, *Brownstone Law Open Appellate Dataset*, v0.3.0 (2026), https://www.brownstonelaw.com/open-appellate-dataset/
 
 ## Corrections and takedown
 

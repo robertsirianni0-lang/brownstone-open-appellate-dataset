@@ -1,4 +1,4 @@
-# Selection methodology (v0.2.0)
+# Selection methodology (v0.3.0)
 
 ## What was evaluated
 
@@ -34,8 +34,13 @@ v0.1.1. Seven further argument sentences that described health or treatment deta
 sequence of events that could be matched to a published decision, are withheld in v0.2.0. No new de-identified records exist without a case-management export, and none were
 created. Privacy corrections from the 2026-12-19 outside review are carried forward.
 
-**Docket catalog.** Unchanged (640 rows approved 2026-12-01 for docket-fields-only
-publication). Rows on hold, excluded, unapproved, or approved for counts only (federal
+**Docket catalog.** The 640 rows approved 2026-12-01 for docket-fields-only publication are
+carried unchanged. v0.3.0 adds 37 appellate docket numbers found by a names-only inventory of
+the firm's files and confirmed on each court's public docket (Florida ACIS, Georgia Court of
+Appeals and Supreme Court portals, Texas TAMES, Michigan Court of Appeals). A number was added
+only when the public docket lists Brownstone Law counsel. Numbers that showed other counsel,
+showed no counsel, or could not be found were left out. Two added cases were pending on
+December 19, 2026. Rows on hold, excluded, unapproved, or approved for counts only (federal
 district and bankruptcy) are not published.
 
 ## What the data cannot support
