@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "71BAC4FD1D27FEF426E61F51C6F18162A0EDA13D5DECF6BFB792A2A3386CAE4F",
+ "ledger_index": 109097328,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "The Brownstone Appellate Compendium preview-0.4 chapters sha256 merkle root 5dbd15678ce981948f0240f223d19744ce578eef09063ff682118040383c1d1d",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2026-12-19"
+}

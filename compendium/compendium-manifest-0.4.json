@@ -1,0 +1,39 @@
+{
+  "work": "The Brownstone Appellate Compendium",
+  "version": "preview-0.4",
+  "note": "Chapters published after preview 0.1 (chapters 1, 6, 8, 11, 12 and 14), as they stand in GitHub commit 23d8aa0. Chapter 4, the table of contents and the case list are covered by the preview 0.1 record.",
+  "hash": "sha256",
+  "files": [
+    {
+      "path": "compendium/chapter-01-jurisdiction-and-deadlines.md",
+      "bytes": 15326,
+      "sha256": "f5911223b564af6025d60214c9386be028f5efe46978b20e79ac3413ca14eabd"
+    },
+    {
+      "path": "compendium/chapter-06-sentencing-appeals.md",
+      "bytes": 10296,
+      "sha256": "1317522d64cc73fc1d9bcc6d8a02798f3bf08fd98447c7063a658eb4bc926766"
+    },
+    {
+      "path": "compendium/chapter-08-trial-errors.md",
+      "bytes": 9493,
+      "sha256": "fccb82f941decf41c83cf67783b0ecf4fc4e7c22e112c610f9a47a5714ffa672"
+    },
+    {
+      "path": "compendium/chapter-11-state-post-conviction.md",
+      "bytes": 10869,
+      "sha256": "209254bff5f48783fe7fbf1dc9403a6d533bcdffe6ecdae6a1602321802b9755"
+    },
+    {
+      "path": "compendium/chapter-12-federal-habeas-2255.md",
+      "bytes": 7339,
+      "sha256": "349f32d0cc18992eafde38ef4065adf11aad30b059a6bd72b4e5b39a4366c1d4"
+    },
+    {
+      "path": "compendium/chapter-14-supreme-court-discretionary-review.md",
+      "bytes": 10701,
+      "sha256": "1ae493bdaaf5468d5bc692d0602ee92afe178706b4008a9edf9b134a1c12a1ee"
+    }
+  ],
+  "merkle_root": "5dbd15678ce981948f0240f223d19744ce578eef09063ff682118040383c1d1d"
+}
