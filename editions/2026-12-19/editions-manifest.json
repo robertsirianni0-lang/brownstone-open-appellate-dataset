@@ -1,0 +1,1180 @@
+{
+ "name": "Brownstone Law fixed editions, December 19, 2026",
+ "date": "2026-12-19",
+ "hash": "sha256",
+ "merkle": "pairwise sha256 of raw 32-byte hashes, last node duplicated on odd levels, leaves in listed order",
+ "note": "Experience report PDFs and the firm profile PDF exactly as served on brownstonelaw.com on December 19, 2026, plus dated PDF editions of the site's court guide pages captured that day. A match proves a file is unchanged since this date. It does not certify legal accuracy, and court rules change: check the live court sources.",
+ "files": [
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Appellate-Firm-Profile-2026-1.pdf",
+   "title": "Report PDF Brownstone-Law-Appellate-Firm-Profile-2026-1.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/11/Brownstone-Law-Appellate-Firm-Profile-2026-1.pdf)",
+   "bytes": 271891,
+   "sha256": "ae76a829dbaa426ea0dcc24a36280298df3a110e03e05328acc7bddf8f6a0f70"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Federal-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Federal-Appellate-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Federal-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 654458,
+   "sha256": "eef38dee2b4fa3ab52be967565bb84f74a4218f8489abc189e775c06263a20eb"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Florida-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Florida-Appellate-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Florida-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 515809,
+   "sha256": "ed708c7aab4b8612f41af85031e42b3c65e751e13f898577707f4a71e7ebffa2"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 228731,
+   "sha256": "93268045a7905e37ea441ae15e581a5ba810737c339f1b21890b153d534968ee"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 100801,
+   "sha256": "bb29e83f66e1de6d5efc50a6b549f5bca5423b0e7cd6974092fcfc4e2e2cd506"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Michigan-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Michigan-Appellate-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Michigan-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 134144,
+   "sha256": "39755fe6f105f0f85fe76252c06efe0686b657e97ad9f1ea186bae1351332e0a"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Supreme-Court-Filing-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Supreme-Court-Filing-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Supreme-Court-Filing-Experience-Report-2026.pdf)",
+   "bytes": 276776,
+   "sha256": "be416c24d8b94705d39d3e350e39784b6699e751f502e41548d6cd0f09b6b719"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 157158,
+   "sha256": "646d4cd0a5f1f474d2f8bba04d204c0edb6d275ef0462c053a3ab15455978241"
+  },
+  {
+   "path": "editions/2026-12-19/reports/Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf (as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 486981,
+   "sha256": "abdbf743d84e68628a5e293538f8c28a92c970756abde03c688e2234eee97917"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--alabama--civil-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--alabama--civil-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/alabama/civil/)",
+   "bytes": 232884,
+   "sha256": "0b543bc5482ed615e0ec93ebd8bb0288d5cd6a89a6817d9aaaf54366f1d90f9a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--alabama-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--alabama-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/alabama/)",
+   "bytes": 166526,
+   "sha256": "34a740c8b7d4a7690ab7da55e6b9c37be0e02ef6ef67d4f48663387012582667"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--alaska--appellate-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--alaska--appellate-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/alaska/appellate/)",
+   "bytes": 217510,
+   "sha256": "2ba074448c49c35bc62deb3907aa80587bc550f546b09be4f81af2a03ee3c626"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--alaska--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--alaska--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/alaska/supreme/)",
+   "bytes": 175720,
+   "sha256": "83d4c30b24b02c1e19a90b14c4211ee4d6477d29df27aec4eb77066cfb629361"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--alaska-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--alaska-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/alaska/)",
+   "bytes": 159638,
+   "sha256": "f2dd17f879bd7709a7aab31c57caa87c6f1abb553ab0dca753379593ed871973"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--arizona--division-two-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--arizona--division-two-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/arizona/division-two/)",
+   "bytes": 931231,
+   "sha256": "edac3f5805bd6274b2903f473cbfb4c353d50952c80182824d8dd8e33c28aa57"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--arizona--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--arizona--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/arizona/supreme/)",
+   "bytes": 450110,
+   "sha256": "d491791c862eccecdb24a196d7247c369ea883f6d4efd233661075ba510088d7"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--arizona-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--arizona-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/arizona/)",
+   "bytes": 175841,
+   "sha256": "2377362f8143add162eaf425f6a99ae1140c50adad4eeedb7efe1cef11ba7411"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--arkansas--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--arkansas--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/arkansas/supreme/)",
+   "bytes": 1125050,
+   "sha256": "e9526f841f0cc11cc593503594dae894595e55bf4305411faeed3b67cb54f027"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--arkansas-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--arkansas-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/arkansas/)",
+   "bytes": 169026,
+   "sha256": "0271c6776f48e623e58696fb063b9cf8ed08b29affaa6a97554d5c669e03e16c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--california--fifth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--california--fifth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/california/fifth-district/)",
+   "bytes": 251247,
+   "sha256": "ca023c1f19bfeec7e6eeabcece6076b474de5b6ed913ef54567adc86051f7d56"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--california--fourth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--california--fourth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/california/fourth-district/)",
+   "bytes": 1172358,
+   "sha256": "d2bf050b740d8bf839cba050b8ebd12aadee58f741af3dfa1bdcbadf9bf6043e"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--california--second-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--california--second-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/california/second-district/)",
+   "bytes": 881045,
+   "sha256": "a9292d0981d802edfee63b269a05deeb0ec918b495d007c29948eab199af3fc0"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--california--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--california--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/california/supreme/)",
+   "bytes": 830158,
+   "sha256": "6e8597fd99953e5d0f650c33c83d7fb19d571820a6aa3b851a003747fb9b4fe9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--california--third-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--california--third-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/california/third-district/)",
+   "bytes": 3044347,
+   "sha256": "10485ee13617d24202a288ca2b74bb6e77cad0d42ce834ecd870ccd8ac3f0572"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--california-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--california-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/california/)",
+   "bytes": 182598,
+   "sha256": "89334715829ba41b7f9964dd8a9f1c7df8e4c26c22062e97cd5e901778c2479f"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--colorado--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--colorado--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/colorado/supreme/)",
+   "bytes": 300222,
+   "sha256": "10235e8f3c6eed2e023b7741c4d824a7eec42cafbe5304af3df1f235485e386b"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--colorado-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--colorado-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/colorado/)",
+   "bytes": 1277165,
+   "sha256": "3ef2a3729efd030ec95ca08c3508d1785393d1e574a007fd0f5e5ce318f6dc22"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--connecticut--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--connecticut--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/connecticut/supreme/)",
+   "bytes": 292498,
+   "sha256": "b3e30d28120a5ae7493291f7af5d85d6b2ba69c76a315322c9d322802d03f205"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--connecticut-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--connecticut-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/connecticut/)",
+   "bytes": 171566,
+   "sha256": "9d6d2323e53b019b71a4c783985e27064f312788b5d4aa36d32a4757e83fef15"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--dc-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--dc-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/dc-circuit-united-states/)",
+   "bytes": 169855,
+   "sha256": "70fad320d09b8a255106f1fe506f4392d345e5006457695d94e1f9b102a60c70"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--delaware--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--delaware--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/delaware/supreme/)",
+   "bytes": 313278,
+   "sha256": "3901e53f9eec031481a5028aab6dfd56924a29b257f90af3dc49a60fc6f5538c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--delaware-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--delaware-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/delaware/)",
+   "bytes": 171865,
+   "sha256": "a8e1d2ede716830981ec21565cb7b28ae35749da9a966c8933353bd6743dd60e"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--directory-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--directory-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/directory/)",
+   "bytes": 153470,
+   "sha256": "1e4290e818e2f0133877497584ee0d21c7d45e5eae7e250f8b36963ed48ab1e0"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--eighth-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--eighth-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/eighth-circuit-united-states/)",
+   "bytes": 187839,
+   "sha256": "ee71edf80181b59371ec12639234c922b55210ada646c591c8b4d999814b4e5d"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--eleventh-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--eleventh-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/eleventh-circuit-united-states/)",
+   "bytes": 1567559,
+   "sha256": "299835c2ac5f4baf324c908b5ab2b6d690a4ea97beb440e0f3caeee4d5b8ca80"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--federal-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--federal-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/federal-circuit-united-states/)",
+   "bytes": 173778,
+   "sha256": "d9a789ee021d4a5ff4ea5f4c89ca7c02f67a51e97af3d8d24b05863fbf47e6df"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--fifth-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--fifth-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/fifth-circuit-united-states/)",
+   "bytes": 184506,
+   "sha256": "44d183383e0f151855c4072c7fb8d7c4bc857d6cd64aa2f5c337d7d347c4f58f"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--first-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--first-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/first-circuit-united-states/)",
+   "bytes": 168158,
+   "sha256": "fcf0f30b4bb5bceb7828561cbf119ffee16fa04fa26b9c95457546e246753e0f"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida--fifth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida--fifth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/fifth-district/)",
+   "bytes": 210183,
+   "sha256": "5e10f3664329f4a09be99297aa776527453c1f64abe1ceb3880a5a0480148c84"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida--first-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida--first-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/first-district/)",
+   "bytes": 284856,
+   "sha256": "b523810a8c17d882289ae659e1536d86c85ed81c7669b93d00b8a783618e8ba6"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida--fourth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida--fourth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/fourth-district/)",
+   "bytes": 252529,
+   "sha256": "cbdb8eb08810b621567e5c1ca9692463aa5ff385f36fc90fbfb654ec35e182f0"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida--second-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida--second-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/second-district/)",
+   "bytes": 284169,
+   "sha256": "aff130ef5119fd475b70b282385d2c5289c9fae77bf9202ba271fe7744a1dc5e"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida--sixth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida--sixth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/sixth-district/)",
+   "bytes": 171618,
+   "sha256": "82b48e7aa14d5ac35be567f7b420ee909dea9f9b225d1d873450891cc1ae828c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/supreme/)",
+   "bytes": 418992,
+   "sha256": "065775efdad905d1ba55cdbcdd06f99cc73f6718877aec2997f704c97d509c45"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida--third-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida--third-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/third-district/)",
+   "bytes": 1192789,
+   "sha256": "bc940e59a22c729e6a411dc45058b29e8b496e2ac38f0a969d401043b4c71da0"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--florida-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--florida-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/florida/)",
+   "bytes": 201674,
+   "sha256": "0761a45a8d023536d860499692b3bd03271a52a6edfee623883bf14de18b1bc8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--fourth-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--fourth-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/fourth-circuit-united-states/)",
+   "bytes": 183332,
+   "sha256": "10bbebb4b91597065b2e4a3fa4313ffaaa827f62e05bdf07f2a349f4854160e1"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--georgia--appellate-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--georgia--appellate-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/georgia/appellate/)",
+   "bytes": 160547,
+   "sha256": "a54b2eb40597943068c9c6756fbd691404fc7e09d20b702ad344a3a771d48c7a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--georgia--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--georgia--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/georgia/supreme/)",
+   "bytes": 413307,
+   "sha256": "b8eadb5960208a99cff708e694ae22d4261063ea760741747b1b906055dc2176"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--georgia-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--georgia-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/georgia/)",
+   "bytes": 203550,
+   "sha256": "e620a466fb2bd7228eaf9ecb67cbaf22ae4dce860db8b53377866340ce79c8a4"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--hawaii--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--hawaii--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/hawaii/supreme/)",
+   "bytes": 409322,
+   "sha256": "5ae8a076265245edc714ff840395311f9248d4bae43bb6ddb96b2789c25b7524"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--hawaii-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--hawaii-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/hawaii/)",
+   "bytes": 156627,
+   "sha256": "72a4d88c6cd4d1ec08ff5c637a7aff2c31736f69c4ec57f1df05fd8f12193345"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--idaho--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--idaho--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/idaho/supreme/)",
+   "bytes": 284306,
+   "sha256": "a7b0890efab77a86d839bf3fef1c57ed8e8a4fffc037219087b1141c34b7b27d"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--idaho-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--idaho-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/idaho/)",
+   "bytes": 159020,
+   "sha256": "796a0246e2a968983c15c19aa66a710ec11dde94631b539eba865c8e6410430a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--illinois--fifth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--illinois--fifth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/illinois/fifth-district/)",
+   "bytes": 265158,
+   "sha256": "fc3cf2931dc391fde4d786b858389e4ab72ac4c7735898a2f699f17ad5fd0f6d"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--illinois--first-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--illinois--first-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/illinois/first-district/)",
+   "bytes": 386134,
+   "sha256": "612fec8ed2ed7bfc1300575e4581607e648101c5fe610f219a538f3947f1965d"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--illinois--fourth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--illinois--fourth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/illinois/fourth-district/)",
+   "bytes": 329447,
+   "sha256": "303bcd31b291e5e7886cab0a7e338682da3633d0c26fe59a7c8a86ae5c1469c2"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--illinois--second-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--illinois--second-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/illinois/second-district/)",
+   "bytes": 361230,
+   "sha256": "5f57bc8255de81fc7d056d20768619bcda89a0bdbff80da15a63dd449d4e3464"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--illinois--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--illinois--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/illinois/supreme/)",
+   "bytes": 391574,
+   "sha256": "a3aee5df8f58276c93d30c5fadd1ed687c00d91ae1d7979286639d4a08b4a0e5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--illinois--third-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--illinois--third-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/illinois/third-district/)",
+   "bytes": 335182,
+   "sha256": "9b04addd67d2eaae4b180454dbcaf629f4772d21c284233343ed4e165ea84198"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--illinois-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--illinois-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/illinois/)",
+   "bytes": 1238916,
+   "sha256": "bd610b63027b1fee6a1ebebfa2cdc40e5e62a102585121b4acb8d108f74ac00f"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--indiana--appellate-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--indiana--appellate-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/indiana/appellate/)",
+   "bytes": 157116,
+   "sha256": "68d1365689439e1cd9d97d32fb6e847859f8bd586bd9c105ae1c273bd4ff22cc"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--indiana--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--indiana--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/indiana/supreme/)",
+   "bytes": 310084,
+   "sha256": "d94b78308dd3f469a14fc09249c1b9943c660a7a5333135ea8ee0053efe34c93"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--indiana-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--indiana-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/indiana/)",
+   "bytes": 1788223,
+   "sha256": "67228724677d03323960c22174362a5ae39a03e69d783590d15b15eec8a8a62a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--iowa--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--iowa--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/iowa/supreme/)",
+   "bytes": 346265,
+   "sha256": "90c161764351a710024c28fbbfcfcf606ba3cd8610005aeacee5357e9ae74d19"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--iowa-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--iowa-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/iowa/)",
+   "bytes": 131881,
+   "sha256": "05b4dd43a7a1b481e04142ecd816514c572880ad93d15ac5d4042b6cfb23e96f"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--kansas--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--kansas--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/kansas/supreme/)",
+   "bytes": 327840,
+   "sha256": "247252e5fb502cab4625f72b9c5e574212f618ab46c3341f94eb7e29d556c785"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--kansas-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--kansas-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/kansas/)",
+   "bytes": 170464,
+   "sha256": "2c346f32fcbb41a79c004feeafe219edaad179554ee3b5b3cba77e24cdba3d4d"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--kentucky--first-appellate-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--kentucky--first-appellate-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/kentucky/first-appellate-district/)",
+   "bytes": 327192,
+   "sha256": "a2e98bdd9407ba99c647c257c4f1378726b268b717a901b1cd5d5f846dc3a579"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--kentucky--second-appellate-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--kentucky--second-appellate-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/kentucky/second-appellate-district/)",
+   "bytes": 407226,
+   "sha256": "f3cce9178a7665e3e36bf8ca85d7aa0c42c9ec0b29949758b2369ab38498f1e0"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--kentucky--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--kentucky--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/kentucky/supreme/)",
+   "bytes": 314592,
+   "sha256": "a38eab914ca914a8811b59be066eb8be0bc9947d756a234767a4f2150001ef9e"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--kentucky-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--kentucky-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/kentucky/)",
+   "bytes": 163607,
+   "sha256": "fb410f9845feba3843294d0750a522ce0ee1da40e1235afefd4d143df3bcbabd"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--louisiana--fifth-circuit-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--louisiana--fifth-circuit-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/louisiana/fifth-circuit/)",
+   "bytes": 305940,
+   "sha256": "419cccede3977eca148f0643e38e12e4b92b010aa1fa1883d40fec54b082e067"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--louisiana--first-circuit-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--louisiana--first-circuit-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/louisiana/first-circuit/)",
+   "bytes": 362429,
+   "sha256": "465d6020e69b9dc6a4e8b3be6010820c2501ef17473fb8d02a3109241a66edff"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--louisiana--fourth-circuit-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--louisiana--fourth-circuit-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/louisiana/fourth-circuit/)",
+   "bytes": 310427,
+   "sha256": "8d355dfc8b070e8206f26f52d1ed22aea7c4ac82045d30bcb922b2141a96d80b"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--louisiana--second-circuit-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--louisiana--second-circuit-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/louisiana/second-circuit/)",
+   "bytes": 327625,
+   "sha256": "b7bea2b80fbb7fcde1e0792bb8daf3d21ba6bfb849c9d27ae2fe2cfc9a3cdfd5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--louisiana--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--louisiana--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/louisiana/supreme/)",
+   "bytes": 393731,
+   "sha256": "d12c023d6bb281904d590960c05585693cbde14adda9a044ab13c028369d809c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--louisiana--third-circuit-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--louisiana--third-circuit-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/louisiana/third-circuit/)",
+   "bytes": 251105,
+   "sha256": "58a3f98968df3dcb8345c4c3ee3fafd32296770b15ec88b559adb81c280d8697"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--louisiana-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--louisiana-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/louisiana/)",
+   "bytes": 173813,
+   "sha256": "83470d5099fc1a021db2f8eba7454cf2740d60310fce43695865423e9b5f981a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--maine--supreme-judicial-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--maine--supreme-judicial-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/maine/supreme-judicial/)",
+   "bytes": 1606782,
+   "sha256": "ea797ec84b6dda8a155098bf404d1a3400708946c70043803177b0bb11796852"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--maine-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--maine-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/maine/)",
+   "bytes": 179218,
+   "sha256": "022f9b8d8f4c2c664b32ee084a3fed2c8cc77ebe8dd7443b4cc79623a605662f"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--maryland--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--maryland--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/maryland/supreme/)",
+   "bytes": 154614,
+   "sha256": "1b09697ee261e44dfad4004ffa3bf7286c31cf1215f6bad89456f59da85f424b"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--maryland-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--maryland-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/maryland/)",
+   "bytes": 157571,
+   "sha256": "3ede1d410ae6d063ea5b40ff734c93c4dc3263a0b06eb28bf98af3563025bee5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--massachusetts--supreme-judicial-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--massachusetts--supreme-judicial-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/massachusetts/supreme-judicial/)",
+   "bytes": 1855798,
+   "sha256": "0bce83d88a62a3cbeece1cb18777a5779c000e44c2eb33628a572280994d45b2"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--massachusetts-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--massachusetts-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/massachusetts/)",
+   "bytes": 169508,
+   "sha256": "3ee6091833c027c5c802c8bd7a52e73328836e48e30b6e2a9436e73ba8939cf6"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--michigan--first-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--michigan--first-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/michigan/first-district/)",
+   "bytes": 318112,
+   "sha256": "8d939a8fa2526733ead597708b51877a336c8d4ef1b787acd23eafcd6126a0b5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--michigan--fourth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--michigan--fourth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/michigan/fourth-district/)",
+   "bytes": 159579,
+   "sha256": "72ff042d2ca4b4e5d3075151c4fc089dc8f4c4ba09e627ddf57f1b6bca080035"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--michigan--second-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--michigan--second-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/michigan/second-district/)",
+   "bytes": 286117,
+   "sha256": "28391d39d6d681a759fadc5210623fe067f67e0044202d37b81033a864a77190"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--michigan--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--michigan--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/michigan/supreme/)",
+   "bytes": 258044,
+   "sha256": "61d6154ef5b91bee7aace177854c31731618aa0d12750770546ced79904300c6"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--michigan--third-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--michigan--third-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/michigan/third-district/)",
+   "bytes": 222563,
+   "sha256": "7c507c2ead224dc390637400902dae1663c21f65ceb4ed0e6ba4433432506133"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--michigan-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--michigan-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/michigan/)",
+   "bytes": 191223,
+   "sha256": "5b54b9cf8fb44eb564e32efca6cc69ce4997f092b493e6eeb10c598a9f4d0d9d"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--minnesota--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--minnesota--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/minnesota/supreme/)",
+   "bytes": 392931,
+   "sha256": "b24efc9aabb05178dbc28888164ebf963230d0a42e58ea52bcde69a1ce7aec7a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--minnesota-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--minnesota-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/minnesota/)",
+   "bytes": 169898,
+   "sha256": "123530d468fcdd5eb9daf93cd784093efdf6bb05a3dc6d96b4709ab267463dd7"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--mississippi--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--mississippi--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/mississippi/supreme/)",
+   "bytes": 207250,
+   "sha256": "3d27ddc4c0a810e9f3a2dea91506b601878e5deb4b025e6f18439c1ac3c77000"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--mississippi-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--mississippi-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/mississippi/)",
+   "bytes": 167849,
+   "sha256": "0655d526df74519e5fad0ba599067ad059830c203c8e344f360c8a56dccc12d0"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--missouri--eastern-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--missouri--eastern-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/missouri/eastern-district/)",
+   "bytes": 304185,
+   "sha256": "a51c8d5ecb2b2712269c77b42244726ed7a4c48af430f862e1cf66617ddb351a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--missouri--southern-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--missouri--southern-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/missouri/southern-district/)",
+   "bytes": 314674,
+   "sha256": "331afee1394f67692705cf1ee2692e9f87702cb79068444e7601c67ae43217e5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--missouri--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--missouri--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/missouri/supreme/)",
+   "bytes": 335203,
+   "sha256": "e11c1b7bb5b06fa89ed15741a253b2180ed03ab84f6f0378e182e05cec9af7f2"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--missouri--western-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--missouri--western-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/missouri/western-district/)",
+   "bytes": 185740,
+   "sha256": "25432799f658c2103461f81e2efb0cf65c1eb928b13e5a5bd66dd834df14a6a7"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--missouri-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--missouri-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/missouri/)",
+   "bytes": 1909363,
+   "sha256": "48e7ced530081b0ba652bf3d73d0f1a90237b39194b729dd16b4587ea75490b3"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--montana--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--montana--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/montana/supreme/)",
+   "bytes": 164158,
+   "sha256": "16fb592b5750aaeeb4743342b4453d7f2430243d414881cbe5e284a002f61415"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--montana-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--montana-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/montana/)",
+   "bytes": 86549,
+   "sha256": "2ab58497ad1f9f227c3ec55fcec6ebad1fea16afcf57da1ebaa767d895771e9e"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--nebraska--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--nebraska--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/nebraska/supreme/)",
+   "bytes": 361523,
+   "sha256": "e5b05e4853197774ab20fc58488faaab510870ca5a108e7b9cd2ea7c0c9d74cc"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--nebraska-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--nebraska-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/nebraska/)",
+   "bytes": 171054,
+   "sha256": "ba27f2597399b5f6bce824bf0c32e0e6f5112f72d5659340925173907039ecdd"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--nevada--supreme-carson-city-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--nevada--supreme-carson-city-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/nevada/supreme-carson-city/)",
+   "bytes": 396938,
+   "sha256": "ad72937775e046affca87a009fa21c14110e607df43b27733d2f12f0d5759b62"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--nevada--supreme-las-vegas-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--nevada--supreme-las-vegas-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/nevada/supreme-las-vegas/)",
+   "bytes": 940214,
+   "sha256": "00d681d6c2043b2ee0db17d51b727d8ac74a705ab1745a91330d1eff7b1ff0f9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--nevada-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--nevada-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/nevada/)",
+   "bytes": 170185,
+   "sha256": "d8435bdb203e0ec8512eafe35df08417bcde17132a7a509c220e5926a5158a12"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-hampshire--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-hampshire--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-hampshire/supreme/)",
+   "bytes": 287803,
+   "sha256": "70ee463f0b8b2705185bb732c582a4730f7d486a7c12520cf9b96438fa0ed0bf"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-hampshire-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-hampshire-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-hampshire/)",
+   "bytes": 175689,
+   "sha256": "650be108627054673bf38989df45d354e85ea16e0442e0f659972cbf7e7e6d88"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-jersey--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-jersey--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-jersey/supreme/)",
+   "bytes": 484246,
+   "sha256": "9815e1c00c5a85a97cf5409e513298e773d17aad49baf006cf8a96e4b410ef94"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-jersey-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-jersey-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-jersey/)",
+   "bytes": 163882,
+   "sha256": "cf228821ef6079621bf2af66c23241e183d4a64d9fd7dc062e0ee9062da65070"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-mexico--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-mexico--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-mexico/supreme/)",
+   "bytes": 439375,
+   "sha256": "6042760b48ce5aae3809eb969e2f6a27c8fa488c8459f23591e3c471a2892b54"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-mexico-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-mexico-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-mexico/)",
+   "bytes": 166798,
+   "sha256": "f3456bfbd092740bee070f334a9e822e330850c5c6a17130e0b6382379d34311"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-york--appellate-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-york--appellate-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-york/appellate/)",
+   "bytes": 168418,
+   "sha256": "1cd27a82c04ee3f34b91d52eb7c75804490b8b9eb4893930bb9ce0d7f5268ab8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-york--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-york--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-york/supreme/)",
+   "bytes": 163728,
+   "sha256": "0260adcf574d08632f65e1a98e6c4b0ab64b99c1b5fbf345fa8375b5be0f327e"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--new-york-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--new-york-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/new-york/)",
+   "bytes": 143625,
+   "sha256": "22dda7b5e2e0ec73d0a39eb02fbdc5dc355b46895acb38ae9e999e3813d3f6f4"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ninth-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ninth-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ninth-circuit-united-states/)",
+   "bytes": 182675,
+   "sha256": "f0e0991e47b88b74d11d7e64481202599451a7c76864cdc59a74b20d7712623a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--north-carolina--appellate-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--north-carolina--appellate-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/north-carolina/appellate/)",
+   "bytes": 161828,
+   "sha256": "ab1403881be921bcf24734fa6f4b84ffe7a39b900915883e995cb5b518cd4bf5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--north-carolina--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--north-carolina--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/north-carolina/supreme/)",
+   "bytes": 1687849,
+   "sha256": "8b8c3ab6915272884c838be676848c9a5ae0ef9a02ce35248f9f8e1fcbb5ebc3"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--north-carolina-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--north-carolina-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/north-carolina/)",
+   "bytes": 167671,
+   "sha256": "104ceb2846334a91cf357a73483a5bab4c139bdf6460f8a7b0670d5d5a33c2ce"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--north-dakota--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--north-dakota--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/north-dakota/supreme/)",
+   "bytes": 530399,
+   "sha256": "317a1698a5d5340e1e98a7f107d699a06c90916055041b1f64b94ed57819647d"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--north-dakota-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--north-dakota-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/north-dakota/)",
+   "bytes": 145236,
+   "sha256": "8d0a5a379bdf4aa263eab234c7d754478b76cb618d8981639b4858d16ea6c3e8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--eighth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--eighth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/eighth-district/)",
+   "bytes": 256868,
+   "sha256": "d3de79c648f9f2eff0bb307784f0621e08ae7554e7fca6acc87b7dff8a6a7303"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--eleventh-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--eleventh-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/eleventh-district/)",
+   "bytes": 423118,
+   "sha256": "fabae33df91d7f04955d4904d397e911fd7c20ab05acbca1d389493c9178df08"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--fifth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--fifth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/fifth-district/)",
+   "bytes": 304131,
+   "sha256": "28a72f714cf9ff48e230b5d40cb571f4d2d3e089d9a6d0075dd56c9b7e3cd340"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--first-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--first-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/first-district/)",
+   "bytes": 295965,
+   "sha256": "3ea4e5cc1cb29fe396c1afd71036c7d78604a4ce920dec4e3f07b5a5229418e5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--fourth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--fourth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/fourth-district/)",
+   "bytes": 307709,
+   "sha256": "09a3e2ceb28503be7feff21866cc370f0b6ab65c528e7e6a2fb9c61e6ae1fcfd"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--ninth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--ninth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/ninth-district/)",
+   "bytes": 321155,
+   "sha256": "2791d5baa2c19bed8e553f33167c194212fc0455317b048e6ee3d07abb501c82"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--second-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--second-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/second-district/)",
+   "bytes": 395424,
+   "sha256": "9c062e597ea7f12bc92d0febcdd1294d374063512aa7ca6d1b5ab332f29b2caf"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--sevent-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--sevent-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/sevent-district/)",
+   "bytes": 1532051,
+   "sha256": "99c6b4b7f4eeed94569fd3647ed8f6fe8029044c971e789424511cc6adb578b9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--sixth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--sixth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/sixth-district/)",
+   "bytes": 500319,
+   "sha256": "ee70d1456fb4ed18df509d722f34ac8ddee04a209fcadb922545354426a28167"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/supreme/)",
+   "bytes": 362420,
+   "sha256": "24e75ea10f49dbf121b947632a7ab0b1d99a7a89e68960757c4de3d08e0e051b"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--tenth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--tenth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/tenth-district/)",
+   "bytes": 256896,
+   "sha256": "308aa0690ee1126ae88f8b5cd02ccb98cc40a855776e93d7c3f9ab1f36f27e25"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--third-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--third-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/third-district/)",
+   "bytes": 393624,
+   "sha256": "5613203872c009edeb55af7e684ad988a6acaea08dfee2feb6c476039c477aa9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio--twelfth-district-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio--twelfth-district-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/twelfth-district/)",
+   "bytes": 1245510,
+   "sha256": "321c283c57549e0c44001e95e68483b0ad2e53a6d3b01f328bfe32cba603cfed"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--ohio-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--ohio-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/ohio/)",
+   "bytes": 553984,
+   "sha256": "ed95efd9835cdd1f19d680010d1508248eda73b162a4a04377cf55d94c5bd484"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--oklahoma--criminal-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--oklahoma--criminal-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/oklahoma/criminal/)",
+   "bytes": 101149,
+   "sha256": "f2710faa2ad2a8d6b663b00c9dff099c558b77e7fe8eeda1e3c82575bd3adbd5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--oklahoma--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--oklahoma--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/oklahoma/supreme/)",
+   "bytes": 183978,
+   "sha256": "c57c8b74c55bbb4fb7209f17a11f02c97c8356717a5a933fbb82eec3ff085c73"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--oklahoma-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--oklahoma-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/oklahoma/)",
+   "bytes": 179158,
+   "sha256": "e9d088aa5d4582edec1411326f6430b5ebe39e947de37235025590e0049b12f9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--oregon-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--oregon-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/oregon/)",
+   "bytes": 1017527,
+   "sha256": "c2c1e09548f3083291ee2ff79f59da2bffb8846c68b551a3878fde2075b552b8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--pennsylvania--appellate-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--pennsylvania--appellate-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/pennsylvania/appellate/)",
+   "bytes": 313764,
+   "sha256": "51d32d05f0a260be997f08b3e7b5631653cbec554c43b82945080ce723cbe5d4"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--pennsylvania--harrisburg-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--pennsylvania--harrisburg-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/pennsylvania/harrisburg/)",
+   "bytes": 315061,
+   "sha256": "ef22f0cbec68fdc7989717afa08335138adf684d31e9e2fe69d6726c31d63ad3"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--pennsylvania--main-office-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--pennsylvania--main-office-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/pennsylvania/main-office/)",
+   "bytes": 177693,
+   "sha256": "4d9ce7c79750ddb2384b796e3c48140aaca5698bdc63f614aaedab3ebeb6bbc2"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--pennsylvania--pittsburgh-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--pennsylvania--pittsburgh-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/pennsylvania/pittsburgh/)",
+   "bytes": 308928,
+   "sha256": "b707c2d58eb0369f2d1616a161e59be349397b26e4a51aea87b8ee8c57cc7ca9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--pennsylvania-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--pennsylvania-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/pennsylvania/)",
+   "bytes": 105069,
+   "sha256": "51aea468bf0984537cd29b06a9b9d97e7d6580d31c2bd75a271578ee4368f3a9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--rhode-island-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--rhode-island-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/rhode-island/)",
+   "bytes": 146494,
+   "sha256": "bb92cd001046504a5aabe2e09f88aecc3db8f820ffe23e0ff5153e331a6cc6e3"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--second-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--second-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/second-circuit-united-states/)",
+   "bytes": 971222,
+   "sha256": "fcfe0d10b38dd2d298544ffa78e0e4ab367d32337911fc841bca0c458be5dba9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--seventh-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--seventh-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/seventh-circuit-united-states/)",
+   "bytes": 140081,
+   "sha256": "7c9de38add496b191885097415ca68ac210e152763a74d0c5a7b7a85b0fa5fbb"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--sixth-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--sixth-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/sixth-circuit-united-states/)",
+   "bytes": 233125,
+   "sha256": "e0e42173eed331f989b16a564a9a766324cd72ac5f6bf79f2fe700ad21c13c8c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--south-carolina-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--south-carolina-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/south-carolina/)",
+   "bytes": 176663,
+   "sha256": "7e5e59b6c971727ca82e20bd44a58964c3094fd22651310f5121da3d98d4e799"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--south-dakota-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--south-dakota-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/south-dakota/)",
+   "bytes": 174673,
+   "sha256": "bdf04d2b906cb8dfc374fa98c115546da23983e5cab45648a7cf599536416e66"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--supreme-court-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--supreme-court-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/supreme-court-united-states/)",
+   "bytes": 143800,
+   "sha256": "2a127060dc0b2191a49f987c3da545cb82376039af83bdb30a381916d8b63e7b"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tennessee--chattanooga-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tennessee--chattanooga-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tennessee/chattanooga/)",
+   "bytes": 148002,
+   "sha256": "66db8920fbb67e1204877d05988b6f25f7d85e92ddfad6c1087b619ed67ce867"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tennessee--greenville-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tennessee--greenville-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tennessee/greenville/)",
+   "bytes": 144849,
+   "sha256": "00d2b79842e2d092737473e368f998cce66420280d49ffd6dd0bf7146b0069d4"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tennessee--jackson-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tennessee--jackson-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tennessee/jackson/)",
+   "bytes": 104856,
+   "sha256": "d99af6f1e5a45470d629c960ec66b628156defc08a8077ddc633067f4dcee82b"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tennessee--knoxville-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tennessee--knoxville-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tennessee/knoxville/)",
+   "bytes": 121539,
+   "sha256": "8d1e76d06deb0cacfaa1b599df7aa0fd6b2880953b39fa564abb5a9e4d4cf01a"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tennessee--nashville-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tennessee--nashville-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tennessee/nashville/)",
+   "bytes": 143189,
+   "sha256": "164cfc18cf740caf628b4deae74445da0d1b2dcb2776a9144b95d1bb2af5e0b2"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tennessee--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tennessee--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tennessee/supreme/)",
+   "bytes": 327637,
+   "sha256": "219708d33d710bd8f65d1926797938138e1f6e04f5b2f68af8d9c67914eeeccd"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tennessee-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tennessee-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tennessee/)",
+   "bytes": 216595,
+   "sha256": "cbe36b02a64b3bc9c077fe20e41e471609a884835ed2b653f32f262a6eb93a9e"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--tenth-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--tenth-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/tenth-circuit-united-states/)",
+   "bytes": 84689,
+   "sha256": "506274eaf3371ccf894e24ff7d3e6d853850df8b4baffd6ab1cb3b0722e47919"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--eighth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--eighth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/eighth/)",
+   "bytes": 343338,
+   "sha256": "e092c16577dbe3c926b0d0ed3613e6744aa5047048ca4a0e59decd0fa48eb0b8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--eleventh-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--eleventh-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/eleventh/)",
+   "bytes": 354913,
+   "sha256": "6ac2dca5dfb9a7be369c698b262c330fdd21d6ab6ce990387033970d942d8ceb"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--fifteenth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--fifteenth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/fifteenth/)",
+   "bytes": 365956,
+   "sha256": "e2a564f3520d90574ea941f3543adb8d154329309542d991f40e29dc12818634"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--fifth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--fifth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/fifth/)",
+   "bytes": 253419,
+   "sha256": "e9d05f53d6b422460c5ca14f3f232ae77ef19d9accb19a417c6f4ecf89a14ab8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--first-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--first-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/first/)",
+   "bytes": 383089,
+   "sha256": "dfc4bf135e1cff76b38e8899dc738cdf567b86405ed8c1961d2204102a00b44c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--fourteenth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--fourteenth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/fourteenth/)",
+   "bytes": 353241,
+   "sha256": "7c1264d2f2ea526298c0de653f4cf97605890dcc49cf16b37904806d5c1bb439"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--fourth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--fourth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/fourth/)",
+   "bytes": 446308,
+   "sha256": "79a98337d83c14327275795f44799204c7a5b58b39cff43afd3f39859b2c5338"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--ninth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--ninth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/ninth/)",
+   "bytes": 381352,
+   "sha256": "2a321b4bb4d445317ed6aed1f64506e6d0b1bac6cf940ad4897690d204f2e896"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--second-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--second-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/second/)",
+   "bytes": 429290,
+   "sha256": "7f88aacf42563a3f1bc0ae6ba5dfd1f8f204f510a7c7817f5044a73ccec100fe"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--seventh-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--seventh-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/seventh/)",
+   "bytes": 155020,
+   "sha256": "e59e17887f35c4ed6a643e2239ff8068fa06a17ac8a61e8f4bff00e4a694d1dc"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--sixth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--sixth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/sixth/)",
+   "bytes": 255988,
+   "sha256": "527a3c0b572381a348b831613af3486fb4b818fd4b129f4b5fd0b0214686e4c2"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/supreme/)",
+   "bytes": 322732,
+   "sha256": "36a5a22ac327e688d94229befc8d9591e89a6b88f21260671f0c509750d50f60"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--tenth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--tenth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/tenth/)",
+   "bytes": 367325,
+   "sha256": "8fd78bf6c599b58019e6453156ede65c28ac8bfe529763b56e170ab57d544efc"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--third-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--third-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/third/)",
+   "bytes": 411989,
+   "sha256": "ff3d4b5c1f7bd912cade97fd980b5ca569e183bbac0541b0a6920f7c75b4ba61"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--thirteenth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--thirteenth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/thirteenth/)",
+   "bytes": 331453,
+   "sha256": "87a9b2adb395900d22f7cb8f750ac2eb47eb251121ad59f5008599eb82be6a05"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas--twelfth-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas--twelfth-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/twelfth/)",
+   "bytes": 297667,
+   "sha256": "c328d03c7a548b4221c00e86069003b0e8310447c2d729f1323de259dbc4cef7"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--texas-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--texas-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/texas/)",
+   "bytes": 405060,
+   "sha256": "8e0bbf15c8059f864ecd1abb9a2d247736891b4d1f0b7aaddb66299aad2bd3d8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--third-circuit-united-states-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--third-circuit-united-states-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/third-circuit-united-states/)",
+   "bytes": 175485,
+   "sha256": "9fbe7e645174108528ac9b40fde81b535135bce7ad4a9dd2daf0560a3cabeca3"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--utah-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--utah-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/utah/)",
+   "bytes": 1097580,
+   "sha256": "176420a48058b55a85f37d151f0b1e4bcb6c6b1031b82cad2d1eb4bbdc3863ae"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--vermont-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--vermont-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/vermont/)",
+   "bytes": 169858,
+   "sha256": "a4a1cf461c7b14020d6314bc566230d244f223f3c99cd84424f87a21349f13e3"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--virginia-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--virginia-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/virginia/)",
+   "bytes": 168218,
+   "sha256": "e4e7ce0fd7c2555acf67b9c93497cbffbe730bb7038e2dd3b8299ee5d4b834fc"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--washington--division-one-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--washington--division-one-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/washington/division-one/)",
+   "bytes": 260063,
+   "sha256": "9609b2a3b2e8f3c3a1fd483ab5c87d4222500ac04991d78a0255134feaee3dd9"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--washington--division-three-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--washington--division-three-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/washington/division-three/)",
+   "bytes": 262898,
+   "sha256": "ac09518f88822d91ca2281dc9abeff1a8695755dad927a61a04aaee07ca9981c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--washington--division-two-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--washington--division-two-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/washington/division-two/)",
+   "bytes": 251786,
+   "sha256": "4eb9717a9ed7153c9925c92ce479e19b1987f95cfc3dcbb64029961c5ce454d8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--washington--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--washington--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/washington/supreme/)",
+   "bytes": 163639,
+   "sha256": "678ba3136e92e72e8f6b23d5637758d8fd6fa9269b4d0aaa803b15861188ea67"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--washington-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--washington-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/washington/)",
+   "bytes": 176256,
+   "sha256": "5ee7ce141c3a86e6f9bc020a1e5c4f8b6c4dcce2e8786dede5099acb3d9072a8"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--west-virginia-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--west-virginia-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/west-virginia/)",
+   "bytes": 172044,
+   "sha256": "99077e05693b0d1dfd6d884e9287ebf94dd2c4e52161efc91303f5353a8bfe7c"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--wisconsin--district-four-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--wisconsin--district-four-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/wisconsin/district-four/)",
+   "bytes": 1282354,
+   "sha256": "8259c0f4127d29c54541961366b4c3792469a7755407b34b55e2a6b013c6a691"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--wisconsin--district-one-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--wisconsin--district-one-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/wisconsin/district-one/)",
+   "bytes": 364659,
+   "sha256": "5cdfc3a96df80bcd4f947ea55684ad2be991dd2de08d2633f84c95495accc9a5"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--wisconsin--district-three-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--wisconsin--district-three-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/wisconsin/district-three/)",
+   "bytes": 273363,
+   "sha256": "dd6eee723a4dfb732baa59e24c1a15afe9cbf8d001a1bd856182ec974cdce408"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--wisconsin--district-two-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--wisconsin--district-two-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/wisconsin/district-two/)",
+   "bytes": 242994,
+   "sha256": "550edc183308c82f2831afe435583f76564539e2c9488aff77a7b5347720289b"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--wisconsin--supreme-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--wisconsin--supreme-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/wisconsin/supreme/)",
+   "bytes": 280197,
+   "sha256": "e339b728820712ec68f49d3c77140dc0234e2f6f92c0d15307dfec4c08e45327"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--wisconsin-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--wisconsin-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/wisconsin/)",
+   "bytes": 179621,
+   "sha256": "e4421a5a1b0c637959f3834086d67dff550fc7c047a166dc0e3a694cb1505a69"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal--wyoming-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal--wyoming-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/wyoming/)",
+   "bytes": 138996,
+   "sha256": "bc6deffbbf6dccd947c9f922cb13270b3d421945a8ceaf137ef05af3f7e7b7fb"
+  },
+  {
+   "path": "editions/2026-12-19/court-guides/courts-of-appeal-2026-12-19.pdf",
+   "title": "Court guide dated edition courts-of-appeal-2026-12-19.pdf (captured from https://www.brownstonelaw.com/courts-of-appeal/)",
+   "bytes": 243220,
+   "sha256": "ff8d8e6698d7a1d0c31220c56df2a8d84d7a0601c68782ae223f8a333b73ef2c"
+  }
+ ],
+ "merkle_root": "ba2c6a3808b8b99adf07e9ece87a9fd77bf9da0c18a7deac10e4cdbf2851c48e"
+}
