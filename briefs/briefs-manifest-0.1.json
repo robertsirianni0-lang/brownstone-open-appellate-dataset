@@ -1,0 +1,28 @@
+{
+  "work": "Brownstone Law sample appellate briefs",
+  "version": "0.1",
+  "date": "2026-12-20",
+  "hash": "sha256",
+  "anchored": false,
+  "note": "Published 2026-12-20. Not yet recorded on the XRP Ledger.",
+  "files": [
+    {
+      "path": "briefs/README.md",
+      "bytes": 1289,
+      "sha256": "c6d472fe9d7220691ca9348a7693a84da99ff8b3b145fd6f1d58e5960ea0cd3d"
+    },
+    {
+      "path": "briefs/briefs.jsonl",
+      "bytes": 380442,
+      "sha256": "1c739fd614d66ee88b152a1639995f9e3772209bf1bbe7e275f605a28cfb722f",
+      "rows": 13,
+      "row_merkle_root": "9f5ee937290da2aa1daabc05119fd0a9d07f0f48fd0236e0378333facaab6e63"
+    },
+    {
+      "path": "briefs/briefs.csv",
+      "bytes": 18937,
+      "sha256": "6c55af5e690110469fdbcd9b255f2612bd4342848d5acce3b06f7704511e9666"
+    }
+  ],
+  "merkle_root": "22c19a92a9cb5ebd53e2a6028748f4c3e247ad8512a7f2799c83f9c8b3b9a1d2"
+}
