@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "E8E9EC2C7BECA37D82CBB8375BCBAB911ECC4A079BD9D0F1C4B482A8BCD05C03",
+ "ledger_index": 109106069,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "Brownstone Law sample appellate briefs collection 0.1 https://www.brownstonelaw.com/appellate-briefs/ sha256 merkle root 22c19a92a9cb5ebd53e2a6028748f4c3e247ad8512a7f2799c83f9c8b3b9a1d2",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2026-12-20"
+}

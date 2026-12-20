@@ -3,8 +3,8 @@
   "version": "0.1",
   "date": "2026-12-20",
   "hash": "sha256",
-  "anchored": false,
-  "note": "Published 2026-12-20. Not yet recorded on the XRP Ledger.",
+  "anchored": true,
+  "note": "Published 2026-12-20. Recorded on the XRP Ledger mainnet: tx E8E9EC2C7BECA37D82CBB8375BCBAB911ECC4A079BD9D0F1C4B482A8BCD05C03 (ledger 109106069); see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "briefs/README.md",
