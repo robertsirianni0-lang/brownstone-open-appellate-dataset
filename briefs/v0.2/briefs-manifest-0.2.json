@@ -1,0 +1,28 @@
+{
+  "work": "Brownstone Law sample appellate briefs",
+  "version": "0.2",
+  "date": "2026-12-20",
+  "hash": "sha256",
+  "anchored": false,
+  "note": "Published 2026-12-20. Adds BSL-B014 (People v. James, Ill. App. Ct. 3d Dist. No. 3-13-0640) to collection 0.1. Not yet recorded on the XRP Ledger. Not a certification of redaction, legal accuracy or publication rights.",
+  "files": [
+    {
+      "path": "briefs/v0.2/README.md",
+      "bytes": 840,
+      "sha256": "854cb8b5262e420fa4f5dc9dab2d2a7dee9bac999c96abd6526a45016ad65da1"
+    },
+    {
+      "path": "briefs/v0.2/briefs.jsonl",
+      "bytes": 444773,
+      "sha256": "3de08bea07b8ca1f268d0559b31dda6318e5ed21a2887031e563b1d99f49ed2c",
+      "rows": 14,
+      "row_merkle_root": "7a62ef5595e43527fe4ff806330db3543faa58e22c1d2990142cd42a7ecdfb6e"
+    },
+    {
+      "path": "briefs/v0.2/briefs.csv",
+      "bytes": 20749,
+      "sha256": "a93d4ee0aafc75286a1e8fd1736577a28cb4db0d9dace2569729c09060abc1ba"
+    }
+  ],
+  "merkle_root": "832d396cf1fbea09d8ae5f8992266d1ec80a186755bc79cacbccce16fc49ee8b"
+}
