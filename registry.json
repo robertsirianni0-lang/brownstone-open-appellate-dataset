@@ -1319,6 +1319,27 @@
      "sha256": "6c55af5e690110469fdbcd9b255f2612bd4342848d5acce3b06f7704511e9666"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law sample appellate briefs collection 0.2",
+   "date": "2026-12-20",
+   "tx": "E7373A9FCFA885DDB3E7F8FB553FAF4D123075A21081BF31ACDF66679D7CFD61",
+   "merkle_root": "832d396cf1fbea09d8ae5f8992266d1ec80a186755bc79cacbccce16fc49ee8b",
+   "review": "Owner-approved release. 14 redacted appellate briefs from closed matters (TX, FL, GA, MI, IL, federal); adds BSL-B014 People v. James (Ill. App. Ct. 3d Dist. No. 3-13-0640), as in GitHub commit 0d71c1a folder briefs/v0.2/. Not a certification.",
+   "entries": [
+    {
+     "title": "Briefs collection 0.2 file briefs/v0.2/README.md",
+     "sha256": "854cb8b5262e420fa4f5dc9dab2d2a7dee9bac999c96abd6526a45016ad65da1"
+    },
+    {
+     "title": "Briefs collection 0.2 file briefs/v0.2/briefs.jsonl",
+     "sha256": "3de08bea07b8ca1f268d0559b31dda6318e5ed21a2887031e563b1d99f49ed2c"
+    },
+    {
+     "title": "Briefs collection 0.2 file briefs/v0.2/briefs.csv",
+     "sha256": "a93d4ee0aafc75286a1e8fd1736577a28cb4db0d9dace2569729c09060abc1ba"
+    }
+   ]
   }
  ]
 }

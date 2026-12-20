@@ -3,8 +3,8 @@
   "version": "0.2",
   "date": "2026-12-20",
   "hash": "sha256",
-  "anchored": false,
-  "note": "Published 2026-12-20. Adds BSL-B014 (People v. James, Ill. App. Ct. 3d Dist. No. 3-13-0640) to collection 0.1. Not yet recorded on the XRP Ledger. Not a certification of redaction, legal accuracy or publication rights.",
+  "anchored": true,
+  "note": "Published 2026-12-20. Adds BSL-B014 (People v. James, Ill. App. Ct. 3d Dist. No. 3-13-0640) to collection 0.1. Recorded on the XRP Ledger mainnet: tx E7373A9FCFA885DDB3E7F8FB553FAF4D123075A21081BF31ACDF66679D7CFD61 (ledger 109125194); see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "briefs/v0.2/README.md",
