@@ -3,8 +3,8 @@
   "version": "0.4",
   "date": "2026-12-21",
   "hash": "sha256",
-  "anchored": false,
-  "note": "Published 2026-12-21. Adds BSL-B020 to BSL-B023 (four criminal appeal briefs: Fifth Circuit and Supreme Court of Georgia) to collection 0.3. Recording on the XRP Ledger pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
+  "anchored": true,
+  "note": "Published 2026-12-21. Adds BSL-B020 to BSL-B023 (four criminal appeal briefs: Fifth Circuit and Supreme Court of Georgia) to collection 0.3. Recorded on the XRP Ledger mainnet: tx 4ADF485444B39D2FA88F67DB70D6F5DAF7DA137BA8402B16C1E0FBD6CB48A4A6 (ledger 109149078); see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "briefs/v0.4/README.md",

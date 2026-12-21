@@ -1361,6 +1361,27 @@
      "sha256": "2e969e0a2b3f2108ce30f4847fecdb9b6dba921a1b25de4c15dd3efec27c2c98"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law sample appellate briefs collection 0.4",
+   "date": "2026-12-21",
+   "tx": "4ADF485444B39D2FA88F67DB70D6F5DAF7DA137BA8402B16C1E0FBD6CB48A4A6",
+   "merkle_root": "89d2d516850dc17210337fcd066d0dd5777e5a426cfdf3f030fe86bc72a0eb8e",
+   "review": "Owner-approved release. 23 redacted appellate briefs from closed matters (TX, FL, GA, MI, IL, federal); adds BSL-B020 to BSL-B023 (Shed, Tello, Williams, Simmons), as in GitHub commit 5e9e234 folder briefs/v0.4/. Not a certification.",
+   "entries": [
+    {
+     "title": "Briefs collection 0.4 file briefs/v0.4/README.md",
+     "sha256": "2ac9c38f81e18026e88e4eefa1fdf6519b3b278034dcd8ba1c8d8034b03ffe9d"
+    },
+    {
+     "title": "Briefs collection 0.4 file briefs/v0.4/briefs.jsonl",
+     "sha256": "4079d797f31ca85194b033d85ae2738734db7f2e1c1b73513321221fcffde8fa"
+    },
+    {
+     "title": "Briefs collection 0.4 file briefs/v0.4/briefs.csv",
+     "sha256": "378a685ba3e25866ca14ad1a6dc8c98031d9e1fceaae8d2b6853f533727076dd"
+    }
+   ]
   }
  ]
 }
