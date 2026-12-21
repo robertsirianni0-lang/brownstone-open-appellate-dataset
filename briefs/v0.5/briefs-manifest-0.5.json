@@ -1,0 +1,28 @@
+{
+  "work": "Brownstone Law sample appellate briefs",
+  "version": "0.5",
+  "date": "2026-12-21",
+  "hash": "sha256",
+  "anchored": false,
+  "note": "Published 2026-12-21. Adds BSL-B024 to BSL-B027 (Eighth Circuit, Third Circuit, Tennessee Court of Criminal Appeals and Florida First DCA briefs) to collection 0.4 and updates the result of BSL-B010 (Hockemeyer: application denied July 10, 2025). Recording on the XRP Ledger pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
+  "files": [
+    {
+      "path": "briefs/v0.5/README.md",
+      "bytes": 1303,
+      "sha256": "9c5a193bc5525f759097b018e28191be6870d274a38f3d362c1c36ebab127669"
+    },
+    {
+      "path": "briefs/v0.5/briefs.jsonl",
+      "bytes": 808808,
+      "sha256": "6b805c5d9f1abf96e3eb49f2e51d0195b780d4cf1d958308d02b3bc637d15be5",
+      "rows": 27,
+      "row_merkle_root": "a3470f9a3a4089ad114a5fa4f0f2916ce2e5174df74f47b9d1299da9b4f639be"
+    },
+    {
+      "path": "briefs/v0.5/briefs.csv",
+      "bytes": 41828,
+      "sha256": "72a62a061c565e40487fb2e35c6f0c2cf8789c1b9ee71b2e196f4ebaccc107de"
+    }
+  ],
+  "merkle_root": "b5e53836be1e52fed4bf61f9ac91c332dfc60dda327783888b11f752ba24a51a"
+}
