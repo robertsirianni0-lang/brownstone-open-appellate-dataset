@@ -3,8 +3,8 @@
   "version": "0.3",
   "date": "2026-12-21",
   "hash": "sha256",
-  "anchored": false,
-  "note": "Published 2026-12-21. Adds BSL-B015 to BSL-B019 (five civil briefs: Seventh, Sixth and Eleventh Circuits and Florida Second DCA) to collection 0.2. Recording on the XRP Ledger pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
+  "anchored": true,
+  "note": "Published 2026-12-21. Adds BSL-B015 to BSL-B019 (five civil briefs: Seventh, Sixth and Eleventh Circuits and Florida Second DCA) to collection 0.2. Recorded on the XRP Ledger mainnet: tx E46F45FA9958277D0DB348759924B4EFE36FB41356FF12A71437881AE0FFEB24 (ledger 109146039); see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "briefs/v0.3/README.md",
