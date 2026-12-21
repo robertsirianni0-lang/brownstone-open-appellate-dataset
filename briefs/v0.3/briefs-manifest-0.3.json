@@ -1,0 +1,28 @@
+{
+  "work": "Brownstone Law sample appellate briefs",
+  "version": "0.3",
+  "date": "2026-12-21",
+  "hash": "sha256",
+  "anchored": false,
+  "note": "Published 2026-12-21. Adds BSL-B015 to BSL-B019 (five civil briefs: Seventh, Sixth and Eleventh Circuits and Florida Second DCA) to collection 0.2. Recording on the XRP Ledger pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
+  "files": [
+    {
+      "path": "briefs/v0.3/README.md",
+      "bytes": 1310,
+      "sha256": "4f4c7741bd50e234c600898e8f378374ca82d54f56b1a1ac04ceee61dcf89e2a"
+    },
+    {
+      "path": "briefs/v0.3/briefs.jsonl",
+      "bytes": 633619,
+      "sha256": "2ddb204a42acd27dbf092b0d48df64af859e8eedf13100d34ae169a44ee5a18a",
+      "rows": 19,
+      "row_merkle_root": "f333af4bf12bfde7e8dafae39333e24431b916086e14bb1943db6942f9df81ca"
+    },
+    {
+      "path": "briefs/v0.3/briefs.csv",
+      "bytes": 29025,
+      "sha256": "2e969e0a2b3f2108ce30f4847fecdb9b6dba921a1b25de4c15dd3efec27c2c98"
+    }
+  ],
+  "merkle_root": "40252f66cd029d820344d6642e08845314f0630f6de8ba1c687252d40cc784fa"
+}
