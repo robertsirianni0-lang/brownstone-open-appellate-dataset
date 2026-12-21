@@ -1,0 +1,28 @@
+{
+  "work": "Brownstone Law sample appellate briefs",
+  "version": "0.4",
+  "date": "2026-12-21",
+  "hash": "sha256",
+  "anchored": false,
+  "note": "Published 2026-12-21. Adds BSL-B020 to BSL-B023 (four criminal appeal briefs: Fifth Circuit and Supreme Court of Georgia) to collection 0.3. Recording on the XRP Ledger pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
+  "files": [
+    {
+      "path": "briefs/v0.4/README.md",
+      "bytes": 1093,
+      "sha256": "2ac9c38f81e18026e88e4eefa1fdf6519b3b278034dcd8ba1c8d8034b03ffe9d"
+    },
+    {
+      "path": "briefs/v0.4/briefs.jsonl",
+      "bytes": 703087,
+      "sha256": "4079d797f31ca85194b033d85ae2738734db7f2e1c1b73513321221fcffde8fa",
+      "rows": 23,
+      "row_merkle_root": "7d276343d48044cf8fadcd42a99c7e5ee9d3aba1056628bb7cac45c1385c82df"
+    },
+    {
+      "path": "briefs/v0.4/briefs.csv",
+      "bytes": 35160,
+      "sha256": "378a685ba3e25866ca14ad1a6dc8c98031d9e1fceaae8d2b6853f533727076dd"
+    }
+  ],
+  "merkle_root": "89d2d516850dc17210337fcd066d0dd5777e5a426cfdf3f030fe86bc72a0eb8e"
+}
