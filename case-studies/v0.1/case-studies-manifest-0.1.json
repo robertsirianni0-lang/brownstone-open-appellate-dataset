@@ -1,0 +1,28 @@
+{
+  "work": "Brownstone Law civil appeal case studies",
+  "version": "0.1",
+  "date": "2026-12-23",
+  "hash": "sha256",
+  "anchored": false,
+  "note": "Owner-approved release. Not a certification of legal accuracy.",
+  "files": [
+    {
+      "path": "case-studies/v0.1/README.md",
+      "bytes": 1168,
+      "sha256": "dd1f273ec99126733462c9ce16f8105debe7916ee4f966b3ae361bed8aca5778"
+    },
+    {
+      "path": "case-studies/v0.1/case-studies.jsonl",
+      "bytes": 33066,
+      "sha256": "670ce83045517195477fbd082a0a2ffac56027d024e26e7edacfe9bd3d9ab07a",
+      "rows": 8,
+      "row_merkle_root": "d321d2a466bcc0abcfb48c83ec897fc241b7865c266a0338ee4fa62c856b5e10"
+    },
+    {
+      "path": "case-studies/v0.1/case-studies.csv",
+      "bytes": 6062,
+      "sha256": "55be5cf9d25082bbd256a4982cf3437ef65bc634b1001874e72ce5bdb0a56606"
+    }
+  ],
+  "merkle_root": "e45811edd3a9a8d500ca4fb278017c2855626f14e675ed43ac912ab2aac41671"
+}
