@@ -1466,6 +1466,27 @@
      "sha256": "d36d104ff41c9b753a34ce041a1a09f9f07fd6cf240793ed9d41929c7bd19050"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law appeal case studies collection 0.3",
+   "date": "2026-12-23",
+   "tx": "C99D6093BBE2D83198D3F39F16D0C98EE74485B608E37609EAFC3671601FCFF9",
+   "merkle_root": "e6fd039cb0f9a860444b085981878e77cb7ffd86829c16198cc2d8f0ba07be06",
+   "review": "Owner-approved release. Five case studies from closed Jacksonville, Tallahassee and Miami area appeals (FL, federal), as in folder case-studies/v0.3/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.3 file case-studies/v0.3/README.md",
+     "sha256": "9c61100e5dc8b00ccc6643703352022fd6e2cd3debefd2aad244dc15cad70557"
+    },
+    {
+     "title": "Case studies collection 0.3 file case-studies/v0.3/case-studies.jsonl",
+     "sha256": "f04dabcd37e3646fb03dccb8b804e0c167fe0ce04fde5acb104777756f0abc55"
+    },
+    {
+     "title": "Case studies collection 0.3 file case-studies/v0.3/case-studies.csv",
+     "sha256": "a7d797efccf12ebdcec8bf67a5a0fd5bb5579e30a5a46f5f6998ff172f8a0a85"
+    }
+   ]
   }
  ]
 }
