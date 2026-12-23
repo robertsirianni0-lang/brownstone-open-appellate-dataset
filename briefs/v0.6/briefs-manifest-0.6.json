@@ -1,0 +1,28 @@
+{
+  "work": "Brownstone Law sample appellate briefs",
+  "version": "0.6",
+  "date": "2026-12-23",
+  "hash": "sha256",
+  "anchored": false,
+  "note": "Published 2026-12-23. Adds BSL-B028 to BSL-B031 (U.S. Supreme Court petition from Illinois, two Sixth Circuit briefs from Michigan and a Michigan Court of Appeals MCR 6.500 brief) to collection 0.5. Not yet recorded on the XRP Ledger. Not a certification of redaction, legal accuracy or publication rights.",
+  "files": [
+    {
+      "path": "briefs/v0.6/README.md",
+      "bytes": 1161,
+      "sha256": "9a8bde593c89c1cb4aad67b7557fc3ff1d2116e0a4378aa57413871af6ad6b46"
+    },
+    {
+      "path": "briefs/v0.6/briefs.jsonl",
+      "bytes": 939853,
+      "sha256": "1f0150f0c445dbc5149385c35e704abc99780bcfcfdf407d3bee671378bcdcf2",
+      "rows": 31,
+      "row_merkle_root": "068e9051deeb5991898f200bf27524c81861d6a953aa9e09f835f06b7779cf97"
+    },
+    {
+      "path": "briefs/v0.6/briefs.csv",
+      "bytes": 49428,
+      "sha256": "bc72fc2050ac5c6063f756caa9fb575b0a52d210e5313aa3228fa95a283b25d5"
+    }
+  ],
+  "merkle_root": "5c5d48c23a8283ba47de3bfe17a83954adf2e43360c9829984d5c70becb08b03"
+}
