@@ -1403,6 +1403,27 @@
      "sha256": "72a62a061c565e40487fb2e35c6f0c2cf8789c1b9ee71b2e196f4ebaccc107de"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law civil appeal case studies collection 0.1",
+   "date": "2026-12-23",
+   "tx": "53EB2C389AC429A04E038C61EB8C668D61B461E14BB96FF2B9201E286AB1DAC8",
+   "merkle_root": "e45811edd3a9a8d500ca4fb278017c2855626f14e675ed43ac912ab2aac41671",
+   "review": "Owner-approved release. Eight case studies from closed family, probate, injury and employment appeals (GA, FL, TX, federal), as in folder case-studies/v0.1/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.1 file case-studies/v0.1/README.md",
+     "sha256": "dd1f273ec99126733462c9ce16f8105debe7916ee4f966b3ae361bed8aca5778"
+    },
+    {
+     "title": "Case studies collection 0.1 file case-studies/v0.1/case-studies.jsonl",
+     "sha256": "670ce83045517195477fbd082a0a2ffac56027d024e26e7edacfe9bd3d9ab07a"
+    },
+    {
+     "title": "Case studies collection 0.1 file case-studies/v0.1/case-studies.csv",
+     "sha256": "55be5cf9d25082bbd256a4982cf3437ef65bc634b1001874e72ce5bdb0a56606"
+    }
+   ]
   }
  ]
 }
