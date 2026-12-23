@@ -3,8 +3,8 @@
   "version": "0.6",
   "date": "2026-12-23",
   "hash": "sha256",
-  "anchored": false,
-  "note": "Published 2026-12-23. Adds BSL-B028 to BSL-B031 (U.S. Supreme Court petition from Illinois, two Sixth Circuit briefs from Michigan and a Michigan Court of Appeals MCR 6.500 brief) to collection 0.5. Not yet recorded on the XRP Ledger. Not a certification of redaction, legal accuracy or publication rights.",
+  "anchored": true,
+  "note": "Published 2026-12-23. Adds BSL-B028 to BSL-B031 (U.S. Supreme Court petition from Illinois, two Sixth Circuit briefs from Michigan and a Michigan Court of Appeals MCR 6.500 brief) to collection 0.5. Recorded on the XRP Ledger mainnet: tx 8B5E6A2FCDC0ECABBD8F0E00C75F5B3F0D8692DE4653C85C4888A0E1F3F1100E (ledger 109173246); see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "briefs/v0.6/README.md",

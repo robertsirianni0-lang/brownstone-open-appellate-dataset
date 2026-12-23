@@ -1424,6 +1424,27 @@
      "sha256": "55be5cf9d25082bbd256a4982cf3437ef65bc634b1001874e72ce5bdb0a56606"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law sample appellate briefs collection 0.6",
+   "date": "2026-12-23",
+   "tx": "8B5E6A2FCDC0ECABBD8F0E00C75F5B3F0D8692DE4653C85C4888A0E1F3F1100E",
+   "merkle_root": "5c5d48c23a8283ba47de3bfe17a83954adf2e43360c9829984d5c70becb08b03",
+   "review": "Owner-approved release. 31 redacted appellate briefs from closed matters; adds BSL-B028 to BSL-B031 (Holt, Caldwell, Wilson, Patel) from Michigan and Illinois matters, as in GitHub commit b7699b3 folder briefs/v0.6/. Not a certification.",
+   "entries": [
+    {
+     "title": "Briefs collection 0.6 file briefs/v0.6/README.md",
+     "sha256": "9a8bde593c89c1cb4aad67b7557fc3ff1d2116e0a4378aa57413871af6ad6b46"
+    },
+    {
+     "title": "Briefs collection 0.6 file briefs/v0.6/briefs.jsonl",
+     "sha256": "1f0150f0c445dbc5149385c35e704abc99780bcfcfdf407d3bee671378bcdcf2"
+    },
+    {
+     "title": "Briefs collection 0.6 file briefs/v0.6/briefs.csv",
+     "sha256": "bc72fc2050ac5c6063f756caa9fb575b0a52d210e5313aa3228fa95a283b25d5"
+    }
+   ]
   }
  ]
 }
