@@ -3,8 +3,8 @@
   "version": "0.5",
   "date": "2026-12-21",
   "hash": "sha256",
-  "anchored": false,
-  "note": "Published 2026-12-21. Adds BSL-B024 to BSL-B027 (Eighth Circuit, Third Circuit, Tennessee Court of Criminal Appeals and Florida First DCA briefs) to collection 0.4 and updates the result of BSL-B010 (Hockemeyer: application denied July 10, 2025). Recording on the XRP Ledger pending; see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
+  "anchored": true,
+  "note": "Published 2026-12-21. Adds BSL-B024 to BSL-B027 (Eighth Circuit, Third Circuit, Tennessee Court of Criminal Appeals and Florida First DCA briefs) to collection 0.4 and updates the result of BSL-B010 (Hockemeyer: application denied July 10, 2025). Recorded on the XRP Ledger mainnet: tx D9F469AD4C7C9B22A0E68E5571A7ECDECAC0A04CF52E4A7325AECB271637C789 (ledger 109172884); see registry.json. Not a certification of redaction, legal accuracy or publication rights.",
   "files": [
     {
       "path": "briefs/v0.5/README.md",
