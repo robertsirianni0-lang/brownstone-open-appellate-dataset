@@ -1487,6 +1487,19 @@
      "sha256": "a7d797efccf12ebdcec8bf67a5a0fd5bb5579e30a5a46f5f6998ff172f8a0a85"
     }
    ]
+  },
+  {
+   "name": "The Brownstone Appellate Compendium, preview 0.5 Appendix A",
+   "date": "2026-12-27",
+   "tx": "F69ECEA9E7B0C32E6B07D5E8779A83B165F30C7C187A6C98B5F89C5EC410B785",
+   "merkle_root": "0c234d529fbeaffbc34c2bedbf36960b6ec1d9e258feb84296f1c24037dd74dd",
+   "review": "Owner-approved release. Appendix A, eight redacted motions and post-conviction filings, as in folder compendium/. Not a certification.",
+   "entries": [
+    {
+     "title": "Compendium Appendix A file compendium/appendix-a-motions-and-post-conviction-filings.md",
+     "sha256": "0c234d529fbeaffbc34c2bedbf36960b6ec1d9e258feb84296f1c24037dd74dd"
+    }
+   ]
   }
  ]
 }
