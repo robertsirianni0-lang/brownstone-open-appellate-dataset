@@ -1,0 +1,14 @@
+{
+  "work": "The Brownstone Appellate Compendium",
+  "version": "preview-0.5",
+  "note": "Appendix A, eight redacted motions and post-conviction filings, added December 27, 2026. The chapters are covered by the preview 0.1 and 0.4 records.",
+  "hash": "sha256",
+  "files": [
+    {
+      "path": "compendium/appendix-a-motions-and-post-conviction-filings.md",
+      "bytes": 78844,
+      "sha256": "0c234d529fbeaffbc34c2bedbf36960b6ec1d9e258feb84296f1c24037dd74dd"
+    }
+  ],
+  "merkle_root": "0c234d529fbeaffbc34c2bedbf36960b6ec1d9e258feb84296f1c24037dd74dd"
+}
