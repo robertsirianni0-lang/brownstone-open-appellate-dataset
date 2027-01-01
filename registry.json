@@ -1584,6 +1584,44 @@
      "sha256": "42229fa380e974247b3a336c0f41223c3b4d08812f9ab605c9c33cb435239b2b"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law appeal case studies collection 0.7",
+   "date": "2027-01-01",
+   "tx": "BCF7C3A0949F9A2233450092E6677265C546ECE2977A9C560375910D1721E148",
+   "merkle_root": "011f9e7b015e17b6bf377b8a46414fe1f65b2c0ca9f7297658e23aebcf3f46b4",
+   "review": "Owner-approved release. Six case studies from Georgia and Illinois appeals, as in folder case-studies/v0.7/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.7 file case-studies/v0.7/README.md",
+     "sha256": "71007ae4e5ab2f4b24ff45854c19951ed1aaa6135c2f98c27148c9d4896aff1c"
+    },
+    {
+     "title": "Case studies collection 0.7 file case-studies/v0.7/case-studies.jsonl",
+     "sha256": "1a21216946ec4f3b46666d41993a31ee99b4ec610ce97649de44651c9e44067b"
+    },
+    {
+     "title": "Case studies collection 0.7 file case-studies/v0.7/case-studies.csv",
+     "sha256": "648c51243843e6a10cc43c431c9df8ca90e2cadf2b8cc1cf45b4c859d2e2cc6d"
+    }
+   ]
+  },
+  {
+   "name": "Brownstone Law fixed editions, January 1, 2027 (Georgia and Illinois experience report PDFs)",
+   "date": "2027-01-01",
+   "tx": "9F4EC9CEDA26A0A0D7703E8F10CD8EB1CF9B9A0DD54FE053ECAA7CE103984560",
+   "merkle_root": "904edad82b9c558f7649f50266284bbfa3bd4319951909bbeb1a6189eedacbc3",
+   "review": "Report PDFs exactly as served on brownstonelaw.com on January 1, 2027, as in folder editions/2027-01-01-ga-il/. They replace the December 2026 versions. Not a certification of legal accuracy.",
+   "entries": [
+    {
+     "title": "Report PDF Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf)",
+     "sha256": "1147522edb3415884811d8c8cbb725777785a649e2188d1ecb28e6f93989b9df"
+    },
+    {
+     "title": "Report PDF Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf)",
+     "sha256": "7ceb7f58591e4467be9d37dffb97865649b4f1253ff4607df8b1b8751d2311d4"
+    }
+   ]
   }
  ]
 }
