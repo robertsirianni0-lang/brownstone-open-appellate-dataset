@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "9D28456709C58302E2F1F08717F69E080FA176C06C1CA8B1E7648D7CB1000926",
+ "ledger_index": 109387345,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "Brownstone Law fixed editions 2027-01-01 (federal, Florida and Michigan experience report PDFs) https://www.brownstonelaw.com/verify/ sha256 merkle root d154105585aa8c6aee6efa7d1bdb333628126f223757d376ea743051db21711b",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2027-01-01"
+}
