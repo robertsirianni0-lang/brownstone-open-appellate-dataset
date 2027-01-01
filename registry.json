@@ -1622,6 +1622,27 @@
      "sha256": "7ceb7f58591e4467be9d37dffb97865649b4f1253ff4607df8b1b8751d2311d4"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law appeal case studies collection 0.8",
+   "date": "2027-01-01",
+   "tx": "7E89DD0D8165D375368F8289FAA9F97D9556D01EA1A8187F58A76CC79A656552",
+   "merkle_root": "91d9445cede89309a70a5124e20ec6189f87bc04ce6e959f0ed0bd039a35fae7",
+   "review": "Owner-approved release. Eight case studies from Washington, D.C. courts and the Federal Circuit, as in folder case-studies/v0.8/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.8 file case-studies/v0.8/README.md",
+     "sha256": "380abdd5652e7bb29910eccc3545820f7eed74601dfe4c2616db433877f395c0"
+    },
+    {
+     "title": "Case studies collection 0.8 file case-studies/v0.8/case-studies.jsonl",
+     "sha256": "53a03b76c22691df4186f95d7948540b37e1c2afa16f4cccf813023a7a095ae1"
+    },
+    {
+     "title": "Case studies collection 0.8 file case-studies/v0.8/case-studies.csv",
+     "sha256": "558261974a5a2a1248c965e047893042729034badecc2e89b81d9a6142133672"
+    }
+   ]
   }
  ]
 }
