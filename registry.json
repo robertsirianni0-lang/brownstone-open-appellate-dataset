@@ -1542,6 +1542,27 @@
      "sha256": "675c285d5bd905c51bb6217e420ab2fde5f06bd00466d75ca38408cbdce0c056"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law appeal case studies collection 0.6",
+   "date": "2027-01-01",
+   "tx": "B4F826AD87E391F6F5A2861D3971B7FF583294702B5035ED50E824F0FA032169",
+   "merkle_root": "eafabf15c88d81239d29c597eb7b2b2eb526aac881be5dfa5f718d49a180a34d",
+   "review": "Owner-approved release. Nineteen case studies from closed appeals (Florida appellate courts and federal courts of appeals), as in folder case-studies/v0.6/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.6 file case-studies/v0.6/README.md",
+     "sha256": "eae7c6c00fade7fcc042648248a29f0c503f70146a51b18b590a52eaa2710ec0"
+    },
+    {
+     "title": "Case studies collection 0.6 file case-studies/v0.6/case-studies.jsonl",
+     "sha256": "c58bc4abfda09feb63ce9af10aeb786803520e06728d5467c6294e29d2030e6c"
+    },
+    {
+     "title": "Case studies collection 0.6 file case-studies/v0.6/case-studies.csv",
+     "sha256": "376dc8753a1a0f22d342adbbbb3e838b689fd80f01b6a5ea42ef844920226667"
+    }
+   ]
   }
  ]
 }
