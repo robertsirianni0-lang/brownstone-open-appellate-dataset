@@ -1521,6 +1521,27 @@
      "sha256": "94cb32526aefaa09694853b8bec8914384ba39ef0f38b82c94fa385a741657ba"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law appeal case studies collection 0.5",
+   "date": "2027-01-01",
+   "tx": "8947C0E3E968F965B7FADBBC4B71521732AE09F6CFC692CBAD1F1BDC96EB6F6E",
+   "merkle_root": "f31db32b0ad8694675a124477fadec6760833eb0ce95dcfe4bb73d6f786fee8c",
+   "review": "Owner-approved release. Two case studies from closed appeals (Fourth Circuit and Florida Fourth District), as in folder case-studies/v0.5/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.5 file case-studies/v0.5/README.md",
+     "sha256": "1ddaa1025a289b73c8e09fe1db19f004bd3a689efd47e892dc8f95cdc622196c"
+    },
+    {
+     "title": "Case studies collection 0.5 file case-studies/v0.5/case-studies.jsonl",
+     "sha256": "edde7a775c67e483dadee2563c8189059f5c71ccfa20b35467e4dbf5d845039f"
+    },
+    {
+     "title": "Case studies collection 0.5 file case-studies/v0.5/case-studies.csv",
+     "sha256": "675c285d5bd905c51bb6217e420ab2fde5f06bd00466d75ca38408cbdce0c056"
+    }
+   ]
   }
  ]
 }
