@@ -1,0 +1,28 @@
+{
+ "name": "Brownstone Law fixed editions, January 1, 2027",
+ "date": "2027-01-01",
+ "hash": "sha256",
+ "merkle": "pairwise sha256 of raw 32-byte hashes, last node duplicated on odd levels, leaves in listed order",
+ "note": "Federal, Florida and Michigan experience report PDFs exactly as served on brownstonelaw.com on January 1, 2027. They replace the December 2026 versions in ../2026-12-19/reports/, which stay there unchanged. A match proves a file is unchanged since this date. It does not certify legal accuracy.",
+ "files": [
+  {
+   "path": "editions/2027-01-01/reports/Brownstone-Law-Federal-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Federal-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Federal-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 651654,
+   "sha256": "a51838361cd25ce06e222ec6a510a406ebcb1528be00943e2ff5c871992780b0"
+  },
+  {
+   "path": "editions/2027-01-01/reports/Brownstone-Law-Florida-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Florida-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Florida-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 497088,
+   "sha256": "5d1e769125a392ee723c6ce648e284607a70b72bf3c1fa81e4f50512c93ae4c5"
+  },
+  {
+   "path": "editions/2027-01-01/reports/Brownstone-Law-Michigan-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Michigan-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2026/12/Brownstone-Law-Michigan-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 146516,
+   "sha256": "42229fa380e974247b3a336c0f41223c3b4d08812f9ab605c9c33cb435239b2b"
+  }
+ ],
+ "merkle_root": "d154105585aa8c6aee6efa7d1bdb333628126f223757d376ea743051db21711b"
+}
