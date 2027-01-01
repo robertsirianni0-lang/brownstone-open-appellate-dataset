@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "C381C30F737D4D50F5201AF1833269A34F2FD29B888AC20F3D0AC7DBF55278F1",
+ "ledger_index": 109392502,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "Brownstone Law fixed editions 2027-01-01 (Texas and Tennessee experience report PDFs) https://www.brownstonelaw.com/verify/ sha256 merkle root 203a481478a9a7a17138c7327da41006ff6a63fa98eea0bd689da0abe923de9a",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2027-01-01"
+}
