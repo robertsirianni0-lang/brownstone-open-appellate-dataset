@@ -1643,6 +1643,44 @@
      "sha256": "558261974a5a2a1248c965e047893042729034badecc2e89b81d9a6142133672"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law appeal case studies collection 0.9",
+   "date": "2027-01-01",
+   "tx": "250735D6FD60C82B77A113D1350413C9DFA6A3F20B68DD20C7347471AD418162",
+   "merkle_root": "11872687ae66bba30875fed7780c09c00b5aed495bf5aa9e1e2e46d2f078ff04",
+   "review": "Owner-approved release. Fourteen case studies from Texas and Tennessee appeals, as in folder case-studies/v0.9/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.9 file case-studies/v0.9/README.md",
+     "sha256": "3edb3fe3a0c0434489192d1bb62b4c31ebf1424f6d3a52df4b1b92818383ee8d"
+    },
+    {
+     "title": "Case studies collection 0.9 file case-studies/v0.9/case-studies.jsonl",
+     "sha256": "0f37177f9d40e131e3ba9bd079e33112561a94ce9d42aa297f4600ff7b3091e4"
+    },
+    {
+     "title": "Case studies collection 0.9 file case-studies/v0.9/case-studies.csv",
+     "sha256": "5508b116239e228bdcec4472b345e66fc997223d301ed32fcf84bea8cc92f189"
+    }
+   ]
+  },
+  {
+   "name": "Brownstone Law fixed editions, January 1, 2027 (Texas and Tennessee experience report PDFs)",
+   "date": "2027-01-01",
+   "tx": "C381C30F737D4D50F5201AF1833269A34F2FD29B888AC20F3D0AC7DBF55278F1",
+   "merkle_root": "203a481478a9a7a17138c7327da41006ff6a63fa98eea0bd689da0abe923de9a",
+   "review": "Report PDFs exactly as served on brownstonelaw.com on January 1, 2027, as in folder editions/2027-01-01-tx-tn/. They replace the December 2026 versions. Not a certification of legal accuracy.",
+   "entries": [
+    {
+     "title": "Report PDF Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf)",
+     "sha256": "e228f75321ec918f40c94a788ba70cfdb114c8a8caed8682fa1dc0e6c1d3dde6"
+    },
+    {
+     "title": "Report PDF Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf)",
+     "sha256": "db69d7d2623d91a458b28b15b0c37a636ef03001222f6946ee9006a0aca1bbc9"
+    }
+   ]
   }
  ]
 }

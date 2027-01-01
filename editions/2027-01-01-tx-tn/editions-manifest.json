@@ -1,0 +1,22 @@
+{
+ "name": "Brownstone Law fixed editions, January 1, 2027 (Texas and Tennessee)",
+ "date": "2027-01-01",
+ "hash": "sha256",
+ "merkle": "pairwise sha256 of raw 32-byte hashes, last node duplicated on odd levels, leaves in listed order",
+ "note": "Texas and Tennessee experience report PDFs exactly as served on brownstonelaw.com on January 1, 2027. They replace the December 2026 versions in ../2026-12-19/reports/, which stay there unchanged. A match proves a file is unchanged since this date. It does not certify legal accuracy.",
+ "files": [
+  {
+   "path": "editions/2027-01-01-tx-tn/reports/Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Texas-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 528474,
+   "sha256": "e228f75321ec918f40c94a788ba70cfdb114c8a8caed8682fa1dc0e6c1d3dde6"
+  },
+  {
+   "path": "editions/2027-01-01-tx-tn/reports/Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Tennessee-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 188736,
+   "sha256": "db69d7d2623d91a458b28b15b0c37a636ef03001222f6946ee9006a0aca1bbc9"
+  }
+ ],
+ "merkle_root": "203a481478a9a7a17138c7327da41006ff6a63fa98eea0bd689da0abe923de9a"
+}
