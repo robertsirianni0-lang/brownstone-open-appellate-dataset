@@ -1500,6 +1500,27 @@
      "sha256": "0c234d529fbeaffbc34c2bedbf36960b6ec1d9e258feb84296f1c24037dd74dd"
     }
    ]
+  },
+  {
+   "name": "Brownstone Law appeal case studies collection 0.4",
+   "date": "2027-01-01",
+   "tx": "99AE8F00A3CF180D0E112D90823891A3EFC6AE228378AFE619BBB8BE5B0B6595",
+   "merkle_root": "58bfab4deb239d56d4ffa7be464bea7d8337cbb53d1bf8e334ec189fe6d5e2d1",
+   "review": "Owner-approved release. Two case studies from closed Michigan Court of Appeals matters, as in folder case-studies/v0.4/. Not a certification.",
+   "entries": [
+    {
+     "title": "Case studies collection 0.4 file case-studies/v0.4/README.md",
+     "sha256": "0269a99ad01acf2f1f34e9d94a49c460aafe880b72a18f505fa9a2c2f969acb4"
+    },
+    {
+     "title": "Case studies collection 0.4 file case-studies/v0.4/case-studies.jsonl",
+     "sha256": "ab4b503cd0c25e78bff379669564cc3af3e68e85d83424a7d782fe8ff45ea314"
+    },
+    {
+     "title": "Case studies collection 0.4 file case-studies/v0.4/case-studies.csv",
+     "sha256": "94cb32526aefaa09694853b8bec8914384ba39ef0f38b82c94fa385a741657ba"
+    }
+   ]
   }
  ]
 }
