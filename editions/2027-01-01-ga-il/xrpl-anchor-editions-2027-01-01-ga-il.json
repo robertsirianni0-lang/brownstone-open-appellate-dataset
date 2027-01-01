@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "9F4EC9CEDA26A0A0D7703E8F10CD8EB1CF9B9A0DD54FE053ECAA7CE103984560",
+ "ledger_index": 109387519,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "Brownstone Law fixed editions 2027-01-01 (Georgia and Illinois experience report PDFs) https://www.brownstonelaw.com/verify/ sha256 merkle root 904edad82b9c558f7649f50266284bbfa3bd4319951909bbeb1a6189eedacbc3",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2027-01-01"
+}

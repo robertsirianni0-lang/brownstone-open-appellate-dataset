@@ -1,0 +1,22 @@
+{
+ "name": "Brownstone Law fixed editions, January 1, 2027 (Georgia and Illinois)",
+ "date": "2027-01-01",
+ "hash": "sha256",
+ "merkle": "pairwise sha256 of raw 32-byte hashes, last node duplicated on odd levels, leaves in listed order",
+ "note": "Georgia and Illinois experience report PDFs exactly as served on brownstonelaw.com on January 1, 2027. They replace the December 2026 versions in ../2026-12-19/reports/, which stay there unchanged. A match proves a file is unchanged since this date. It does not certify legal accuracy.",
+ "files": [
+  {
+   "path": "editions/2027-01-01-ga-il/reports/Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Georgia-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 306124,
+   "sha256": "1147522edb3415884811d8c8cbb725777785a649e2188d1ecb28e6f93989b9df"
+  },
+  {
+   "path": "editions/2027-01-01-ga-il/reports/Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf",
+   "title": "Report PDF Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf (January 1, 2027 edition, as served at https://www.brownstonelaw.com/wp-content/uploads/2027/01/Brownstone-Law-Illinois-Appellate-Experience-Report-2026.pdf)",
+   "bytes": 126288,
+   "sha256": "7ceb7f58591e4467be9d37dffb97865649b4f1253ff4607df8b1b8751d2311d4"
+  }
+ ],
+ "merkle_root": "904edad82b9c558f7649f50266284bbfa3bd4319951909bbeb1a6189eedacbc3"
+}

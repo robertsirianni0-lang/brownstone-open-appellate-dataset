@@ -1,0 +1,10 @@
+{
+ "network": "XRPL mainnet",
+ "tx": "BCF7C3A0949F9A2233450092E6677265C546ECE2977A9C560375910D1721E148",
+ "ledger_index": 109387517,
+ "account": "rMHhntacHhsPX3FCotrQHQm9afUj3aNW5J",
+ "memo": "Brownstone Law appeal case studies collection 0.7 https://www.brownstonelaw.com/case-studies/ sha256 merkle root 011f9e7b015e17b6bf377b8a46414fe1f65b2c0ca9f7297658e23aebcf3f46b4",
+ "result": "tesSUCCESS",
+ "validated": true,
+ "date": "2027-01-01"
+}
